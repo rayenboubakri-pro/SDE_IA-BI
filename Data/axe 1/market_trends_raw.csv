@@ -1,0 +1,401 @@
+﻿id,extraction_date,keyword,sector,search_volume,trend_score,source
+1,2023-01-18,Agriculture intelligente,Agriculture,1278,3.1,Google Trends
+2,2023-02-11,Agriculture intelligente,Agriculture,2939,2.5,Actualités économiques
+3,2023-03-07,Agriculture intelligente,Agriculture,3110,1.2,Actualités économiques
+4,2023-05-03,Agriculture intelligente,Agriculture,3340,3.0,Réseaux sociaux (Facebook/LinkedIn)
+5,2023-06-16,Agriculture intelligente,Agriculture,3174,2.5,Webradar
+6,2023-07-22,Agriculture intelligente,Agriculture,1949,2.4,Webradar
+7,2023-08-02,Agriculture intelligente,Agriculture,3383,1.7,Google Trends
+8,2023-10-05,Agriculture intelligente,Agriculture,2093,2.8,Webradar
+9,2023-11-16,Agriculture intelligente,Agriculture,3147,2.9,Webradar
+10,2024-01-15,Agriculture intelligente,Agriculture,2384,2.1,Actualités économiques
+11,2024-02-21,Agriculture intelligente,Agriculture,2081,2.6,Réseaux sociaux (Facebook/LinkedIn)
+12,2024-03-27,Agriculture intelligente,Agriculture,1237,1.2,Réseaux sociaux (Facebook/LinkedIn)
+13,2024-04-11,Agriculture intelligente,Agriculture,2187,3.0,Webradar
+14,2024-05-19,Agriculture intelligente,Agriculture,1818,2.6,Webradar
+15,2024-06-20,Agriculture intelligente,Agriculture,2793,2.5,Webradar
+16,2024-07-26,Agriculture intelligente,Agriculture,3414,1.9,Webradar
+17,2024-08-19,Agriculture intelligente,Agriculture,2503,2.8,Actualités économiques
+18,2024-09-14,Agriculture intelligente,Agriculture,2736,1.6,Réseaux sociaux (Facebook/LinkedIn)
+19,2024-10-17,Agriculture intelligente,Agriculture,1140,1.0,Google Trends
+20,2024-11-07,Agriculture intelligente,Agriculture,1150,2.6,Actualités économiques
+21,2024-12-12,Agriculture intelligente,Agriculture,2086,2.7,Réseaux sociaux (Facebook/LinkedIn)
+22,2025-01-16,Agriculture intelligente,Agriculture,3367,1.7,Webradar
+23,2025-02-19,Agriculture intelligente,Agriculture,3003,1.7,Actualités économiques
+24,2025-03-02,Agriculture intelligente,Agriculture,2237,2.6,Google Trends
+25,2025-04-22,Agriculture intelligente,Agriculture,2986,2.9,Google Trends
+26,2025-05-08,Agriculture intelligente,Agriculture,1100,2.4,Réseaux sociaux (Facebook/LinkedIn)
+27,2025-06-28,Agriculture intelligente,Agriculture,3042,3.0,Actualités économiques
+28,2025-07-12,Agriculture intelligente,Agriculture,2106,1.7,Réseaux sociaux (Facebook/LinkedIn)
+29,2025-08-06,Agriculture intelligente,Agriculture,3132,3.2,Google Trends
+30,2025-09-28,Agriculture intelligente,Agriculture,2951,2.2,Webradar
+31,2025-10-14,Agriculture intelligente,Agriculture,2249,1.2,Webradar
+32,2025-11-06,Agriculture intelligente,Agriculture,1450,1.1,Réseaux sociaux (Facebook/LinkedIn)
+33,2023-01-07,E-commerce,TIC,6337,5.2,Réseaux sociaux (Facebook/LinkedIn)
+34,2023-02-20,E-commerce,TIC,5120,6.8,Actualités économiques
+35,2023-03-02,E-commerce,TIC,4272,6.0,Google Trends
+36,2023-04-05,E-commerce,TIC,5037,6.8,Google Trends
+37,2023-05-06,E-commerce,TIC,4678,6.7,Google Trends
+38,2023-06-02,E-commerce,TIC,6147,6.9,Actualités économiques
+39,2023-07-07,E-commerce,TIC,4855,4.8,Actualités économiques
+40,2023-08-06,E-commerce,TIC,5680,5.1,Webradar
+41,2023-09-09,E-commerce,TIC,4494,4.9,Google Trends
+42,2023-10-10,E-commerce,TIC,6735,6.8,Réseaux sociaux (Facebook/LinkedIn)
+43,2023-11-23,E-commerce,TIC,5687,5.8,Google Trends
+44,2023-12-11,E-commerce,TIC,6133,4.4,Actualités économiques
+45,2024-01-17,E-commerce,TIC,4828,6.4,Actualités économiques
+46,2024-02-09,E-commerce,TIC,6140,5.3,Google Trends
+47,2024-03-07,E-commerce,TIC,7195,5.4,Réseaux sociaux (Facebook/LinkedIn)
+48,2024-05-01,E-commerce,TIC,4447,6.7,Actualités économiques
+49,2024-06-01,E-commerce,TIC,7228,7.3,Webradar
+50,2024-07-01,E-commerce,TIC,6239,5.2,Webradar
+51,2024-08-10,E-commerce,TIC,6328,7.2,Actualités économiques
+52,2024-09-16,E-commerce,TIC,4034,6.8,Google Trends
+53,2024-10-18,E-commerce,TIC,4577,4.7,Google Trends
+54,2024-11-14,E-commerce,TIC,5917,4.2,Webradar
+55,2024-12-15,E-commerce,TIC,4800,4.3,Actualités économiques
+56,2025-01-08,E-commerce,TIC,4326,4.2,Webradar
+57,2025-02-17,E-commerce,TIC,5825,4.4,Actualités économiques
+58,2025-03-27,E-commerce,TIC,6186,7.4,Réseaux sociaux (Facebook/LinkedIn)
+59,2025-04-26,E-commerce,TIC,4812,7.0,Webradar
+60,2025-05-02,E-commerce,TIC,5337,4.5,Google Trends
+61,2025-06-13,E-commerce,TIC,4887,6.6,Google Trends
+62,2025-07-07,E-commerce,TIC,5511,4.2,Actualités économiques
+63,2025-08-03,E-commerce,TIC,6139,5.1,Actualités économiques
+64,2025-09-11,E-commerce,TIC,6681,5.6,Actualités économiques
+65,2025-11-09,E-commerce,TIC,6039,5.1,Actualités économiques
+66,2025-12-27,E-commerce,TIC,6332,5.1,Réseaux sociaux (Facebook/LinkedIn)
+67,2023-01-03,Energies renouvelables,Énergie,5562,5.0,Google Trends
+68,2023-02-02,Energies renouvelables,Énergie,3081,3.7,Google Trends
+69,2023-03-16,Energies renouvelables,Énergie,3117,5.5,Webradar
+70,2023-04-10,Energies renouvelables,Énergie,5772,3.7,Actualités économiques
+71,2023-05-22,Energies renouvelables,Énergie,3178,4.6,Actualités économiques
+72,2023-06-16,Energies renouvelables,Énergie,2539,4.3,Google Trends
+73,2023-07-15,Energies renouvelables,Énergie,3053,3.2,Actualités économiques
+74,2023-08-21,Energies renouvelables,Énergie,4687,3.0,Google Trends
+75,2023-09-08,Energies renouvelables,Énergie,2821,5.8,Réseaux sociaux (Facebook/LinkedIn)
+76,2023-10-26,Energies renouvelables,Énergie,3344,3.4,Google Trends
+77,2023-11-09,Energies renouvelables,Énergie,4097,4.8,Actualités économiques
+78,2023-12-28,Energies renouvelables,Énergie,4083,4.3,Actualités économiques
+79,2024-01-12,Energies renouvelables,Énergie,3357,3.4,Google Trends
+80,2024-02-17,Energies renouvelables,Énergie,4341,3.9,Google Trends
+81,2024-03-18,Energies renouvelables,Énergie,2905,2.7,Google Trends
+82,2024-04-17,Energies renouvelables,Énergie,5868,3.2,Webradar
+83,2024-05-21,Energies renouvelables,Énergie,4884,4.1,Actualités économiques
+84,2024-06-25,Energies renouvelables,Énergie,5619,3.1,Réseaux sociaux (Facebook/LinkedIn)
+85,2024-07-26,Energies renouvelables,Énergie,3683,5.8,Webradar
+86,2024-08-24,Energies renouvelables,Énergie,5905,5.5,Webradar
+87,2024-09-13,Energies renouvelables,Énergie,2903,4.3,Actualités économiques
+88,2024-10-22,Energies renouvelables,Énergie,4993,4.4,Webradar
+89,2024-11-14,Energies renouvelables,Énergie,5633,3.5,Réseaux sociaux (Facebook/LinkedIn)
+90,2024-12-14,Energies renouvelables,Énergie,4490,3.6,Réseaux sociaux (Facebook/LinkedIn)
+91,2025-01-05,Energies renouvelables,Énergie,5334,3.0,Actualités économiques
+92,2025-02-24,Energies renouvelables,Énergie,2649,5.2,Réseaux sociaux (Facebook/LinkedIn)
+93,2025-03-21,Energies renouvelables,Énergie,3591,3.1,Google Trends
+94,2025-04-24,Energies renouvelables,Énergie,2729,3.7,Actualités économiques
+95,2025-05-04,Energies renouvelables,Énergie,4152,3.5,Google Trends
+96,2025-06-10,Energies renouvelables,Énergie,2565,3.7,Google Trends
+97,2025-07-10,Energies renouvelables,Énergie,4686,3.6,Actualités économiques
+98,2025-08-12,Energies renouvelables,Énergie,5337,5.0,Actualités économiques
+99,2025-09-09,Energies renouvelables,Énergie,4355,4.1,Actualités économiques
+100,2025-10-17,Energies renouvelables,Énergie,3569,4.9,Webradar
+101,2025-11-05,Energies renouvelables,Énergie,2773,3.9,Webradar
+102,2023-01-20,Fintech,Fintech,2253,2.2,Réseaux sociaux (Facebook/LinkedIn)
+103,2023-02-27,Fintech,Fintech,4335,4.3,Réseaux sociaux (Facebook/LinkedIn)
+104,2023-04-25,Fintech,Fintech,4431,2.2,Webradar
+105,2023-05-13,Fintech,Fintech,4701,3.6,Google Trends
+106,2023-06-13,Fintech,Fintech,3578,2.9,Google Trends
+107,2023-07-23,Fintech,Fintech,2341,3.3,Réseaux sociaux (Facebook/LinkedIn)
+108,2023-08-05,Fintech,Fintech,2334,4.9,Webradar
+109,2023-09-14,Fintech,Fintech,3342,2.8,Réseaux sociaux (Facebook/LinkedIn)
+110,2023-10-03,Fintech,Fintech,5045,2.5,Webradar
+111,2023-11-04,Fintech,Fintech,4490,4.0,Actualités économiques
+112,2024-01-05,Fintech,Fintech,4961,2.0,Réseaux sociaux (Facebook/LinkedIn)
+113,2024-02-26,Fintech,Fintech,3137,4.3,Actualités économiques
+114,2024-03-11,Fintech,Fintech,4554,4.0,Webradar
+115,2024-05-04,Fintech,Fintech,2923,2.1,Google Trends
+116,2024-06-16,Fintech,Fintech,4205,2.2,Google Trends
+117,2024-07-11,Fintech,Fintech,4514,3.4,Réseaux sociaux (Facebook/LinkedIn)
+118,2024-08-25,Fintech,Fintech,3807,5.2,Réseaux sociaux (Facebook/LinkedIn)
+119,2024-09-01,Fintech,Fintech,3112,3.0,Webradar
+120,2024-10-18,Fintech,Fintech,3479,2.4,Réseaux sociaux (Facebook/LinkedIn)
+121,2024-12-17,Fintech,Fintech,4701,4.1,Webradar
+122,2025-01-19,Fintech,Fintech,2440,2.3,Webradar
+123,2025-02-17,Fintech,Fintech,3424,2.7,Réseaux sociaux (Facebook/LinkedIn)
+124,2025-03-25,Fintech,Fintech,2577,3.4,Webradar
+125,2025-04-24,Fintech,Fintech,4596,2.5,Webradar
+126,2025-05-28,Fintech,Fintech,2779,3.4,Réseaux sociaux (Facebook/LinkedIn)
+127,2025-06-12,Fintech,Fintech,4554,4.3,Google Trends
+128,2025-07-19,Fintech,Fintech,2419,4.9,Webradar
+129,2025-08-12,Fintech,Fintech,4147,4.5,Actualités économiques
+130,2025-09-24,Fintech,Fintech,3499,2.2,Réseaux sociaux (Facebook/LinkedIn)
+131,2025-10-06,Fintech,Fintech,4349,5.3,Réseaux sociaux (Facebook/LinkedIn)
+132,2025-11-16,Fintech,Fintech,2173,3.0,Actualités économiques
+133,2025-12-10,Fintech,Fintech,3382,4.0,Webradar
+134,2023-01-09,Intelligence Artificielle,TIC,4613,4.8,Google Trends
+135,2023-02-03,Intelligence Artificielle,TIC,4741,4.5,Webradar
+136,2023-03-26,Intelligence Artificielle,TIC,3545,3.8,Google Trends
+137,2023-04-21,Intelligence Artificielle,TIC,4774,6.1,Google Trends
+138,2023-05-09,Intelligence Artificielle,TIC,6059,3.7,Actualités économiques
+139,2023-06-25,Intelligence Artificielle,TIC,4364,6.5,Webradar
+140,2023-07-05,Intelligence Artificielle,TIC,3807,5.3,Google Trends
+141,2023-08-09,Intelligence Artificielle,TIC,3631,4.0,Réseaux sociaux (Facebook/LinkedIn)
+142,2023-09-04,Intelligence Artificielle,TIC,6470,6.4,Webradar
+143,2023-10-11,Intelligence Artificielle,TIC,3867,3.6,Réseaux sociaux (Facebook/LinkedIn)
+144,2023-11-24,Intelligence Artificielle,TIC,5084,5.6,Réseaux sociaux (Facebook/LinkedIn)
+145,2023-12-16,Intelligence Artificielle,TIC,5929,5.5,Réseaux sociaux (Facebook/LinkedIn)
+146,2024-01-21,Intelligence Artificielle,TIC,4358,4.6,Google Trends
+147,2024-02-20,Intelligence Artificielle,TIC,4522,5.0,Webradar
+148,2024-03-13,Intelligence Artificielle,TIC,4703,4.1,Webradar
+149,2024-05-17,Intelligence Artificielle,TIC,5794,4.7,Google Trends
+150,2024-06-22,Intelligence Artificielle,TIC,6056,6.1,Réseaux sociaux (Facebook/LinkedIn)
+151,2024-07-06,Intelligence Artificielle,TIC,4803,4.4,Google Trends
+152,2024-08-13,Intelligence Artificielle,TIC,6048,4.3,Google Trends
+153,2024-09-19,Intelligence Artificielle,TIC,3512,5.4,Réseaux sociaux (Facebook/LinkedIn)
+154,2024-10-15,Intelligence Artificielle,TIC,6036,4.3,Actualités économiques
+155,2024-12-01,Intelligence Artificielle,TIC,5522,3.6,Réseaux sociaux (Facebook/LinkedIn)
+156,2025-01-20,Intelligence Artificielle,TIC,5464,3.8,Actualités économiques
+157,2025-02-03,Intelligence Artificielle,TIC,3758,6.2,Actualités économiques
+158,2025-03-06,Intelligence Artificielle,TIC,5106,5.9,Google Trends
+159,2025-04-25,Intelligence Artificielle,TIC,6223,5.6,Webradar
+160,2025-05-09,Intelligence Artificielle,TIC,5092,5.4,Webradar
+161,2025-06-06,Intelligence Artificielle,TIC,5147,6.2,Google Trends
+162,2025-07-21,Intelligence Artificielle,TIC,3795,4.5,Webradar
+163,2025-08-15,Intelligence Artificielle,TIC,4458,4.5,Actualités économiques
+164,2025-09-18,Intelligence Artificielle,TIC,5104,6.3,Google Trends
+165,2025-11-22,Intelligence Artificielle,TIC,6169,5.9,Google Trends
+166,2025-12-08,Intelligence Artificielle,TIC,4454,6.2,Actualités économiques
+167,2023-02-10,Investissement Tunisie,Fintech,3270,4.2,Webradar
+168,2023-03-08,Investissement Tunisie,Fintech,2052,3.2,Webradar
+169,2023-05-26,Investissement Tunisie,Fintech,4780,3.5,Google Trends
+170,2023-06-02,Investissement Tunisie,Fintech,2134,3.7,Réseaux sociaux (Facebook/LinkedIn)
+171,2023-07-21,Investissement Tunisie,Fintech,4080,2.1,Réseaux sociaux (Facebook/LinkedIn)
+172,2023-08-27,Investissement Tunisie,Fintech,4662,2.6,Google Trends
+173,2023-09-28,Investissement Tunisie,Fintech,4444,3.7,Réseaux sociaux (Facebook/LinkedIn)
+174,2023-10-01,Investissement Tunisie,Fintech,3329,2.8,Google Trends
+175,2023-11-07,Investissement Tunisie,Fintech,3612,3.9,Actualités économiques
+176,2023-12-05,Investissement Tunisie,Fintech,4553,2.4,Google Trends
+177,2024-01-25,Investissement Tunisie,Fintech,4473,2.3,Google Trends
+178,2024-02-25,Investissement Tunisie,Fintech,4703,2.5,Réseaux sociaux (Facebook/LinkedIn)
+179,2024-03-27,Investissement Tunisie,Fintech,2858,3.4,Réseaux sociaux (Facebook/LinkedIn)
+180,2024-04-06,Investissement Tunisie,Fintech,4734,3.0,Google Trends
+181,2024-05-09,Investissement Tunisie,Fintech,4661,3.2,Webradar
+182,2024-06-19,Investissement Tunisie,Fintech,2005,3.6,Actualités économiques
+183,2024-07-01,Investissement Tunisie,Fintech,3973,3.5,Google Trends
+184,2024-08-10,Investissement Tunisie,Fintech,2843,4.0,Webradar
+185,2024-10-19,Investissement Tunisie,Fintech,2931,3.0,Actualités économiques
+186,2024-11-21,Investissement Tunisie,Fintech,4621,4.7,Google Trends
+187,2024-12-06,Investissement Tunisie,Fintech,4101,4.9,Google Trends
+188,2025-01-14,Investissement Tunisie,Fintech,4750,2.9,Google Trends
+189,2025-02-05,Investissement Tunisie,Fintech,2277,4.2,Actualités économiques
+190,2025-03-16,Investissement Tunisie,Fintech,3250,4.6,Actualités économiques
+191,2025-04-26,Investissement Tunisie,Fintech,3337,3.0,Réseaux sociaux (Facebook/LinkedIn)
+192,2025-05-12,Investissement Tunisie,Fintech,3065,2.0,Actualités économiques
+193,2025-06-23,Investissement Tunisie,Fintech,4469,3.6,Réseaux sociaux (Facebook/LinkedIn)
+194,2025-07-26,Investissement Tunisie,Fintech,2808,5.0,Webradar
+195,2025-08-26,Investissement Tunisie,Fintech,4975,3.1,Actualités économiques
+196,2025-09-14,Investissement Tunisie,Fintech,4421,3.2,Actualités économiques
+197,2025-10-19,Investissement Tunisie,Fintech,3170,3.0,Google Trends
+198,2025-11-22,Investissement Tunisie,Fintech,3071,3.2,Actualités économiques
+199,2025-12-19,Investissement Tunisie,Fintech,3162,2.7,Google Trends
+200,2023-02-13,Paiement électronique,Fintech,5945,4.9,Réseaux sociaux (Facebook/LinkedIn)
+201,2023-03-06,Paiement électronique,Fintech,3665,5.4,Webradar
+202,2023-05-20,Paiement électronique,Fintech,5357,4.1,Webradar
+203,2023-06-09,Paiement électronique,Fintech,3088,4.2,Google Trends
+204,2023-07-10,Paiement électronique,Fintech,3594,5.8,Réseaux sociaux (Facebook/LinkedIn)
+205,2023-08-01,Paiement électronique,Fintech,2801,5.1,Actualités économiques
+206,2023-09-01,Paiement électronique,Fintech,5102,5.5,Google Trends
+207,2023-10-01,Paiement électronique,Fintech,2836,4.9,Webradar
+208,2023-11-20,Paiement électronique,Fintech,3477,5.2,Webradar
+209,2023-12-17,Paiement électronique,Fintech,3266,5.8,Réseaux sociaux (Facebook/LinkedIn)
+210,2024-01-22,Paiement électronique,Fintech,3962,4.2,Google Trends
+211,2024-02-27,Paiement électronique,Fintech,3735,3.2,Webradar
+212,2024-03-18,Paiement électronique,Fintech,4377,6.0,Google Trends
+213,2024-04-15,Paiement électronique,Fintech,5172,4.6,Réseaux sociaux (Facebook/LinkedIn)
+214,2024-05-12,Paiement électronique,Fintech,3932,4.9,Actualités économiques
+215,2024-06-07,Paiement électronique,Fintech,3903,3.9,Réseaux sociaux (Facebook/LinkedIn)
+216,2024-07-21,Paiement électronique,Fintech,5834,3.3,Actualités économiques
+217,2024-08-25,Paiement électronique,Fintech,2509,3.0,Réseaux sociaux (Facebook/LinkedIn)
+218,2024-09-20,Paiement électronique,Fintech,4437,4.9,Réseaux sociaux (Facebook/LinkedIn)
+219,2024-10-18,Paiement électronique,Fintech,3622,2.9,Actualités économiques
+220,2024-11-12,Paiement électronique,Fintech,5704,5.5,Réseaux sociaux (Facebook/LinkedIn)
+221,2025-01-08,Paiement électronique,Fintech,3267,4.0,Webradar
+222,2025-02-05,Paiement électronique,Fintech,4591,3.2,Réseaux sociaux (Facebook/LinkedIn)
+223,2025-03-26,Paiement électronique,Fintech,3530,4.9,Réseaux sociaux (Facebook/LinkedIn)
+224,2025-04-22,Paiement électronique,Fintech,5919,2.5,Google Trends
+225,2025-05-17,Paiement électronique,Fintech,3207,4.9,Google Trends
+226,2025-06-22,Paiement électronique,Fintech,3898,3.2,Réseaux sociaux (Facebook/LinkedIn)
+227,2025-08-23,Paiement électronique,Fintech,4495,3.2,Webradar
+228,2025-09-10,Paiement électronique,Fintech,3429,4.9,Actualités économiques
+229,2025-10-28,Paiement électronique,Fintech,3412,4.5,Actualités économiques
+230,2025-11-21,Paiement électronique,Fintech,4832,3.1,Actualités économiques
+231,2025-12-20,Paiement électronique,Fintech,3445,5.2,Webradar
+232,2023-01-27,Santé digitale,Santé,3932,3.1,Webradar
+233,2023-02-27,Santé digitale,Santé,2335,4.5,Webradar
+234,2023-03-07,Santé digitale,Santé,1571,4.2,Réseaux sociaux (Facebook/LinkedIn)
+235,2023-04-04,Santé digitale,Santé,1675,3.3,Actualités économiques
+236,2023-05-20,Santé digitale,Santé,3903,4.4,Google Trends
+237,2023-06-05,Santé digitale,Santé,2115,3.1,Réseaux sociaux (Facebook/LinkedIn)
+238,2023-07-03,Santé digitale,Santé,3186,3.5,Actualités économiques
+239,2023-08-12,Santé digitale,Santé,4321,2.2,Réseaux sociaux (Facebook/LinkedIn)
+240,2023-09-18,Santé digitale,Santé,3625,1.8,Webradar
+241,2023-10-06,Santé digitale,Santé,4200,2.1,Webradar
+242,2023-11-05,Santé digitale,Santé,2442,4.3,Actualités économiques
+243,2023-12-11,Santé digitale,Santé,3761,4.1,Webradar
+244,2024-01-06,Santé digitale,Santé,3492,3.9,Réseaux sociaux (Facebook/LinkedIn)
+245,2024-02-05,Santé digitale,Santé,4262,3.0,Webradar
+246,2024-03-27,Santé digitale,Santé,3532,3.8,Webradar
+247,2024-04-22,Santé digitale,Santé,4444,4.2,Webradar
+248,2024-05-24,Santé digitale,Santé,2500,2.3,Réseaux sociaux (Facebook/LinkedIn)
+249,2024-06-04,Santé digitale,Santé,2551,4.2,Webradar
+250,2024-08-27,Santé digitale,Santé,3971,1.6,Google Trends
+251,2024-09-01,Santé digitale,Santé,1755,3.7,Google Trends
+252,2024-10-15,Santé digitale,Santé,2457,4.3,Google Trends
+253,2024-11-08,Santé digitale,Santé,3902,3.2,Google Trends
+254,2025-02-05,Santé digitale,Santé,3045,1.5,Actualités économiques
+255,2025-03-12,Santé digitale,Santé,2570,2.9,Google Trends
+256,2025-04-02,Santé digitale,Santé,3463,3.4,Réseaux sociaux (Facebook/LinkedIn)
+257,2025-05-13,Santé digitale,Santé,2118,2.1,Webradar
+258,2025-06-07,Santé digitale,Santé,1891,2.3,Google Trends
+259,2025-07-15,Santé digitale,Santé,2392,4.1,Réseaux sociaux (Facebook/LinkedIn)
+260,2025-08-13,Santé digitale,Santé,2485,3.6,Réseaux sociaux (Facebook/LinkedIn)
+261,2025-09-15,Santé digitale,Santé,3889,2.7,Actualités économiques
+262,2025-10-21,Santé digitale,Santé,3201,3.4,Google Trends
+263,2025-11-23,Santé digitale,Santé,2160,4.0,Actualités économiques
+264,2025-12-12,Santé digitale,Santé,3186,1.8,Google Trends
+265,2023-01-21,Startup Tunisie,TIC,4539,2.7,Actualités économiques
+266,2023-02-25,Startup Tunisie,TIC,4403,4.6,Webradar
+267,2023-03-17,Startup Tunisie,TIC,3236,4.5,Google Trends
+268,2023-04-11,Startup Tunisie,TIC,4516,3.2,Réseaux sociaux (Facebook/LinkedIn)
+269,2023-05-15,Startup Tunisie,TIC,2915,3.4,Actualités économiques
+270,2023-06-03,Startup Tunisie,TIC,4384,4.4,Actualités économiques
+271,2023-07-21,Startup Tunisie,TIC,4458,3.8,Actualités économiques
+272,2023-08-07,Startup Tunisie,TIC,4631,3.8,Google Trends
+273,2023-10-22,Startup Tunisie,TIC,4231,4.0,Actualités économiques
+274,2023-11-17,Startup Tunisie,TIC,4170,3.9,Webradar
+275,2023-12-05,Startup Tunisie,TIC,3016,4.7,Google Trends
+276,2024-01-13,Startup Tunisie,TIC,2101,3.4,Actualités économiques
+277,2024-02-15,Startup Tunisie,TIC,3629,2.8,Webradar
+278,2024-03-16,Startup Tunisie,TIC,4487,2.6,Actualités économiques
+279,2024-04-18,Startup Tunisie,TIC,3781,4.2,Webradar
+280,2024-05-24,Startup Tunisie,TIC,4018,4.5,Actualités économiques
+281,2024-06-20,Startup Tunisie,TIC,3941,4.3,Actualités économiques
+282,2024-07-25,Startup Tunisie,TIC,2002,2.7,Réseaux sociaux (Facebook/LinkedIn)
+283,2024-08-13,Startup Tunisie,TIC,2590,2.5,Actualités économiques
+284,2024-09-20,Startup Tunisie,TIC,2411,3.6,Webradar
+285,2024-10-28,Startup Tunisie,TIC,4310,3.6,Webradar
+286,2024-11-07,Startup Tunisie,TIC,3578,3.6,Google Trends
+287,2024-12-15,Startup Tunisie,TIC,2001,1.8,Webradar
+288,2025-01-11,Startup Tunisie,TIC,2632,2.5,Actualités économiques
+289,2025-02-09,Startup Tunisie,TIC,1921,4.7,Réseaux sociaux (Facebook/LinkedIn)
+290,2025-03-19,Startup Tunisie,TIC,2020,3.7,Webradar
+291,2025-04-19,Startup Tunisie,TIC,4666,4.3,Google Trends
+292,2025-05-17,Startup Tunisie,TIC,3831,2.1,Google Trends
+293,2025-06-11,Startup Tunisie,TIC,4672,1.9,Webradar
+294,2025-08-17,Startup Tunisie,TIC,2694,4.6,Webradar
+295,2025-09-08,Startup Tunisie,TIC,2966,2.5,Google Trends
+296,2025-10-26,Startup Tunisie,TIC,4787,3.5,Google Trends
+297,2025-11-18,Startup Tunisie,TIC,2233,3.3,Actualités économiques
+298,2025-12-17,Startup Tunisie,TIC,3155,3.2,Actualités économiques
+299,2023-01-01,Tourisme durable,Tourisme,4714,3.1,Réseaux sociaux (Facebook/LinkedIn)
+300,2023-02-08,Tourisme durable,Tourisme,3029,4.5,Webradar
+301,2023-04-24,Tourisme durable,Tourisme,2879,2.8,Webradar
+302,2023-05-26,Tourisme durable,Tourisme,2199,3.5,Webradar
+303,2023-06-24,Tourisme durable,Tourisme,4390,4.1,Google Trends
+304,2023-07-16,Tourisme durable,Tourisme,2861,4.4,Actualités économiques
+305,2023-08-07,Tourisme durable,Tourisme,4861,3.1,Webradar
+306,2023-09-03,Tourisme durable,Tourisme,2597,3.6,Réseaux sociaux (Facebook/LinkedIn)
+307,2023-10-16,Tourisme durable,Tourisme,3731,3.5,Actualités économiques
+308,2023-11-26,Tourisme durable,Tourisme,2273,4.9,Réseaux sociaux (Facebook/LinkedIn)
+309,2023-12-15,Tourisme durable,Tourisme,3331,3.4,Actualités économiques
+310,2024-01-14,Tourisme durable,Tourisme,4201,4.5,Réseaux sociaux (Facebook/LinkedIn)
+311,2024-02-04,Tourisme durable,Tourisme,2464,2.2,Actualités économiques
+312,2024-03-28,Tourisme durable,Tourisme,2707,3.0,Google Trends
+313,2024-04-22,Tourisme durable,Tourisme,4538,3.6,Actualités économiques
+314,2024-05-02,Tourisme durable,Tourisme,4600,3.8,Webradar
+315,2024-06-12,Tourisme durable,Tourisme,2407,5.0,Google Trends
+316,2024-07-25,Tourisme durable,Tourisme,4145,4.5,Webradar
+317,2024-08-06,Tourisme durable,Tourisme,4436,4.0,Google Trends
+318,2024-09-26,Tourisme durable,Tourisme,3744,2.1,Webradar
+319,2024-10-21,Tourisme durable,Tourisme,4828,2.9,Webradar
+320,2024-11-27,Tourisme durable,Tourisme,3130,4.2,Webradar
+321,2024-12-14,Tourisme durable,Tourisme,3987,5.0,Google Trends
+322,2025-01-14,Tourisme durable,Tourisme,4872,3.6,Actualités économiques
+323,2025-02-06,Tourisme durable,Tourisme,3988,3.8,Google Trends
+324,2025-03-05,Tourisme durable,Tourisme,4081,2.8,Réseaux sociaux (Facebook/LinkedIn)
+325,2025-04-05,Tourisme durable,Tourisme,4280,2.5,Google Trends
+326,2025-05-27,Tourisme durable,Tourisme,2688,4.4,Actualités économiques
+327,2025-06-27,Tourisme durable,Tourisme,3183,4.1,Google Trends
+328,2025-07-24,Tourisme durable,Tourisme,3953,4.3,Actualités économiques
+329,2025-08-28,Tourisme durable,Tourisme,2733,4.5,Actualités économiques
+330,2025-09-17,Tourisme durable,Tourisme,2907,4.0,Webradar
+331,2025-10-06,Tourisme durable,Tourisme,3381,3.0,Webradar
+332,2025-11-05,Tourisme durable,Tourisme,3117,3.2,Google Trends
+333,2025-12-28,Tourisme durable,Tourisme,4855,2.5,Actualités économiques
+334,2023-01-18,Voiture électrique,Industrie,3905,2.3,Actualités économiques
+335,2023-02-26,Voiture électrique,Industrie,3251,2.8,Actualités économiques
+336,2023-03-08,Voiture électrique,Industrie,2396,3.4,Actualités économiques
+337,2023-04-05,Voiture électrique,Industrie,2093,2.5,Actualités économiques
+338,2023-05-11,Voiture électrique,Industrie,2927,4.0,Réseaux sociaux (Facebook/LinkedIn)
+339,2023-07-25,Voiture électrique,Industrie,2850,2.7,Google Trends
+340,2023-08-17,Voiture électrique,Industrie,3917,1.8,Webradar
+341,2023-09-02,Voiture électrique,Industrie,1506,1.9,Google Trends
+342,2023-10-14,Voiture électrique,Industrie,2588,3.9,Actualités économiques
+343,2023-11-28,Voiture électrique,Industrie,1637,3.6,Webradar
+344,2024-01-17,Voiture électrique,Industrie,3966,3.4,Google Trends
+345,2024-02-26,Voiture électrique,Industrie,2949,2.6,Actualités économiques
+346,2024-03-01,Voiture électrique,Industrie,2468,3.3,Réseaux sociaux (Facebook/LinkedIn)
+347,2024-04-25,Voiture électrique,Industrie,2857,3.0,Webradar
+348,2024-05-27,Voiture électrique,Industrie,2621,3.5,Google Trends
+349,2024-06-02,Voiture électrique,Industrie,1559,3.0,Actualités économiques
+350,2024-07-05,Voiture électrique,Industrie,2345,3.3,Webradar
+351,2024-08-28,Voiture électrique,Industrie,1782,3.7,Google Trends
+352,2024-09-04,Voiture électrique,Industrie,3739,2.3,Webradar
+353,2024-10-13,Voiture électrique,Industrie,2860,2.1,Réseaux sociaux (Facebook/LinkedIn)
+354,2024-11-17,Voiture électrique,Industrie,2478,3.4,Webradar
+355,2024-12-07,Voiture électrique,Industrie,1944,2.7,Actualités économiques
+356,2025-01-07,Voiture électrique,Industrie,3523,1.7,Réseaux sociaux (Facebook/LinkedIn)
+357,2025-02-25,Voiture électrique,Industrie,1716,2.8,Réseaux sociaux (Facebook/LinkedIn)
+358,2025-03-24,Voiture électrique,Industrie,1727,2.5,Google Trends
+359,2025-04-12,Voiture électrique,Industrie,3767,2.9,Google Trends
+360,2025-05-23,Voiture électrique,Industrie,3556,3.4,Actualités économiques
+361,2025-06-06,Voiture électrique,Industrie,3468,2.3,Réseaux sociaux (Facebook/LinkedIn)
+362,2025-07-04,Voiture électrique,Industrie,1938,2.3,Google Trends
+363,2025-09-20,Voiture électrique,Industrie,1861,2.0,Réseaux sociaux (Facebook/LinkedIn)
+364,2025-10-24,Voiture électrique,Industrie,3026,3.2,Google Trends
+365,2025-11-14,Voiture électrique,Industrie,1526,1.9,Google Trends
+366,2025-12-28,Voiture électrique,Industrie,3552,2.9,Réseaux sociaux (Facebook/LinkedIn)
+367,2023-01-13,Énergie solaire,Énergie,4983,4.8,Réseaux sociaux (Facebook/LinkedIn)
+368,2023-02-14,Énergie solaire,Énergie,5060,5.3,Actualités économiques
+369,2023-03-09,Énergie solaire,Énergie,6926,6.3,Google Trends
+370,2023-04-18,Énergie solaire,Énergie,6843,4.8,Webradar
+371,2023-05-16,Énergie solaire,Énergie,5606,3.2,Actualités économiques
+372,2023-06-27,Énergie solaire,Énergie,4301,5.5,Webradar
+373,2023-07-06,Énergie solaire,Énergie,4718,5.7,Réseaux sociaux (Facebook/LinkedIn)
+374,2023-08-11,Énergie solaire,Énergie,4767,6.3,Actualités économiques
+375,2023-10-04,Énergie solaire,Énergie,4704,3.9,Google Trends
+376,2023-11-27,Énergie solaire,Énergie,6626,6.8,Actualités économiques
+377,2023-12-13,Énergie solaire,Énergie,4026,5.5,Réseaux sociaux (Facebook/LinkedIn)
+378,2024-01-15,Énergie solaire,Énergie,6055,6.1,Actualités économiques
+379,2024-02-18,Énergie solaire,Énergie,6443,6.3,Webradar
+380,2024-03-07,Énergie solaire,Énergie,4128,6.8,Actualités économiques
+381,2024-04-12,Énergie solaire,Énergie,5949,6.7,Actualités économiques
+382,2024-06-05,Énergie solaire,Énergie,3106,5.6,Webradar
+383,2024-07-19,Énergie solaire,Énergie,4167,3.5,Webradar
+384,2024-08-09,Énergie solaire,Énergie,5007,6.0,Actualités économiques
+385,2024-09-11,Énergie solaire,Énergie,3016,5.7,Actualités économiques
+386,2024-10-13,Énergie solaire,Énergie,3275,3.6,Réseaux sociaux (Facebook/LinkedIn)
+387,2024-11-13,Énergie solaire,Énergie,3549,5.8,Google Trends
+388,2024-12-20,Énergie solaire,Énergie,5847,5.3,Webradar
+389,2025-01-21,Énergie solaire,Énergie,3349,6.7,Webradar
+390,2025-02-28,Énergie solaire,Énergie,6601,4.3,Réseaux sociaux (Facebook/LinkedIn)
+391,2025-03-19,Énergie solaire,Énergie,4920,6.3,Actualités économiques
+392,2025-04-09,Énergie solaire,Énergie,4383,3.7,Google Trends
+393,2025-05-19,Énergie solaire,Énergie,6613,3.7,Google Trends
+394,2025-06-22,Énergie solaire,Énergie,5038,5.2,Actualités économiques
+395,2025-07-18,Énergie solaire,Énergie,5135,5.1,Réseaux sociaux (Facebook/LinkedIn)
+396,2025-08-18,Énergie solaire,Énergie,3945,6.2,Réseaux sociaux (Facebook/LinkedIn)
+397,2025-09-25,Énergie solaire,Énergie,6922,6.7,Google Trends
+398,2025-10-02,Énergie solaire,Énergie,5597,4.9,Webradar
+399,2025-11-01,Énergie solaire,Énergie,6439,4.5,Google Trends
+400,2025-12-11,Énergie solaire,Énergie,4161,3.8,Réseaux sociaux (Facebook/LinkedIn)

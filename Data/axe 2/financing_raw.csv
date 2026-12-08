@@ -1,0 +1,301 @@
+﻿id,institution,sector,amount_MDT,financing_type,year
+1,BNA,Transport,152.2,Fonds d'investissement,2020
+2,BEST Lease,Fintech,100.76,Capital-risque,2020
+3,STB,Industrie,74.63,Capital-risque,2021
+4,SICAR Tunis,Commerce,165.93,Capital-risque,2023
+5,SICAR Tunis,Immobilier,165.09,Fonds d'investissement,2021
+6,Tunisie Leasing,Tourisme,160.0,Obligation,2024
+7,BEST Lease,Industrie,37.75,Capital-risque,2018
+8,BIAT,Énergie,179.6,Fonds d'investissement,2018
+9,BIAT,Santé,55.26,Obligation,2019
+10,BTL,Santé,175.01,Microcrédit,2023
+11,STB,Fintech,83.37,Obligation,2022
+12,BEST Lease,Santé,94.83,Capital-risque,2021
+13,Arab Tunisian Lease,Immobilier,4.39,Leasing,2018
+14,STB,TIC,167.01,Microcrédit,2023
+15,UIB,Énergie,115.78,Obligation,2023
+16,Hannibal Lease,Tourisme,97.28,Obligation,2023
+17,SICAR Tunis,Commerce,89.11,Fonds d'investissement,2022
+18,Attijari Bank,Fintech,34.43,Fonds d'investissement,2019
+19,BTL,Tourisme,194.15,Crédit,2019
+20,UIB,Fintech,91.24,Leasing,2022
+21,BEST Lease,Santé,142.39,Fonds d'investissement,2019
+22,Attijari Bank,Transport,138.6,Obligation,2024
+23,Attijari Bank,Santé,47.66,Crédit,2020
+24,Tunisie Leasing,Santé,88.23,Fonds d'investissement,2019
+25,BNA,Commerce,141.46,Obligation,2020
+26,UIB,Santé,74.65,Microcrédit,2019
+27,SICAR Tunis,Fintech,24.39,Crédit,2021
+28,BEST Lease,Assurance,153.73,Capital-risque,2020
+29,Attijari Bank,Agriculture,194.03,Microcrédit,2022
+30,UIB,Immobilier,141.12,Capital-risque,2020
+31,Hannibal Lease,Éducation,133.41,Microcrédit,2023
+32,BEST Lease,Assurance,67.8,Crédit,2023
+33,BTL,Agriculture,27.97,Microcrédit,2018
+34,Amen Bank,Agriculture,80.39,Leasing,2021
+35,UIB,Industrie,65.34,Microcrédit,2023
+36,BNA,Éducation,105.33,Fonds d'investissement,2019
+37,STB,Industrie,107.73,Capital-risque,2023
+38,Biat Leasing,Industrie,195.17,Capital-risque,2019
+39,BTL,Tourisme,120.67,Microcrédit,2018
+40,BEST Lease,Immobilier,72.28,Leasing,2023
+41,CIL,Énergie,73.99,Fonds d'investissement,2018
+42,Amen Bank,Tourisme,70.34,Capital-risque,2024
+43,SICAR Tunis,Industrie,43.22,Capital-risque,2023
+44,BT,Assurance,57.8,Obligation,2021
+45,Arab Tunisian Lease,Énergie,28.0,Microcrédit,2022
+46,BIAT,Santé,41.64,Capital-risque,2024
+47,SICAR Tunis,Tourisme,13.32,Microcrédit,2024
+48,BT,Industrie,1.42,Obligation,2020
+49,BT,Santé,111.21,Obligation,2022
+50,Hannibal Lease,Santé,39.93,Capital-risque,2020
+51,SICAR Tunis,Assurance,8.54,Fonds d'investissement,2024
+52,Tunisie Leasing,Fintech,98.87,Obligation,2021
+53,BNA,Agriculture,158.26,Leasing,2020
+54,Amen Bank,Immobilier,166.87,Capital-risque,2018
+55,Biat Leasing,Immobilier,178.55,Capital-risque,2019
+56,BTL,Transport,128.99,Crédit,2018
+57,Hannibal Lease,Fintech,98.66,Crédit,2022
+58,Arab Tunisian Lease,Tourisme,116.26,Microcrédit,2021
+59,CIL,Fintech,125.64,Capital-risque,2023
+60,CIL,Industrie,74.7,Obligation,2022
+61,STB,Fintech,32.65,Crédit,2019
+62,UIB,Assurance,175.68,Leasing,2020
+63,Attijari Bank,Agriculture,54.61,Capital-risque,2023
+64,BEST Lease,Tourisme,9.84,Fonds d'investissement,2022
+65,Biat Leasing,Industrie,102.82,Obligation,2019
+66,Hannibal Lease,Industrie,119.79,Leasing,2022
+67,UIB,Tourisme,165.38,Obligation,2024
+68,Amen Bank,Fintech,137.12,Obligation,2020
+69,BIAT,Commerce,116.05,Leasing,2018
+70,Attijari Bank,Commerce,56.36,Capital-risque,2021
+71,UIB,Santé,20.57,Leasing,2022
+72,BNA,TIC,159.04,Microcrédit,2022
+73,Arab Tunisian Lease,Commerce,169.23,Obligation,2022
+74,Arab Tunisian Lease,Industrie,83.53,Crédit,2018
+75,CIL,Santé,184.69,Capital-risque,2020
+76,Amen Bank,Transport,72.58,Capital-risque,2022
+77,SICAR Tunis,Tourisme,34.52,Fonds d'investissement,2018
+78,Arab Tunisian Lease,Industrie,44.55,Obligation,2019
+79,Arab Tunisian Lease,TIC,61.55,Leasing,2019
+80,BIAT,Énergie,138.19,Crédit,2018
+81,STB,Assurance,151.49,Crédit,2019
+82,BIAT,Agriculture,158.63,Microcrédit,2022
+83,STB,Assurance,23.87,Fonds d'investissement,2018
+84,BIAT,Fintech,133.55,Crédit,2024
+85,BIAT,Éducation,41.16,Leasing,2019
+86,Biat Leasing,Tourisme,5.95,Leasing,2024
+87,Arab Tunisian Lease,Fintech,189.76,Fonds d'investissement,2020
+88,Attijari Bank,Commerce,156.18,Microcrédit,2019
+89,SICAR Tunis,Éducation,13.76,Microcrédit,2024
+90,STB,Commerce,43.48,Leasing,2020
+91,Attijari Bank,Commerce,0.97,Obligation,2018
+92,BEST Lease,TIC,184.1,Obligation,2021
+93,UIB,Transport,117.92,Capital-risque,2023
+94,BIAT,Santé,166.96,Capital-risque,2021
+95,BNA,Commerce,45.59,Crédit,2024
+96,UIB,Industrie,93.23,Microcrédit,2019
+97,BTL,Tourisme,140.98,Microcrédit,2023
+98,STB,Industrie,65.69,Crédit,2021
+99,Amen Bank,Assurance,120.12,Fonds d'investissement,2023
+100,CIL,Assurance,45.25,Capital-risque,2020
+101,CIL,Énergie,37.84,Crédit,2024
+102,Hannibal Lease,Assurance,187.82,Fonds d'investissement,2019
+103,STB,Immobilier,98.38,Crédit,2021
+104,BTL,Commerce,131.74,Crédit,2018
+105,Attijari Bank,Énergie,80.18,Microcrédit,2018
+106,Arab Tunisian Lease,Santé,13.04,Leasing,2020
+107,BNA,Éducation,168.82,Capital-risque,2018
+108,BNA,Énergie,145.07,Fonds d'investissement,2024
+109,Arab Tunisian Lease,Éducation,118.77,Obligation,2021
+110,UIB,Assurance,133.37,Capital-risque,2021
+111,SICAR Tunis,Fintech,29.56,Capital-risque,2018
+112,BIAT,Fintech,97.92,Leasing,2023
+113,Attijari Bank,Agriculture,20.01,Crédit,2024
+114,BIAT,Assurance,135.65,Leasing,2021
+115,Tunisie Leasing,Immobilier,65.46,Fonds d'investissement,2022
+116,Tunisie Leasing,Industrie,152.06,Obligation,2024
+117,SICAR Tunis,Assurance,158.57,Leasing,2020
+118,Biat Leasing,Assurance,98.1,Fonds d'investissement,2022
+119,UIB,Commerce,109.37,Crédit,2021
+120,BEST Lease,Industrie,76.79,Fonds d'investissement,2024
+121,BT,Assurance,91.99,Crédit,2019
+122,SICAR Tunis,Immobilier,172.09,Fonds d'investissement,2023
+123,Attijari Bank,Assurance,86.19,Fonds d'investissement,2023
+124,BT,Assurance,152.83,Microcrédit,2023
+125,BTL,Immobilier,110.8,Microcrédit,2022
+126,BTL,Assurance,112.49,Leasing,2022
+127,STB,Énergie,52.75,Microcrédit,2021
+128,Tunisie Leasing,Immobilier,70.62,Fonds d'investissement,2020
+129,STB,Agriculture,118.13,Leasing,2024
+130,UIB,Tourisme,161.93,Microcrédit,2018
+131,Hannibal Lease,Immobilier,68.32,Crédit,2021
+132,UIB,Tourisme,82.44,Crédit,2023
+133,BNA,TIC,47.0,Fonds d'investissement,2022
+134,BIAT,Transport,13.19,Fonds d'investissement,2018
+135,UIB,Santé,4.04,Fonds d'investissement,2018
+136,BTL,Immobilier,172.69,Microcrédit,2022
+137,BEST Lease,Énergie,53.4,Obligation,2021
+138,Tunisie Leasing,Agriculture,197.15,Capital-risque,2022
+139,BT,Tourisme,114.55,Capital-risque,2018
+140,Arab Tunisian Lease,Immobilier,41.26,Capital-risque,2022
+141,Hannibal Lease,Immobilier,67.97,Microcrédit,2020
+142,UIB,Énergie,40.43,Obligation,2024
+143,Hannibal Lease,Industrie,168.09,Microcrédit,2019
+144,Amen Bank,Fintech,9.6,Microcrédit,2021
+145,Hannibal Lease,TIC,124.95,Crédit,2023
+146,CIL,Éducation,19.04,Fonds d'investissement,2020
+147,BIAT,Éducation,160.26,Capital-risque,2021
+148,BNA,Tourisme,159.15,Obligation,2024
+149,Amen Bank,Commerce,160.84,Capital-risque,2023
+150,SICAR Tunis,Tourisme,40.1,Capital-risque,2020
+151,Tunisie Leasing,Commerce,90.7,Microcrédit,2019
+152,BEST Lease,Agriculture,125.61,Microcrédit,2024
+153,Attijari Bank,Éducation,99.89,Obligation,2024
+154,Arab Tunisian Lease,Assurance,53.66,Obligation,2022
+155,Hannibal Lease,Éducation,170.57,Capital-risque,2022
+156,Arab Tunisian Lease,Immobilier,12.07,Leasing,2020
+157,BTL,Santé,48.15,Obligation,2023
+158,Hannibal Lease,Fintech,168.84,Capital-risque,2020
+159,CIL,Industrie,126.82,Capital-risque,2020
+160,CIL,Fintech,129.24,Fonds d'investissement,2023
+161,Tunisie Leasing,TIC,81.23,Crédit,2019
+162,BNA,Agriculture,49.19,Fonds d'investissement,2021
+163,BTL,Commerce,198.26,Capital-risque,2023
+164,BEST Lease,Agriculture,40.48,Fonds d'investissement,2019
+165,STB,Fintech,157.96,Fonds d'investissement,2023
+166,SICAR Tunis,Santé,128.89,Crédit,2023
+167,BTL,Agriculture,11.16,Crédit,2020
+168,Tunisie Leasing,Fintech,173.45,Capital-risque,2020
+169,Biat Leasing,Immobilier,177.16,Capital-risque,2024
+170,Arab Tunisian Lease,Santé,47.28,Microcrédit,2023
+171,SICAR Tunis,Industrie,104.44,Microcrédit,2024
+172,BEST Lease,Commerce,50.44,Crédit,2019
+173,Tunisie Leasing,Industrie,154.66,Fonds d'investissement,2020
+174,CIL,Éducation,147.47,Obligation,2023
+175,BNA,Énergie,43.68,Crédit,2019
+176,BNA,Fintech,87.95,Fonds d'investissement,2024
+177,Tunisie Leasing,Agriculture,98.12,Fonds d'investissement,2023
+178,BIAT,Tourisme,109.19,Capital-risque,2023
+179,BNA,Fintech,175.9,Leasing,2020
+180,BTL,Transport,73.61,Fonds d'investissement,2018
+181,Biat Leasing,Éducation,7.06,Obligation,2023
+182,Hannibal Lease,Agriculture,138.17,Obligation,2019
+183,Amen Bank,Commerce,77.0,Obligation,2023
+184,UIB,Immobilier,24.5,Leasing,2024
+185,BTL,Énergie,1.67,Capital-risque,2020
+186,Amen Bank,Industrie,187.27,Leasing,2020
+187,BNA,Santé,183.19,Obligation,2020
+188,BEST Lease,Immobilier,81.32,Crédit,2020
+189,CIL,Industrie,164.66,Capital-risque,2021
+190,Arab Tunisian Lease,Énergie,185.31,Fonds d'investissement,2023
+191,BT,Industrie,164.9,Obligation,2020
+192,SICAR Tunis,Industrie,70.44,Microcrédit,2023
+193,CIL,Commerce,147.58,Capital-risque,2023
+194,STB,Agriculture,128.31,Leasing,2023
+195,BTL,Immobilier,27.3,Capital-risque,2019
+196,Biat Leasing,Fintech,62.81,Crédit,2018
+197,Attijari Bank,TIC,103.32,Obligation,2024
+198,Attijari Bank,Éducation,137.18,Fonds d'investissement,2021
+199,BTL,Transport,26.79,Leasing,2023
+200,Tunisie Leasing,Tourisme,159.93,Leasing,2018
+201,BT,Tourisme,36.46,Capital-risque,2024
+202,BEST Lease,Éducation,44.97,Crédit,2022
+203,Biat Leasing,Éducation,125.36,Crédit,2021
+204,BNA,Fintech,140.28,Leasing,2018
+205,BT,Éducation,85.84,Fonds d'investissement,2019
+206,BIAT,Tourisme,34.11,Microcrédit,2018
+207,STB,Transport,105.21,Capital-risque,2024
+208,Biat Leasing,Assurance,23.79,Obligation,2019
+209,BNA,Fintech,57.66,Capital-risque,2021
+210,Attijari Bank,Énergie,171.28,Microcrédit,2019
+211,CIL,Fintech,145.37,Leasing,2021
+212,Attijari Bank,Énergie,158.51,Crédit,2020
+213,Amen Bank,TIC,123.57,Leasing,2020
+214,Tunisie Leasing,Immobilier,129.48,Crédit,2018
+215,BTL,Santé,174.3,Obligation,2021
+216,Biat Leasing,TIC,142.7,Obligation,2021
+217,Arab Tunisian Lease,Éducation,51.32,Crédit,2022
+218,STB,Agriculture,66.64,Leasing,2021
+219,BEST Lease,Tourisme,199.35,Obligation,2024
+220,Tunisie Leasing,Transport,149.67,Crédit,2018
+221,Amen Bank,Commerce,123.97,Fonds d'investissement,2021
+222,Biat Leasing,Tourisme,26.53,Microcrédit,2018
+223,Tunisie Leasing,Santé,52.13,Microcrédit,2021
+224,BEST Lease,Tourisme,175.59,Leasing,2018
+225,UIB,Transport,106.13,Leasing,2020
+226,BIAT,Tourisme,8.93,Leasing,2021
+227,CIL,Fintech,149.59,Capital-risque,2020
+228,BEST Lease,Fintech,122.63,Fonds d'investissement,2022
+229,UIB,Énergie,178.55,Fonds d'investissement,2023
+230,BTL,Santé,111.18,Obligation,2023
+231,Hannibal Lease,Assurance,10.74,Leasing,2018
+232,BNA,Santé,7.27,Fonds d'investissement,2019
+233,Arab Tunisian Lease,Assurance,87.34,Capital-risque,2018
+234,BTL,Tourisme,197.76,Microcrédit,2021
+235,BTL,Assurance,22.59,Obligation,2024
+236,Attijari Bank,Industrie,69.99,Leasing,2024
+237,Amen Bank,Santé,167.01,Obligation,2022
+238,CIL,Fintech,112.69,Obligation,2022
+239,BNA,Éducation,199.6,Crédit,2022
+240,Hannibal Lease,Éducation,36.2,Crédit,2019
+241,Hannibal Lease,Assurance,135.41,Fonds d'investissement,2018
+242,Amen Bank,Immobilier,196.27,Crédit,2021
+243,UIB,Éducation,185.84,Crédit,2024
+244,UIB,Santé,5.87,Capital-risque,2024
+245,Arab Tunisian Lease,Immobilier,96.02,Obligation,2020
+246,Tunisie Leasing,Immobilier,1.26,Crédit,2023
+247,Tunisie Leasing,Assurance,65.05,Obligation,2023
+248,BEST Lease,Éducation,25.95,Crédit,2024
+249,Biat Leasing,Fintech,64.7,Crédit,2023
+250,BIAT,Commerce,190.38,Capital-risque,2018
+251,BT,Fintech,35.68,Capital-risque,2018
+252,STB,TIC,32.67,Capital-risque,2020
+253,Biat Leasing,Immobilier,30.91,Fonds d'investissement,2021
+254,Hannibal Lease,Énergie,147.2,Fonds d'investissement,2023
+255,Tunisie Leasing,Santé,71.87,Crédit,2024
+256,UIB,Commerce,40.05,Capital-risque,2021
+257,BTL,Fintech,112.66,Capital-risque,2018
+258,Hannibal Lease,Énergie,162.22,Microcrédit,2019
+259,BT,Immobilier,85.26,Crédit,2022
+260,UIB,Assurance,135.32,Obligation,2023
+261,Arab Tunisian Lease,Santé,186.14,Microcrédit,2023
+262,Biat Leasing,Commerce,16.89,Capital-risque,2021
+263,BIAT,Assurance,60.15,Leasing,2023
+264,BEST Lease,Fintech,168.32,Microcrédit,2021
+265,Amen Bank,Éducation,9.64,Crédit,2018
+266,SICAR Tunis,Industrie,102.18,Capital-risque,2018
+267,BTL,Immobilier,144.09,Fonds d'investissement,2020
+268,Amen Bank,Éducation,16.45,Microcrédit,2018
+269,BIAT,Transport,132.35,Leasing,2024
+270,Attijari Bank,Énergie,9.15,Capital-risque,2023
+271,Amen Bank,Tourisme,117.48,Capital-risque,2024
+272,Biat Leasing,Assurance,124.8,Fonds d'investissement,2020
+273,BEST Lease,Santé,42.29,Crédit,2023
+274,Tunisie Leasing,Fintech,174.34,Crédit,2021
+275,SICAR Tunis,Agriculture,1.27,Crédit,2018
+276,Attijari Bank,Immobilier,95.48,Obligation,2021
+277,CIL,Immobilier,193.16,Microcrédit,2023
+278,BTL,Fintech,123.74,Microcrédit,2020
+279,Arab Tunisian Lease,Immobilier,192.63,Obligation,2021
+280,Hannibal Lease,Fintech,17.62,Leasing,2018
+281,BNA,Industrie,163.21,Obligation,2019
+282,CIL,Agriculture,41.92,Obligation,2019
+283,Biat Leasing,TIC,87.21,Obligation,2024
+284,Hannibal Lease,Commerce,38.26,Fonds d'investissement,2024
+285,BTL,Santé,94.85,Crédit,2018
+286,Attijari Bank,Santé,147.78,Capital-risque,2021
+287,BTL,Agriculture,171.97,Microcrédit,2019
+288,BNA,Fintech,113.93,Capital-risque,2018
+289,UIB,Agriculture,20.62,Obligation,2021
+290,BT,Assurance,147.44,Microcrédit,2023
+291,SICAR Tunis,Fintech,7.5,Capital-risque,2021
+292,SICAR Tunis,Éducation,144.95,Obligation,2024
+293,CIL,Assurance,46.46,Crédit,2022
+294,STB,Énergie,115.32,Microcrédit,2018
+295,Amen Bank,Immobilier,83.49,Capital-risque,2018
+296,BTL,Éducation,187.8,Fonds d'investissement,2021
+297,Arab Tunisian Lease,Énergie,4.26,Fonds d'investissement,2023
+298,BNA,Assurance,68.84,Leasing,2022
+299,BNA,Éducation,181.82,Fonds d'investissement,2022
+300,CIL,Transport,131.43,Leasing,2020

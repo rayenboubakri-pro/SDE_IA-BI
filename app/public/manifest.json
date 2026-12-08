@@ -1,0 +1,22 @@
+{
+  "short_name": "SDE",
+  "name": "Strategic Decision Engine - L'intelligence stratégique pour la Tunisie",
+  "icons": [
+    {
+      "src": "img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6A1B9A",
+  "background_color": "#000000"
+}

@@ -1,0 +1,401 @@
+﻿id,company_name,news_title,news_category,publication_date,source
+1,Tunisie Telecom,Tunisie Telecom annonce un partenariat avec Sidi Bouzid,Financement,2024-07-31,Mosaique FM
+2,Carthage Cement,Carthage Cement déploie une nouvelle plateforme digitale Sidi Bouzid,Fusion,2022-06-20,Kapitalis
+3,Sotumag,Sotumag ouvre une agence à Kasserine,Innovation,2020-02-01,Leaders
+4,Géant Tunisie,Géant Tunisie lance un nouveau service Ariana,Fusion,2022-03-04,TAP
+5,UIB,UIB lance un nouveau service Tunis,Fusion,2018-02-14,Leaders
+6,Monoprix Tunisie,Monoprix Tunisie renforce sa présence à l'export vers Siliana,Fusion,2020-08-10,Business News TN
+7,SIAME,SIAME signe un accord avec Zaghouan,Expansion,2023-11-30,Webmanagercenter
+8,Délice Holding,Délice Holding recrute 200 ingénieurs à Monastir,Recrutement,2018-11-03,Mosaique FM
+9,GAT Assurances,GAT Assurances inaugure son centre de R&D à Kasserine,Expansion,2020-03-18,Kapitalis
+10,Planet,Planet renforce sa présence à l'export vers Sfax,Financement,2022-09-22,Business News TN
+11,Sotumag,Sotumag renforce sa présence à l'export vers Gabès,Recrutement,2021-08-31,Mosaique FM
+12,Géant Tunisie,Géant Tunisie déploie une nouvelle plateforme digitale Tunis,Financement,2018-03-15,Kapitalis
+13,Hexabyte,Hexabyte signe un accord avec Bizerte,Innovation,2018-06-01,Kapitalis
+14,BT,BT annonce un partenariat avec Sousse,Export,2019-01-25,Mosaique FM
+15,Amen Bank,Amen Bank signe un accord avec Kasserine,Fusion,2022-06-28,Business News TN
+16,Electrostar,Electrostar inaugure son centre de R&D à Mahdia,Recrutement,2018-07-12,Mosaique FM
+17,Amen Bank,Amen Bank renforce sa présence à l'export vers Mahdia,Partenariat,2022-03-12,Business News TN
+18,BIAT,BIAT lève des fonds auprès d'investisseurs étrangers Sfax,Acquisition,2019-07-23,Business News TN
+19,UIB,UIB obtient la certification ISO 9001 Gafsa,Nouveau produit,2018-12-27,Webmanagercenter
+20,El Fouladh,El Fouladh recrute 200 ingénieurs à Tunis,Acquisition,2020-11-29,Kapitalis
+21,Sotumag,Sotumag annonce un partenariat avec Ben Arous,Partenariat,2020-12-16,Leaders
+22,Toyota Tunisie,Toyota Tunisie obtient la certification ISO 9001 Monastir,Nouveau produit,2019-07-19,Shems FM
+23,Sotumag,Sotumag ouvre une agence à Kasserine,Nouveau produit,2024-07-20,Mosaique FM
+24,Carte,Carte lance un nouveau service Sidi Bouzid,Certification,2020-09-12,Shems FM
+25,Planet,Planet signe un accord avec Kasserine,Export,2020-07-14,Business News TN
+26,STEG,STEG signe un accord avec Sousse,Fusion,2024-04-06,Webmanagercenter
+27,Monoprix Tunisie,Monoprix Tunisie lance un nouveau service Sousse,Export,2018-09-04,Webmanagercenter
+28,Poulina Group,Poulina Group lève des fonds auprès d'investisseurs étrangers Kef,Innovation,2020-02-09,Shems FM
+29,Délice Holding,Délice Holding inaugure son centre de R&D à Ariana,Recrutement,2023-12-02,Leaders
+30,Amen Bank,Amen Bank renforce sa présence à l'export vers Bizerte,Certification,2019-03-09,TAP
+31,Carrefour Tunisie,Carrefour Tunisie inaugure son centre de R&D à Nabeul,Export,2024-12-16,Webmanagercenter
+32,Sotuver,Sotuver lève des fonds auprès d'investisseurs étrangers Sousse,Financement,2022-09-29,TAP
+33,Amen Bank,Amen Bank déploie une nouvelle plateforme digitale Kairouan,Nouveau produit,2023-03-04,Business News TN
+34,Sotumag,Sotumag lève des fonds auprès d'investisseurs étrangers Tunis,Export,2020-02-06,Managers
+35,BIAT,BIAT renforce sa présence à l'export vers Sidi Bouzid,Export,2021-12-12,Managers
+36,Sotumag,Sotumag recrute 200 ingénieurs à Sousse,Fusion,2022-11-03,Webmanagercenter
+37,One Tech Group,One Tech Group obtient la certification ISO 9001 Sidi Bouzid,Innovation,2023-09-12,Leaders
+38,Attijari Bank,Attijari Bank renforce sa présence à l'export vers Monastir,Fusion,2019-02-05,Kapitalis
+39,SIAME,SIAME obtient la certification ISO 9001 Ariana,Financement,2020-02-15,Mosaique FM
+40,Ooredoo Tunisie,Ooredoo Tunisie déploie une nouvelle plateforme digitale Monastir,Certification,2024-10-24,Shems FM
+41,Icone,Icone obtient la certification ISO 9001 Kairouan,Acquisition,2020-10-16,Business News TN
+42,Carrefour Tunisie,Carrefour Tunisie lance un nouveau service Sfax,Acquisition,2024-06-14,Managers
+43,Géant Tunisie,Géant Tunisie lance un nouveau service Tozeur,Partenariat,2021-02-02,Webmanagercenter
+44,Toyota Tunisie,Toyota Tunisie obtient la certification ISO 9001 Nabeul,Innovation,2019-02-19,Webmanagercenter
+45,SONEDE,SONEDE renforce sa présence à l'export vers Ariana,Nouveau produit,2020-04-13,Leaders
+46,Carthage Cement,Carthage Cement déploie une nouvelle plateforme digitale Ben Arous,Acquisition,2019-01-22,TAP
+47,GlobalNet,GlobalNet déploie une nouvelle plateforme digitale Mahdia,Financement,2020-09-04,TAP
+48,UIB,UIB lance un nouveau service Gabès,Nouveau produit,2021-09-22,Shems FM
+49,One Tech Group,One Tech Group annonce un partenariat avec Mahdia,Innovation,2021-09-30,Kapitalis
+50,Ooredoo Tunisie,Ooredoo Tunisie signe un accord avec Sousse,Nouveau produit,2018-02-09,Leaders
+51,Topnet,Topnet déploie une nouvelle plateforme digitale Tunis,Export,2020-10-10,Shems FM
+52,Sotumag,Sotumag annonce un partenariat avec Tunis,Recrutement,2021-04-05,Webmanagercenter
+53,Icone,Icone recrute 200 ingénieurs à Gabès,Nouveau produit,2019-01-20,Business News TN
+54,Amen Bank,Amen Bank inaugure son centre de R&D à Kef,Export,2021-12-07,Managers
+55,Planet,Planet signe un accord avec Médenine,Export,2018-02-25,Leaders
+56,Amen Bank,Amen Bank inaugure son centre de R&D à Sidi Bouzid,Recrutement,2023-06-07,Business News TN
+57,SONEDE,SONEDE recrute 200 ingénieurs à Tunis,Nouveau produit,2022-08-08,Webmanagercenter
+58,One Tech Group,One Tech Group inaugure son centre de R&D à Mahdia,Acquisition,2020-09-27,Mosaique FM
+59,El Fouladh,El Fouladh lève des fonds auprès d'investisseurs étrangers Sousse,Expansion,2022-03-28,Business News TN
+60,SONEDE,SONEDE recrute 200 ingénieurs à Kef,Certification,2019-12-18,Managers
+61,Ciments de Bizerte,Ciments de Bizerte inaugure son centre de R&D à Nabeul,Recrutement,2022-09-06,Managers
+62,Amen Bank,Amen Bank lève des fonds auprès d'investisseurs étrangers Sfax,Recrutement,2023-11-01,Leaders
+63,Toyota Tunisie,Toyota Tunisie lance un nouveau service Jendouba,Export,2024-05-10,Leaders
+64,Carthage Cement,Carthage Cement lance un nouveau service Tunis,Export,2019-08-26,Shems FM
+65,One Tech Group,One Tech Group recrute 200 ingénieurs à Ben Arous,Recrutement,2024-04-05,TAP
+66,Amen Bank,Amen Bank renforce sa présence à l'export vers Ben Arous,Partenariat,2021-04-22,Kapitalis
+67,Hexabyte,Hexabyte annonce un partenariat avec Ariana,Financement,2024-08-26,Business News TN
+68,Attijari Bank,Attijari Bank renforce sa présence à l'export vers Ben Arous,Acquisition,2022-10-29,Leaders
+69,Poulina Group,Poulina Group annonce un partenariat avec Monastir,Nouveau produit,2021-12-05,Managers
+70,GlobalNet,GlobalNet recrute 200 ingénieurs à Bizerte,Partenariat,2021-01-13,TAP
+71,Orange Tunisie,Orange Tunisie obtient la certification ISO 9001 Siliana,Partenariat,2021-04-06,Webmanagercenter
+72,STB,STB renforce sa présence à l'export vers Médenine,Expansion,2022-05-02,Mosaique FM
+73,Sotuver,Sotuver lance un nouveau service Monastir,Financement,2024-09-11,Managers
+74,Ooredoo Tunisie,Ooredoo Tunisie déploie une nouvelle plateforme digitale Jendouba,Fusion,2024-06-26,TAP
+75,Orange Tunisie,Orange Tunisie signe un accord avec Bizerte,Innovation,2024-03-20,Webmanagercenter
+76,Amen Bank,Amen Bank signe un accord avec Sousse,Financement,2024-05-10,Shems FM
+77,Batam,Batam ouvre une agence à Nabeul,Innovation,2019-01-29,TAP
+78,Icone,Icone renforce sa présence à l'export vers Kasserine,Certification,2022-01-04,Shems FM
+79,Ciments de Bizerte,Ciments de Bizerte obtient la certification ISO 9001 Kef,Innovation,2022-08-08,Shems FM
+80,BIAT,BIAT recrute 200 ingénieurs à Tunis,Innovation,2018-12-29,TAP
+81,Toyota Tunisie,Toyota Tunisie signe un accord avec Gafsa,Recrutement,2023-09-29,Leaders
+82,Somocer,Somocer déploie une nouvelle plateforme digitale Tozeur,Recrutement,2021-04-16,Kapitalis
+83,Sotuver,Sotuver ouvre une agence à Nabeul,Acquisition,2023-03-11,Shems FM
+84,Attijari Bank,Attijari Bank lance un nouveau service Sfax,Financement,2019-03-15,Leaders
+85,Fiat Tunisie,Fiat Tunisie lance un nouveau service Ben Arous,Recrutement,2023-05-27,Leaders
+86,Attijari Bank,Attijari Bank lance un nouveau service Siliana,Certification,2018-08-06,Webmanagercenter
+87,Icone,Icone ouvre une agence à Tozeur,Export,2019-07-13,Webmanagercenter
+88,One Tech Group,One Tech Group signe un accord avec Ben Arous,Acquisition,2023-06-10,Webmanagercenter
+89,Sotumag,Sotumag lance un nouveau service Tunis,Nouveau produit,2024-10-09,Business News TN
+90,Icone,Icone lance un nouveau service Gafsa,Expansion,2019-03-01,Shems FM
+91,BIAT,BIAT recrute 200 ingénieurs à Kef,Innovation,2018-08-16,Business News TN
+92,Amen Bank,Amen Bank obtient la certification ISO 9001 Mahdia,Nouveau produit,2020-08-20,Managers
+93,Toyota Tunisie,Toyota Tunisie renforce sa présence à l'export vers Zaghouan,Partenariat,2022-11-06,TAP
+94,BIAT,BIAT ouvre une agence à Bizerte,Expansion,2019-12-01,Webmanagercenter
+95,Topnet,Topnet renforce sa présence à l'export vers Ben Arous,Financement,2019-02-14,Shems FM
+96,El Fouladh,El Fouladh signe un accord avec Nabeul,Innovation,2019-03-16,Shems FM
+97,STAR Assurances,STAR Assurances obtient la certification ISO 9001 Bizerte,Acquisition,2021-03-06,Shems FM
+98,Sotumag,Sotumag déploie une nouvelle plateforme digitale Nabeul,Acquisition,2024-07-05,Managers
+99,STB,STB déploie une nouvelle plateforme digitale Kef,Acquisition,2021-12-23,TAP
+100,Hexabyte,Hexabyte renforce sa présence à l'export vers Monastir,Acquisition,2019-10-11,Leaders
+101,GlobalNet,GlobalNet recrute 200 ingénieurs à Ariana,Fusion,2023-11-21,Mosaique FM
+102,GlobalNet,GlobalNet lance un nouveau service Gabès,Nouveau produit,2021-12-12,Leaders
+103,Hexabyte,Hexabyte ouvre une agence à Monastir,Financement,2022-06-02,Business News TN
+104,Topnet,Topnet obtient la certification ISO 9001 Mahdia,Recrutement,2020-01-09,Managers
+105,Somocer,Somocer inaugure son centre de R&D à Siliana,Recrutement,2021-11-26,Mosaique FM
+106,BNA,BNA annonce un partenariat avec Tunis,Nouveau produit,2020-08-07,Business News TN
+107,Délice Holding,Délice Holding renforce sa présence à l'export vers Mahdia,Fusion,2020-08-06,Webmanagercenter
+108,Délice Holding,Délice Holding ouvre une agence à Nabeul,Innovation,2018-09-21,Kapitalis
+109,Toyota Tunisie,Toyota Tunisie signe un accord avec Kairouan,Acquisition,2018-10-26,Shems FM
+110,El Fouladh,El Fouladh déploie une nouvelle plateforme digitale Tunis,Nouveau produit,2021-08-08,Business News TN
+111,Carte,Carte obtient la certification ISO 9001 Bizerte,Recrutement,2024-03-29,Webmanagercenter
+112,Orange Tunisie,Orange Tunisie signe un accord avec Mahdia,Export,2021-03-17,Webmanagercenter
+113,Orange Tunisie,Orange Tunisie ouvre une agence à Jendouba,Certification,2020-02-27,Business News TN
+114,Kia Tunisie,Kia Tunisie annonce un partenariat avec Kairouan,Expansion,2018-05-17,TAP
+115,Poulina Group,Poulina Group inaugure son centre de R&D à Jendouba,Recrutement,2024-02-17,Business News TN
+116,BT,BT ouvre une agence à Sidi Bouzid,Export,2020-02-18,Webmanagercenter
+117,Noor Scooters,Noor Scooters renforce sa présence à l'export vers Sidi Bouzid,Fusion,2021-12-31,TAP
+118,BNA,BNA renforce sa présence à l'export vers Jendouba,Innovation,2018-10-18,Business News TN
+119,Somocer,Somocer recrute 200 ingénieurs à Ben Arous,Partenariat,2019-04-29,Shems FM
+120,Carrefour Tunisie,Carrefour Tunisie annonce un partenariat avec Zaghouan,Certification,2021-09-17,Kapitalis
+121,Carrefour Tunisie,Carrefour Tunisie signe un accord avec Monastir,Innovation,2022-01-05,Business News TN
+122,Tunisie Telecom,Tunisie Telecom signe un accord avec Sousse,Certification,2024-06-14,Webmanagercenter
+123,Icone,Icone déploie une nouvelle plateforme digitale Sidi Bouzid,Financement,2022-06-24,Kapitalis
+124,Batam,Batam lance un nouveau service Siliana,Export,2020-12-13,Kapitalis
+125,STB,STB inaugure son centre de R&D à Jendouba,Financement,2020-04-01,Leaders
+126,Attijari Bank,Attijari Bank ouvre une agence à Ariana,Certification,2021-09-12,Kapitalis
+127,Géant Tunisie,Géant Tunisie renforce sa présence à l'export vers Sousse,Recrutement,2024-11-03,Kapitalis
+128,Ciments de Bizerte,Ciments de Bizerte lance un nouveau service Jendouba,Recrutement,2024-11-13,Business News TN
+129,Electrostar,Electrostar renforce sa présence à l'export vers Bizerte,Financement,2018-06-20,Business News TN
+130,STB,STB renforce sa présence à l'export vers Sidi Bouzid,Expansion,2021-12-05,Mosaique FM
+131,Topnet,Topnet signe un accord avec Gafsa,Acquisition,2018-08-15,Kapitalis
+132,Orange Tunisie,Orange Tunisie recrute 200 ingénieurs à Zaghouan,Innovation,2018-03-16,Shems FM
+133,Attijari Bank,Attijari Bank obtient la certification ISO 9001 Nabeul,Nouveau produit,2022-10-27,Mosaique FM
+134,Electrostar,Electrostar ouvre une agence à Kairouan,Export,2019-04-29,Leaders
+135,Ciments de Bizerte,Ciments de Bizerte lève des fonds auprès d'investisseurs étrangers Kasserine,Innovation,2018-08-26,Webmanagercenter
+136,Carrefour Tunisie,Carrefour Tunisie lance un nouveau service Siliana,Acquisition,2020-07-19,Mosaique FM
+137,Batam,Batam déploie une nouvelle plateforme digitale Sfax,Acquisition,2020-10-20,Kapitalis
+138,BNA,BNA annonce un partenariat avec Bizerte,Export,2020-01-10,Managers
+139,STB,STB inaugure son centre de R&D à Médenine,Recrutement,2020-09-27,Managers
+140,Somocer,Somocer déploie une nouvelle plateforme digitale Nabeul,Export,2019-05-17,Business News TN
+141,BNA,BNA signe un accord avec Tozeur,Expansion,2023-07-21,Leaders
+142,Carrefour Tunisie,Carrefour Tunisie renforce sa présence à l'export vers Ben Arous,Fusion,2024-03-08,Managers
+143,Géant Tunisie,Géant Tunisie recrute 200 ingénieurs à Monastir,Fusion,2024-01-27,Business News TN
+144,Attijari Bank,Attijari Bank inaugure son centre de R&D à Jendouba,Recrutement,2023-06-15,Managers
+145,Tunisair,Tunisair lève des fonds auprès d'investisseurs étrangers Bizerte,Certification,2020-08-02,Managers
+146,Electrostar,Electrostar lève des fonds auprès d'investisseurs étrangers Kairouan,Fusion,2019-08-05,Kapitalis
+147,Géant Tunisie,Géant Tunisie renforce sa présence à l'export vers Kef,Partenariat,2018-03-29,Shems FM
+148,STB,STB signe un accord avec Monastir,Recrutement,2022-04-23,Managers
+149,Tunisair,Tunisair annonce un partenariat avec Monastir,Recrutement,2022-04-22,Shems FM
+150,BIAT,BIAT obtient la certification ISO 9001 Nabeul,Export,2018-07-01,Webmanagercenter
+151,Monoprix Tunisie,Monoprix Tunisie obtient la certification ISO 9001 Gabès,Innovation,2023-12-22,Kapitalis
+152,Amen Bank,Amen Bank annonce un partenariat avec Tozeur,Fusion,2018-04-17,Leaders
+153,STEG,STEG déploie une nouvelle plateforme digitale Ariana,Acquisition,2021-10-28,Mosaique FM
+154,GAT Assurances,GAT Assurances annonce un partenariat avec Kairouan,Certification,2022-05-09,Managers
+155,Batam,Batam renforce sa présence à l'export vers Jendouba,Recrutement,2024-05-16,Managers
+156,Tunisie Telecom,Tunisie Telecom obtient la certification ISO 9001 Kef,Expansion,2019-06-25,Kapitalis
+157,SONEDE,SONEDE signe un accord avec Sousse,Expansion,2024-02-02,Managers
+158,BT,BT déploie une nouvelle plateforme digitale Nabeul,Acquisition,2024-11-26,Managers
+159,El Fouladh,El Fouladh signe un accord avec Monastir,Recrutement,2018-02-20,Business News TN
+160,Amen Bank,Amen Bank déploie une nouvelle plateforme digitale Kasserine,Financement,2020-01-03,Shems FM
+161,Hexabyte,Hexabyte annonce un partenariat avec Kef,Acquisition,2023-03-26,Kapitalis
+162,Ciments de Bizerte,Ciments de Bizerte renforce sa présence à l'export vers Tozeur,Expansion,2022-08-01,Kapitalis
+163,Kia Tunisie,Kia Tunisie lance un nouveau service Monastir,Recrutement,2024-03-08,Leaders
+164,BNA,BNA renforce sa présence à l'export vers Gabès,Financement,2021-02-05,Managers
+165,Planet,Planet ouvre une agence à Gafsa,Nouveau produit,2019-08-25,Kapitalis
+166,Carrefour Tunisie,Carrefour Tunisie lance un nouveau service Sfax,Nouveau produit,2023-09-07,Shems FM
+167,Kia Tunisie,Kia Tunisie inaugure son centre de R&D à Sfax,Certification,2020-07-22,Kapitalis
+168,STEG,STEG signe un accord avec Tunis,Fusion,2024-01-23,Kapitalis
+169,Fiat Tunisie,Fiat Tunisie lève des fonds auprès d'investisseurs étrangers Médenine,Partenariat,2018-11-14,Shems FM
+170,Sotumag,Sotumag recrute 200 ingénieurs à Sousse,Expansion,2020-04-15,Leaders
+171,Noor Scooters,Noor Scooters inaugure son centre de R&D à Jendouba,Partenariat,2022-10-13,Managers
+172,One Tech Group,One Tech Group annonce un partenariat avec Kasserine,Recrutement,2022-01-15,Leaders
+173,STAR Assurances,STAR Assurances inaugure son centre de R&D à Mahdia,Financement,2024-12-22,Kapitalis
+174,Tunisie Telecom,Tunisie Telecom inaugure son centre de R&D à Sfax,Financement,2019-09-07,Kapitalis
+175,Délice Holding,Délice Holding déploie une nouvelle plateforme digitale Ariana,Fusion,2023-09-24,Leaders
+176,Monoprix Tunisie,Monoprix Tunisie obtient la certification ISO 9001 Siliana,Acquisition,2019-09-07,Mosaique FM
+177,Tunisair,Tunisair lance un nouveau service Gafsa,Recrutement,2023-08-25,Mosaique FM
+178,Batam,Batam lance un nouveau service Sidi Bouzid,Acquisition,2024-10-22,Shems FM
+179,Icone,Icone recrute 200 ingénieurs à Kef,Fusion,2021-01-07,Webmanagercenter
+180,Noor Scooters,Noor Scooters signe un accord avec Gafsa,Fusion,2020-09-22,Leaders
+181,Carrefour Tunisie,Carrefour Tunisie renforce sa présence à l'export vers Kasserine,Partenariat,2020-09-14,Shems FM
+182,STAR Assurances,STAR Assurances inaugure son centre de R&D à Sousse,Fusion,2024-04-14,Business News TN
+183,El Fouladh,El Fouladh renforce sa présence à l'export vers Zaghouan,Expansion,2023-01-13,Mosaique FM
+184,Carrefour Tunisie,Carrefour Tunisie déploie une nouvelle plateforme digitale Bizerte,Certification,2020-09-30,Mosaique FM
+185,Kia Tunisie,Kia Tunisie ouvre une agence à Zaghouan,Financement,2021-03-21,Leaders
+186,UIB,UIB lance un nouveau service Sousse,Innovation,2022-09-21,TAP
+187,Noor Scooters,Noor Scooters renforce sa présence à l'export vers Ariana,Nouveau produit,2023-02-03,Kapitalis
+188,Tunisie Telecom,Tunisie Telecom lance un nouveau service Jendouba,Financement,2024-03-21,Shems FM
+189,Délice Holding,Délice Holding ouvre une agence à Sfax,Innovation,2018-04-09,TAP
+190,BNA,BNA ouvre une agence à Sidi Bouzid,Certification,2022-05-09,Mosaique FM
+191,Ciments de Bizerte,Ciments de Bizerte ouvre une agence à Nabeul,Certification,2020-09-15,Managers
+192,Sotumag,Sotumag inaugure son centre de R&D à Kasserine,Recrutement,2024-10-29,Business News TN
+193,STB,STB lance un nouveau service Médenine,Export,2022-08-02,Shems FM
+194,GAT Assurances,GAT Assurances signe un accord avec Mahdia,Nouveau produit,2020-01-22,Business News TN
+195,One Tech Group,One Tech Group annonce un partenariat avec Siliana,Recrutement,2022-02-24,Shems FM
+196,SIAME,SIAME inaugure son centre de R&D à Kef,Nouveau produit,2023-09-15,Managers
+197,Délice Holding,Délice Holding lève des fonds auprès d'investisseurs étrangers Ben Arous,Export,2021-10-29,Kapitalis
+198,Noor Scooters,Noor Scooters recrute 200 ingénieurs à Sidi Bouzid,Recrutement,2023-09-13,Mosaique FM
+199,Carthage Cement,Carthage Cement inaugure son centre de R&D à Nabeul,Fusion,2020-01-01,TAP
+200,STB,STB lève des fonds auprès d'investisseurs étrangers Jendouba,Certification,2021-02-13,Leaders
+201,Délice Holding,Délice Holding inaugure son centre de R&D à Ben Arous,Nouveau produit,2019-05-01,Managers
+202,SONEDE,SONEDE renforce sa présence à l'export vers Kef,Expansion,2019-11-25,Managers
+203,STEG,STEG déploie une nouvelle plateforme digitale Kairouan,Expansion,2021-02-15,TAP
+204,Délice Holding,Délice Holding lève des fonds auprès d'investisseurs étrangers Tozeur,Certification,2019-11-23,Kapitalis
+205,Fiat Tunisie,Fiat Tunisie annonce un partenariat avec Tozeur,Certification,2020-03-10,Kapitalis
+206,Planet,Planet annonce un partenariat avec Médenine,Expansion,2021-02-28,Mosaique FM
+207,Carte,Carte recrute 200 ingénieurs à Bizerte,Export,2021-04-23,Business News TN
+208,Sotumag,Sotumag renforce sa présence à l'export vers Jendouba,Export,2020-12-13,Business News TN
+209,Somocer,Somocer signe un accord avec Kairouan,Fusion,2018-11-20,Webmanagercenter
+210,BNA,BNA inaugure son centre de R&D à Gabès,Certification,2021-10-05,Managers
+211,Hexabyte,Hexabyte recrute 200 ingénieurs à Sousse,Fusion,2018-06-07,Mosaique FM
+212,Délice Holding,Délice Holding recrute 200 ingénieurs à Kasserine,Expansion,2024-04-05,Kapitalis
+213,Poulina Group,Poulina Group lève des fonds auprès d'investisseurs étrangers Bizerte,Recrutement,2022-03-21,Webmanagercenter
+214,Orange Tunisie,Orange Tunisie signe un accord avec Mahdia,Nouveau produit,2023-06-08,TAP
+215,Planet,Planet signe un accord avec Bizerte,Expansion,2018-12-30,Webmanagercenter
+216,Poulina Group,Poulina Group obtient la certification ISO 9001 Sousse,Export,2024-04-03,Webmanagercenter
+217,Ooredoo Tunisie,Ooredoo Tunisie annonce un partenariat avec Jendouba,Financement,2024-11-17,Mosaique FM
+218,Kia Tunisie,Kia Tunisie lève des fonds auprès d'investisseurs étrangers Médenine,Export,2023-12-13,TAP
+219,Amen Bank,Amen Bank lève des fonds auprès d'investisseurs étrangers Ben Arous,Export,2023-07-01,Mosaique FM
+220,Fiat Tunisie,Fiat Tunisie inaugure son centre de R&D à Tozeur,Export,2021-04-25,Business News TN
+221,Carrefour Tunisie,Carrefour Tunisie lance un nouveau service Ben Arous,Innovation,2023-01-06,Leaders
+222,Géant Tunisie,Géant Tunisie obtient la certification ISO 9001 Kairouan,Nouveau produit,2023-03-19,Leaders
+223,Sotumag,Sotumag inaugure son centre de R&D à Nabeul,Nouveau produit,2023-06-05,Shems FM
+224,Fiat Tunisie,Fiat Tunisie obtient la certification ISO 9001 Gafsa,Acquisition,2021-04-06,Managers
+225,GlobalNet,GlobalNet lève des fonds auprès d'investisseurs étrangers Jendouba,Acquisition,2024-04-22,Leaders
+226,STEG,STEG inaugure son centre de R&D à Jendouba,Innovation,2022-12-16,Mosaique FM
+227,Sotuver,Sotuver signe un accord avec Sfax,Financement,2023-06-12,Webmanagercenter
+228,BT,BT annonce un partenariat avec Ben Arous,Export,2022-08-06,Webmanagercenter
+229,Noor Scooters,Noor Scooters ouvre une agence à Tozeur,Expansion,2019-03-28,Leaders
+230,Somocer,Somocer déploie une nouvelle plateforme digitale Tozeur,Acquisition,2018-03-28,Mosaique FM
+231,Tunisair,Tunisair inaugure son centre de R&D à Médenine,Certification,2018-09-17,Kapitalis
+232,Icone,Icone lève des fonds auprès d'investisseurs étrangers Médenine,Certification,2020-03-23,TAP
+233,Batam,Batam obtient la certification ISO 9001 Gafsa,Financement,2019-10-24,Leaders
+234,BT,BT obtient la certification ISO 9001 Ariana,Certification,2020-10-15,Kapitalis
+235,STB,STB annonce un partenariat avec Sidi Bouzid,Partenariat,2023-08-17,Mosaique FM
+236,Planet,Planet annonce un partenariat avec Gabès,Financement,2021-05-19,Kapitalis
+237,Carrefour Tunisie,Carrefour Tunisie lève des fonds auprès d'investisseurs étrangers Sfax,Financement,2019-05-22,Mosaique FM
+238,Sotuver,Sotuver ouvre une agence à Monastir,Partenariat,2018-11-10,Business News TN
+239,GlobalNet,GlobalNet obtient la certification ISO 9001 Tunis,Acquisition,2024-01-28,TAP
+240,Délice Holding,Délice Holding déploie une nouvelle plateforme digitale Nabeul,Expansion,2024-10-16,Managers
+241,UIB,UIB obtient la certification ISO 9001 Sidi Bouzid,Acquisition,2021-05-22,Managers
+242,Hexabyte,Hexabyte lève des fonds auprès d'investisseurs étrangers Kairouan,Financement,2024-06-18,Shems FM
+243,SIAME,SIAME signe un accord avec Jendouba,Partenariat,2020-06-29,Mosaique FM
+244,Electrostar,Electrostar signe un accord avec Mahdia,Financement,2023-12-25,Webmanagercenter
+245,SIAME,SIAME annonce un partenariat avec Mahdia,Innovation,2022-03-07,Business News TN
+246,Carte,Carte lève des fonds auprès d'investisseurs étrangers Siliana,Acquisition,2022-06-16,Webmanagercenter
+247,Carte,Carte inaugure son centre de R&D à Mahdia,Recrutement,2019-03-23,Managers
+248,BT,BT ouvre une agence à Sousse,Partenariat,2024-04-16,TAP
+249,Monoprix Tunisie,Monoprix Tunisie renforce sa présence à l'export vers Siliana,Expansion,2018-12-10,TAP
+250,Sotuver,Sotuver déploie une nouvelle plateforme digitale Mahdia,Certification,2024-05-09,Webmanagercenter
+251,Attijari Bank,Attijari Bank renforce sa présence à l'export vers Monastir,Innovation,2021-06-29,Leaders
+252,One Tech Group,One Tech Group annonce un partenariat avec Kasserine,Recrutement,2024-09-18,Mosaique FM
+253,Poulina Group,Poulina Group signe un accord avec Ariana,Certification,2023-06-25,Shems FM
+254,UIB,UIB lève des fonds auprès d'investisseurs étrangers Kasserine,Export,2023-06-02,Business News TN
+255,Délice Holding,Délice Holding obtient la certification ISO 9001 Sousse,Innovation,2019-06-06,Kapitalis
+256,Tunisie Telecom,Tunisie Telecom recrute 200 ingénieurs à Kairouan,Nouveau produit,2020-03-19,Shems FM
+257,Sotumag,Sotumag annonce un partenariat avec Jendouba,Export,2019-12-01,Shems FM
+258,Somocer,Somocer recrute 200 ingénieurs à Jendouba,Innovation,2018-02-07,Managers
+259,Sotumag,Sotumag obtient la certification ISO 9001 Ben Arous,Financement,2023-11-11,Leaders
+260,Toyota Tunisie,Toyota Tunisie inaugure son centre de R&D à Siliana,Nouveau produit,2019-08-03,Managers
+261,Icone,Icone lève des fonds auprès d'investisseurs étrangers Zaghouan,Fusion,2023-10-29,Managers
+262,Topnet,Topnet renforce sa présence à l'export vers Ariana,Fusion,2019-07-09,TAP
+263,Icone,Icone renforce sa présence à l'export vers Tunis,Fusion,2022-09-02,TAP
+264,One Tech Group,One Tech Group renforce sa présence à l'export vers Sousse,Acquisition,2021-07-01,Webmanagercenter
+265,Orange Tunisie,Orange Tunisie lance un nouveau service Tozeur,Export,2021-09-17,Business News TN
+266,Attijari Bank,Attijari Bank déploie une nouvelle plateforme digitale Kef,Recrutement,2019-10-03,Business News TN
+267,Ciments de Bizerte,Ciments de Bizerte recrute 200 ingénieurs à Gafsa,Fusion,2018-02-27,Webmanagercenter
+268,SONEDE,SONEDE signe un accord avec Jendouba,Recrutement,2021-06-06,Leaders
+269,Toyota Tunisie,Toyota Tunisie obtient la certification ISO 9001 Monastir,Certification,2024-01-26,Webmanagercenter
+270,BNA,BNA déploie une nouvelle plateforme digitale Bizerte,Partenariat,2020-06-05,Managers
+271,Ooredoo Tunisie,Ooredoo Tunisie signe un accord avec Siliana,Partenariat,2019-06-03,Mosaique FM
+272,BT,BT déploie une nouvelle plateforme digitale Siliana,Recrutement,2021-02-09,Shems FM
+273,Monoprix Tunisie,Monoprix Tunisie ouvre une agence à Tunis,Expansion,2020-06-05,Business News TN
+274,Toyota Tunisie,Toyota Tunisie ouvre une agence à Bizerte,Nouveau produit,2023-05-02,Kapitalis
+275,UIB,UIB lance un nouveau service Sfax,Nouveau produit,2023-09-27,Shems FM
+276,GAT Assurances,GAT Assurances renforce sa présence à l'export vers Kasserine,Financement,2023-08-12,Business News TN
+277,Géant Tunisie,Géant Tunisie recrute 200 ingénieurs à Nabeul,Innovation,2022-04-29,Shems FM
+278,Ciments de Bizerte,Ciments de Bizerte signe un accord avec Sidi Bouzid,Fusion,2023-12-14,Business News TN
+279,Fiat Tunisie,Fiat Tunisie lève des fonds auprès d'investisseurs étrangers Gabès,Financement,2019-08-09,Mosaique FM
+280,Electrostar,Electrostar renforce sa présence à l'export vers Mahdia,Financement,2019-05-08,Mosaique FM
+281,Ciments de Bizerte,Ciments de Bizerte ouvre une agence à Tunis,Fusion,2023-03-25,Leaders
+282,GAT Assurances,GAT Assurances lève des fonds auprès d'investisseurs étrangers Zaghouan,Certification,2020-02-22,Mosaique FM
+283,El Fouladh,El Fouladh ouvre une agence à Tunis,Expansion,2022-12-16,Leaders
+284,Icone,Icone lève des fonds auprès d'investisseurs étrangers Tunis,Recrutement,2021-06-25,Leaders
+285,Délice Holding,Délice Holding inaugure son centre de R&D à Monastir,Certification,2018-02-23,Managers
+286,STB,STB signe un accord avec Mahdia,Innovation,2018-06-29,Managers
+287,SONEDE,SONEDE annonce un partenariat avec Siliana,Acquisition,2023-04-13,Shems FM
+288,Planet,Planet ouvre une agence à Mahdia,Certification,2019-03-02,Kapitalis
+289,El Fouladh,El Fouladh annonce un partenariat avec Zaghouan,Nouveau produit,2019-12-26,TAP
+290,Tunisair,Tunisair obtient la certification ISO 9001 Kairouan,Acquisition,2022-12-22,Kapitalis
+291,UIB,UIB lance un nouveau service Tozeur,Financement,2020-03-06,Kapitalis
+292,BT,BT inaugure son centre de R&D à Gabès,Recrutement,2022-02-09,Kapitalis
+293,Sotuver,Sotuver obtient la certification ISO 9001 Sfax,Partenariat,2020-03-01,TAP
+294,SONEDE,SONEDE lance un nouveau service Gabès,Export,2018-07-02,Managers
+295,Fiat Tunisie,Fiat Tunisie lève des fonds auprès d'investisseurs étrangers Sidi Bouzid,Innovation,2019-12-10,Kapitalis
+296,Amen Bank,Amen Bank signe un accord avec Tozeur,Fusion,2019-04-28,Leaders
+297,Hexabyte,Hexabyte déploie une nouvelle plateforme digitale Sousse,Recrutement,2023-03-12,Business News TN
+298,Sotumag,Sotumag lance un nouveau service Gabès,Partenariat,2020-01-31,Leaders
+299,Kia Tunisie,Kia Tunisie annonce un partenariat avec Gabès,Acquisition,2020-06-09,Leaders
+300,Hexabyte,Hexabyte lance un nouveau service Gafsa,Financement,2020-02-22,TAP
+301,Amen Bank,Amen Bank annonce un partenariat avec Nabeul,Financement,2019-12-31,Managers
+302,Somocer,Somocer déploie une nouvelle plateforme digitale Kasserine,Innovation,2020-07-14,Webmanagercenter
+303,SONEDE,SONEDE lève des fonds auprès d'investisseurs étrangers Gabès,Financement,2020-11-28,Shems FM
+304,STEG,STEG lance un nouveau service Mahdia,Fusion,2024-06-28,Leaders
+305,Ciments de Bizerte,Ciments de Bizerte recrute 200 ingénieurs à Kef,Nouveau produit,2018-05-31,Mosaique FM
+306,One Tech Group,One Tech Group recrute 200 ingénieurs à Siliana,Expansion,2022-11-13,Leaders
+307,Carthage Cement,Carthage Cement lève des fonds auprès d'investisseurs étrangers Kasserine,Certification,2024-03-09,Managers
+308,Tunisair,Tunisair recrute 200 ingénieurs à Ariana,Financement,2020-06-12,Shems FM
+309,STEG,STEG annonce un partenariat avec Kairouan,Certification,2020-02-03,Shems FM
+310,Somocer,Somocer renforce sa présence à l'export vers Siliana,Fusion,2022-03-05,Mosaique FM
+311,Kia Tunisie,Kia Tunisie annonce un partenariat avec Kasserine,Partenariat,2022-01-09,Kapitalis
+312,Tunisie Telecom,Tunisie Telecom obtient la certification ISO 9001 Mahdia,Fusion,2021-10-11,Business News TN
+313,Ooredoo Tunisie,Ooredoo Tunisie inaugure son centre de R&D à Ben Arous,Nouveau produit,2023-03-28,TAP
+314,BIAT,BIAT renforce sa présence à l'export vers Zaghouan,Export,2024-08-28,Mosaique FM
+315,Sotuver,Sotuver renforce sa présence à l'export vers Gafsa,Financement,2022-03-09,Leaders
+316,Topnet,Topnet obtient la certification ISO 9001 Ben Arous,Acquisition,2020-08-17,Business News TN
+317,STAR Assurances,STAR Assurances obtient la certification ISO 9001 Monastir,Recrutement,2022-06-30,Kapitalis
+318,Tunisie Telecom,Tunisie Telecom recrute 200 ingénieurs à Gabès,Financement,2024-09-10,Webmanagercenter
+319,Noor Scooters,Noor Scooters ouvre une agence à Bizerte,Fusion,2018-08-09,Business News TN
+320,Amen Bank,Amen Bank ouvre une agence à Médenine,Export,2022-06-10,TAP
+321,Hexabyte,Hexabyte annonce un partenariat avec Bizerte,Expansion,2019-12-06,Managers
+322,Amen Bank,Amen Bank lance un nouveau service Gabès,Expansion,2020-04-12,Mosaique FM
+323,Tunisair,Tunisair lève des fonds auprès d'investisseurs étrangers Bizerte,Certification,2022-03-13,Kapitalis
+324,Topnet,Topnet ouvre une agence à Médenine,Partenariat,2023-04-13,Mosaique FM
+325,Monoprix Tunisie,Monoprix Tunisie renforce sa présence à l'export vers Nabeul,Export,2020-09-21,Business News TN
+326,SIAME,SIAME ouvre une agence à Kasserine,Nouveau produit,2022-06-26,Leaders
+327,Carthage Cement,Carthage Cement obtient la certification ISO 9001 Zaghouan,Innovation,2023-12-28,Business News TN
+328,Ciments de Bizerte,Ciments de Bizerte renforce sa présence à l'export vers Siliana,Acquisition,2020-06-27,TAP
+329,Géant Tunisie,Géant Tunisie inaugure son centre de R&D à Médenine,Fusion,2023-08-16,Kapitalis
+330,Toyota Tunisie,Toyota Tunisie déploie une nouvelle plateforme digitale Nabeul,Partenariat,2020-07-31,TAP
+331,Planet,Planet lève des fonds auprès d'investisseurs étrangers Sfax,Expansion,2021-05-21,Mosaique FM
+332,Tunisair,Tunisair inaugure son centre de R&D à Nabeul,Nouveau produit,2022-10-10,TAP
+333,Carthage Cement,Carthage Cement signe un accord avec Nabeul,Export,2018-05-23,Managers
+334,STAR Assurances,STAR Assurances ouvre une agence à Gabès,Innovation,2023-10-21,Business News TN
+335,Hexabyte,Hexabyte lance un nouveau service Médenine,Partenariat,2022-07-15,Kapitalis
+336,Tunisie Telecom,Tunisie Telecom inaugure son centre de R&D à Bizerte,Recrutement,2023-09-08,Mosaique FM
+337,Hexabyte,Hexabyte annonce un partenariat avec Mahdia,Innovation,2022-09-27,Kapitalis
+338,Amen Bank,Amen Bank obtient la certification ISO 9001 Monastir,Partenariat,2024-10-08,Shems FM
+339,GlobalNet,GlobalNet inaugure son centre de R&D à Mahdia,Fusion,2024-01-01,Leaders
+340,Sotumag,Sotumag ouvre une agence à Jendouba,Certification,2022-04-20,Business News TN
+341,One Tech Group,One Tech Group annonce un partenariat avec Kasserine,Recrutement,2020-11-22,Webmanagercenter
+342,GlobalNet,GlobalNet déploie une nouvelle plateforme digitale Kef,Innovation,2018-07-18,Shems FM
+343,Carthage Cement,Carthage Cement annonce un partenariat avec Kairouan,Export,2023-03-01,Leaders
+344,Attijari Bank,Attijari Bank déploie une nouvelle plateforme digitale Médenine,Financement,2022-10-10,Leaders
+345,Carthage Cement,Carthage Cement annonce un partenariat avec Tozeur,Financement,2020-01-03,Managers
+346,Ciments de Bizerte,Ciments de Bizerte obtient la certification ISO 9001 Tunis,Export,2021-08-22,Managers
+347,STB,STB déploie une nouvelle plateforme digitale Kairouan,Fusion,2018-05-30,Mosaique FM
+348,Géant Tunisie,Géant Tunisie ouvre une agence à Sousse,Certification,2019-01-23,TAP
+349,One Tech Group,One Tech Group renforce sa présence à l'export vers Jendouba,Financement,2021-11-15,Shems FM
+350,Toyota Tunisie,Toyota Tunisie lève des fonds auprès d'investisseurs étrangers Sidi Bouzid,Recrutement,2023-02-21,Kapitalis
+351,BNA,BNA inaugure son centre de R&D à Médenine,Acquisition,2019-08-25,Business News TN
+352,SIAME,SIAME recrute 200 ingénieurs à Sousse,Fusion,2021-05-21,Mosaique FM
+353,Sotuver,Sotuver annonce un partenariat avec Gabès,Financement,2018-11-21,Mosaique FM
+354,Sotumag,Sotumag lève des fonds auprès d'investisseurs étrangers Siliana,Financement,2021-05-26,Webmanagercenter
+355,Attijari Bank,Attijari Bank inaugure son centre de R&D à Siliana,Export,2020-05-31,Mosaique FM
+356,SONEDE,SONEDE ouvre une agence à Monastir,Certification,2018-07-07,Mosaique FM
+357,Ooredoo Tunisie,Ooredoo Tunisie signe un accord avec Monastir,Acquisition,2022-07-26,Webmanagercenter
+358,BIAT,BIAT obtient la certification ISO 9001 Bizerte,Financement,2020-12-29,Shems FM
+359,Fiat Tunisie,Fiat Tunisie inaugure son centre de R&D à Kairouan,Expansion,2020-07-09,Kapitalis
+360,UIB,UIB lève des fonds auprès d'investisseurs étrangers Sousse,Recrutement,2021-03-24,Shems FM
+361,Kia Tunisie,Kia Tunisie obtient la certification ISO 9001 Zaghouan,Fusion,2024-01-27,Mosaique FM
+362,Topnet,Topnet recrute 200 ingénieurs à Tunis,Fusion,2021-10-27,Leaders
+363,Ciments de Bizerte,Ciments de Bizerte renforce sa présence à l'export vers Bizerte,Export,2023-08-06,Webmanagercenter
+364,Batam,Batam ouvre une agence à Nabeul,Financement,2022-07-09,Kapitalis
+365,Noor Scooters,Noor Scooters lance un nouveau service Mahdia,Certification,2021-11-15,Business News TN
+366,Monoprix Tunisie,Monoprix Tunisie recrute 200 ingénieurs à Médenine,Financement,2021-04-10,Leaders
+367,Carte,Carte renforce sa présence à l'export vers Tunis,Nouveau produit,2024-07-23,TAP
+368,Toyota Tunisie,Toyota Tunisie inaugure son centre de R&D à Siliana,Innovation,2022-08-29,Kapitalis
+369,Carthage Cement,Carthage Cement recrute 200 ingénieurs à Mahdia,Expansion,2022-03-18,TAP
+370,SIAME,SIAME déploie une nouvelle plateforme digitale Kairouan,Partenariat,2022-06-09,Webmanagercenter
+371,Monoprix Tunisie,Monoprix Tunisie lance un nouveau service Siliana,Financement,2020-01-02,TAP
+372,Sotuver,Sotuver recrute 200 ingénieurs à Jendouba,Fusion,2020-06-10,Mosaique FM
+373,Fiat Tunisie,Fiat Tunisie signe un accord avec Kasserine,Fusion,2019-03-09,Leaders
+374,GlobalNet,GlobalNet recrute 200 ingénieurs à Tozeur,Innovation,2020-07-11,Mosaique FM
+375,Planet,Planet renforce sa présence à l'export vers Ben Arous,Export,2019-10-05,TAP
+376,Sotuver,Sotuver signe un accord avec Tunis,Certification,2021-09-30,Shems FM
+377,Ooredoo Tunisie,Ooredoo Tunisie lance un nouveau service Nabeul,Recrutement,2022-09-09,Mosaique FM
+378,STAR Assurances,STAR Assurances lève des fonds auprès d'investisseurs étrangers Tunis,Recrutement,2020-07-07,TAP
+379,Toyota Tunisie,Toyota Tunisie déploie une nouvelle plateforme digitale Sidi Bouzid,Partenariat,2024-09-21,Mosaique FM
+380,BIAT,BIAT inaugure son centre de R&D à Zaghouan,Expansion,2019-11-13,Shems FM
+381,Tunisair,Tunisair inaugure son centre de R&D à Tunis,Recrutement,2022-05-14,Webmanagercenter
+382,Tunisie Telecom,Tunisie Telecom renforce sa présence à l'export vers Médenine,Expansion,2019-12-19,Shems FM
+383,Orange Tunisie,Orange Tunisie inaugure son centre de R&D à Bizerte,Financement,2018-09-23,Kapitalis
+384,Monoprix Tunisie,Monoprix Tunisie déploie une nouvelle plateforme digitale Kef,Export,2020-09-30,Shems FM
+385,Géant Tunisie,Géant Tunisie ouvre une agence à Kef,Certification,2019-04-01,Leaders
+386,Tunisie Telecom,Tunisie Telecom lève des fonds auprès d'investisseurs étrangers Kef,Partenariat,2018-01-29,Kapitalis
+387,STAR Assurances,STAR Assurances recrute 200 ingénieurs à Mahdia,Innovation,2018-10-16,Mosaique FM
+388,STEG,STEG recrute 200 ingénieurs à Kairouan,Recrutement,2023-12-28,Kapitalis
+389,Carte,Carte renforce sa présence à l'export vers Sfax,Financement,2022-06-20,Kapitalis
+390,El Fouladh,El Fouladh obtient la certification ISO 9001 Sidi Bouzid,Export,2022-10-22,Business News TN
+391,Délice Holding,Délice Holding ouvre une agence à Monastir,Recrutement,2019-04-03,TAP
+392,El Fouladh,El Fouladh obtient la certification ISO 9001 Kasserine,Nouveau produit,2020-09-22,Shems FM
+393,Monoprix Tunisie,Monoprix Tunisie signe un accord avec Kairouan,Fusion,2018-10-31,Shems FM
+394,Planet,Planet lève des fonds auprès d'investisseurs étrangers Monastir,Fusion,2021-04-24,Shems FM
+395,BT,BT renforce sa présence à l'export vers Monastir,Recrutement,2021-02-01,Kapitalis
+396,Somocer,Somocer ouvre une agence à Sidi Bouzid,Financement,2018-04-17,Webmanagercenter
+397,El Fouladh,El Fouladh déploie une nouvelle plateforme digitale Médenine,Financement,2021-06-10,TAP
+398,Noor Scooters,Noor Scooters signe un accord avec Mahdia,Export,2021-04-22,TAP
+399,Somocer,Somocer ouvre une agence à Zaghouan,Financement,2022-04-23,Managers
+400,Carrefour Tunisie,Carrefour Tunisie annonce un partenariat avec Ariana,Recrutement,2021-05-25,TAP

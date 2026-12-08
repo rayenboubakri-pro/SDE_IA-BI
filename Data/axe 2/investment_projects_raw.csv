@@ -1,0 +1,401 @@
+﻿id,source,extraction_date,project_name,governorate,sector,investment_amount_MDT,investment_type,expected_jobs,status,year
+1,Banque Mondiale,2019-04-02,Parc solaire Monastir,Gafsa,TIC,70.2,Local Investment,2781,Terminé,2018
+2,Banque Mondiale,2022-09-25,Parc solaire Tunis,Sousse,TIC,116.71,Local Investment,2308,Validé,2023
+3,Banque Mondiale,2024-02-11,Data center Gafsa,Kef,Éducation,139.46,Local Investment,663,Suspendu,2020
+4,FIPA,2019-09-29,Centre médical Kasserine,Kairouan,Industrie,190.27,Public Investment,1418,Terminé,2020
+5,APII,2023-02-25,Résidence universitaire Kairouan,Nabeul,Industrie,276.24,Public Investment,2374,Validé,2023
+6,APII,2018-07-07,Ferme éolienne Gafsa,Ben Arous,Industrie,427.73,Local Investment,1566,En étude,2021
+7,Banque Mondiale,2022-02-03,Hôtel balnéaire Médenine,Médenine,TIC,335.25,Local Investment,2505,Validé,2022
+8,Banque Mondiale,2020-09-29,Hôtel balnéaire Kef,Nabeul,Fintech,494.77,Foreign Direct Investment,2814,En étude,2024
+9,APII,2020-07-27,Parc industriel Sfax,Kasserine,Énergie,134.24,Foreign Direct Investment,2333,En étude,2019
+10,Banque Mondiale,2023-08-07,Data center Kef,Bizerte,Fintech,70.25,Public Investment,2404,Suspendu,2022
+11,FIPA,2022-01-22,Centre médical Bizerte,Sidi Bouzid,Assurance,45.91,Local Investment,459,Validé,2023
+12,APII,2022-09-26,Station dessalement Sousse,Nabeul,Énergie,298.15,Private Investment,2177,En étude,2022
+13,APII,2019-04-15,Ferme éolienne Tozeur,Monastir,Immobilier,170.42,Public Investment,1790,Validé,2021
+14,APII,2020-12-14,Résidence universitaire Gabès,Sidi Bouzid,Industrie,435.32,Public Investment,2627,Terminé,2022
+15,APII,2019-09-19,Complexe agro Gabès,Tozeur,Commerce,459.29,Public Investment,2011,En cours,2018
+16,FIPA,2021-06-13,Centre médical Sfax,Gafsa,Éducation,473.5,Local Investment,2000,En cours,2024
+17,Banque Mondiale,2019-05-31,Hôtel balnéaire Mahdia,Tozeur,Santé,132.9,Private Investment,877,Terminé,2024
+18,Banque Mondiale,2020-04-03,Clinique privée Ben Arous,Nabeul,Immobilier,325.11,Private Investment,2129,Suspendu,2018
+19,APII,2020-07-09,Usine textile Kasserine,Tunis,Éducation,277.18,Foreign Direct Investment,39,En cours,2023
+20,Banque Mondiale,2018-08-30,Centre médical Sousse,Sfax,Tourisme,35.89,Foreign Direct Investment,1150,Suspendu,2019
+21,Banque Mondiale,2019-06-26,Clinique privée Siliana,Siliana,Assurance,121.88,Private Investment,1677,Validé,2018
+22,APII,2022-11-01,Complexe agro Jendouba,Jendouba,Assurance,431.99,Local Investment,2768,En cours,2018
+23,FIPA,2021-10-21,Unité agroalimentaire Kairouan,Gafsa,TIC,95.51,Private Investment,584,Suspendu,2019
+24,FIPA,2023-03-10,Centre médical Sousse,Kef,Commerce,49.41,Local Investment,392,Validé,2019
+25,FIPA,2023-06-13,Zone logistique Ariana,Nabeul,Agriculture,82.74,Local Investment,1609,En étude,2024
+26,FIPA,2021-03-14,Data center Tozeur,Mahdia,Santé,95.35,Foreign Direct Investment,249,Terminé,2023
+27,Banque Mondiale,2018-09-07,Clinique privée Kasserine,Sfax,Agriculture,292.3,Foreign Direct Investment,242,Terminé,2018
+28,APII,2018-10-08,Station dessalement Sousse,Gafsa,Énergie,60.38,Foreign Direct Investment,2381,Terminé,2018
+29,Banque Mondiale,2018-12-02,Data center Siliana,Siliana,Commerce,158.53,Public Investment,846,En étude,2019
+30,FIPA,2022-06-10,Hôtel balnéaire Ben Arous,Kef,Tourisme,464.54,Local Investment,48,Suspendu,2022
+31,Banque Mondiale,2019-02-14,Usine textile Tozeur,Ariana,Commerce,132.97,Public Investment,291,Validé,2020
+32,FIPA,2019-10-09,Zone logistique Tozeur,Ben Arous,Éducation,491.93,Local Investment,2745,Terminé,2020
+33,Banque Mondiale,2019-03-01,Resort touristique Bizerte,Monastir,Industrie,444.91,Foreign Direct Investment,1125,En étude,2022
+34,APII,2021-11-05,Centre médical Monastir,Sidi Bouzid,Assurance,125.94,Local Investment,388,Suspendu,2024
+35,FIPA,2018-06-30,Parc solaire Kasserine,Bizerte,Immobilier,489.91,Foreign Direct Investment,1819,Terminé,2023
+36,FIPA,2024-04-16,Parc solaire Kairouan,Sousse,Transport,452.01,Local Investment,1522,Terminé,2022
+37,APII,2022-10-27,Hôtel balnéaire Sfax,Ben Arous,Tourisme,449.54,Local Investment,1475,Validé,2023
+38,APII,2019-02-26,Complexe agro Tozeur,Jendouba,Éducation,374.86,Foreign Direct Investment,675,Validé,2021
+39,APII,2020-01-05,Clinique privée Kasserine,Jendouba,Immobilier,432.1,Foreign Direct Investment,1102,Validé,2024
+40,Banque Mondiale,2019-03-19,Data center Sfax,Mahdia,TIC,100.19,Private Investment,1442,En étude,2024
+41,APII,2020-07-02,Parc solaire Ariana,Nabeul,Tourisme,139.66,Local Investment,1153,En étude,2023
+42,Banque Mondiale,2022-06-26,Ferme éolienne Tozeur,Kasserine,Agriculture,58.11,Public Investment,741,Terminé,2020
+43,APII,2019-03-21,Station dessalement Jendouba,Médenine,Transport,393.32,Private Investment,2493,Terminé,2018
+44,FIPA,2024-06-19,Centre médical Monastir,Sfax,Transport,218.31,Foreign Direct Investment,1501,Suspendu,2018
+45,Banque Mondiale,2021-09-14,Station dessalement Kasserine,Kairouan,Transport,450.07,Public Investment,2741,Suspendu,2020
+46,FIPA,2021-04-26,Résidence universitaire Bizerte,Ariana,Énergie,332.63,Private Investment,2784,Validé,2022
+47,Banque Mondiale,2021-05-17,Data center Tozeur,Tunis,Fintech,143.81,Private Investment,2385,Terminé,2023
+48,FIPA,2023-03-20,Zone logistique Kef,Ariana,Commerce,236.86,Foreign Direct Investment,2708,En cours,2020
+49,Banque Mondiale,2024-12-11,Complexe agro Sousse,Gafsa,Immobilier,155.55,Foreign Direct Investment,613,En cours,2018
+50,APII,2023-05-01,Station dessalement Sousse,Kef,Énergie,443.13,Foreign Direct Investment,2952,Suspendu,2021
+51,FIPA,2020-09-26,Hôtel balnéaire Tunis,Kairouan,Énergie,109.81,Private Investment,215,Terminé,2019
+52,APII,2023-02-13,Hôtel balnéaire Kef,Sidi Bouzid,Commerce,297.93,Private Investment,2519,Terminé,2021
+53,Banque Mondiale,2023-01-01,Resort touristique Gabès,Mahdia,Assurance,129.97,Foreign Direct Investment,2621,En étude,2024
+54,Banque Mondiale,2023-06-08,Ferme éolienne Gafsa,Monastir,Assurance,39.2,Public Investment,970,En étude,2020
+55,FIPA,2024-01-22,Usine textile Bizerte,Bizerte,TIC,191.83,Foreign Direct Investment,2903,Validé,2018
+56,FIPA,2022-07-28,Complexe agro Tozeur,Kef,Énergie,31.6,Private Investment,1605,Terminé,2023
+57,APII,2024-06-16,Data center Mahdia,Tunis,Tourisme,149.66,Private Investment,1726,Terminé,2023
+58,Banque Mondiale,2024-02-15,Unité agroalimentaire Zaghouan,Gafsa,Assurance,110.1,Private Investment,1999,En cours,2021
+59,FIPA,2022-07-15,Clinique privée Gabès,Kef,Santé,490.37,Local Investment,1623,Terminé,2022
+60,Banque Mondiale,2018-04-22,Usine textile Jendouba,Bizerte,Assurance,91.27,Public Investment,1562,En étude,2019
+61,FIPA,2021-08-31,Complexe agro Nabeul,Monastir,Énergie,126.51,Local Investment,1936,En cours,2023
+62,Banque Mondiale,2018-08-02,Complexe agro Gafsa,Sousse,Immobilier,20.61,Local Investment,1022,Validé,2024
+63,APII,2024-12-19,Hôtel balnéaire Gafsa,Bizerte,Assurance,334.89,Foreign Direct Investment,1914,En étude,2024
+64,FIPA,2019-11-19,Station dessalement Zaghouan,Kairouan,Santé,482.38,Local Investment,2380,En cours,2020
+65,Banque Mondiale,2022-03-18,Data center Ariana,Sousse,Éducation,345.46,Foreign Direct Investment,427,En étude,2024
+66,Banque Mondiale,2024-09-25,Unité agroalimentaire Kairouan,Siliana,Agriculture,173.93,Private Investment,2719,En étude,2018
+67,Banque Mondiale,2021-10-29,Parc solaire Jendouba,Mahdia,Industrie,217.04,Public Investment,2613,Suspendu,2023
+68,APII,2022-11-19,Hôtel balnéaire Sidi Bouzid,Monastir,Éducation,404.2,Private Investment,1914,Suspendu,2024
+69,Banque Mondiale,2024-08-23,Plateforme fintech Kasserine,Gafsa,Industrie,139.82,Private Investment,1008,Suspendu,2022
+70,Banque Mondiale,2022-04-02,Complexe agro Tunis,Mahdia,Tourisme,91.33,Foreign Direct Investment,1463,En étude,2020
+71,FIPA,2024-09-07,Clinique privée Monastir,Tozeur,Agriculture,258.56,Foreign Direct Investment,360,Validé,2023
+72,FIPA,2023-06-25,Résidence universitaire Gafsa,Mahdia,Immobilier,356.07,Private Investment,80,En cours,2020
+73,APII,2022-07-15,Clinique privée Gafsa,Ben Arous,Immobilier,290.99,Private Investment,2277,Terminé,2020
+74,FIPA,2024-03-04,Complexe agro Médenine,Kef,Fintech,153.66,Foreign Direct Investment,504,Validé,2020
+75,APII,2024-01-04,Unité agroalimentaire Gabès,Ariana,TIC,369.43,Public Investment,2977,Terminé,2024
+76,Banque Mondiale,2024-09-10,Plateforme fintech Kairouan,Ariana,Fintech,114.13,Foreign Direct Investment,1248,En cours,2023
+77,Banque Mondiale,2019-06-03,Plateforme fintech Sfax,Sfax,Commerce,146.42,Foreign Direct Investment,2622,Suspendu,2018
+78,APII,2024-06-09,Plateforme fintech Mahdia,Mahdia,Assurance,170.68,Local Investment,1044,Suspendu,2018
+79,APII,2022-06-30,Zone logistique Sousse,Siliana,Immobilier,343.38,Foreign Direct Investment,621,Terminé,2020
+80,APII,2020-10-13,Usine textile Tozeur,Jendouba,Éducation,298.27,Foreign Direct Investment,2150,Suspendu,2021
+81,FIPA,2021-05-02,Parc industriel Siliana,Jendouba,Fintech,284.53,Local Investment,2507,En cours,2024
+82,APII,2020-05-14,Plateforme fintech Sousse,Gabès,TIC,87.32,Local Investment,651,En cours,2021
+83,FIPA,2024-08-29,Zone logistique Ben Arous,Sfax,TIC,144.41,Public Investment,2889,Suspendu,2018
+84,Banque Mondiale,2020-08-14,Resort touristique Monastir,Siliana,Immobilier,402.05,Foreign Direct Investment,1751,En cours,2022
+85,APII,2019-09-03,Resort touristique Monastir,Bizerte,Industrie,30.29,Public Investment,2447,Terminé,2020
+86,FIPA,2019-05-25,Zone logistique Ben Arous,Nabeul,Fintech,250.49,Private Investment,1803,En cours,2022
+87,APII,2022-11-05,Clinique privée Kasserine,Zaghouan,Fintech,13.42,Foreign Direct Investment,2771,Terminé,2022
+88,APII,2021-01-08,Station dessalement Sfax,Gabès,Assurance,259.72,Private Investment,1149,Validé,2022
+89,FIPA,2023-07-08,Usine textile Mahdia,Médenine,Énergie,166.99,Local Investment,668,En étude,2021
+90,Banque Mondiale,2023-07-23,Plateforme fintech Nabeul,Tozeur,Agriculture,227.69,Public Investment,1043,En étude,2018
+91,FIPA,2023-10-09,Parc industriel Tunis,Tozeur,Assurance,206.92,Foreign Direct Investment,2133,En étude,2022
+92,FIPA,2022-12-16,Unité agroalimentaire Sfax,Ariana,Fintech,274.84,Public Investment,1804,Suspendu,2018
+93,APII,2024-10-29,Unité agroalimentaire Gafsa,Gabès,Fintech,275.64,Private Investment,391,Validé,2024
+94,APII,2023-03-06,Usine textile Bizerte,Mahdia,Transport,146.28,Public Investment,1711,Suspendu,2021
+95,APII,2023-02-14,Résidence universitaire Bizerte,Nabeul,TIC,460.97,Foreign Direct Investment,295,En étude,2024
+96,FIPA,2021-10-24,Resort touristique Sidi Bouzid,Monastir,Agriculture,141.78,Public Investment,2414,Terminé,2023
+97,FIPA,2019-09-01,Zone logistique Tozeur,Mahdia,Tourisme,166.55,Private Investment,1875,En étude,2024
+98,APII,2020-09-05,Station dessalement Nabeul,Gafsa,Énergie,22.3,Private Investment,2898,Suspendu,2021
+99,Banque Mondiale,2019-09-16,Zone logistique Sfax,Bizerte,Commerce,482.69,Public Investment,421,Suspendu,2018
+100,Banque Mondiale,2023-02-15,Parc solaire Bizerte,Jendouba,Immobilier,484.99,Local Investment,1933,En étude,2020
+101,Banque Mondiale,2022-06-17,Ferme éolienne Sousse,Kasserine,Immobilier,429.74,Private Investment,1307,Suspendu,2024
+102,Banque Mondiale,2018-05-28,Station dessalement Sousse,Gafsa,Immobilier,342.36,Public Investment,941,En cours,2021
+103,APII,2019-02-16,Zone logistique Gabès,Ben Arous,Agriculture,23.47,Local Investment,1211,En étude,2020
+104,FIPA,2019-08-20,Centre médical Sidi Bouzid,Jendouba,Éducation,341.06,Foreign Direct Investment,706,Validé,2018
+105,Banque Mondiale,2022-04-16,Station dessalement Gafsa,Mahdia,Éducation,71.99,Private Investment,2622,En étude,2021
+106,FIPA,2018-02-08,Resort touristique Kef,Ben Arous,Immobilier,273.53,Local Investment,1819,En étude,2022
+107,FIPA,2022-10-04,Clinique privée Monastir,Kef,Fintech,100.01,Private Investment,1989,En cours,2019
+108,FIPA,2024-05-31,Complexe agro Siliana,Ben Arous,Transport,147.97,Private Investment,1134,En cours,2022
+109,Banque Mondiale,2018-07-20,Resort touristique Zaghouan,Mahdia,Fintech,387.98,Foreign Direct Investment,2496,En étude,2019
+110,Banque Mondiale,2020-02-18,Station dessalement Monastir,Bizerte,Immobilier,49.03,Local Investment,1275,Suspendu,2018
+111,Banque Mondiale,2022-02-03,Clinique privée Bizerte,Sousse,Fintech,163.7,Private Investment,729,Validé,2019
+112,Banque Mondiale,2022-02-07,Résidence universitaire Sidi Bouzid,Monastir,Santé,128.86,Private Investment,1218,En étude,2024
+113,APII,2023-04-03,Usine textile Bizerte,Gafsa,Immobilier,362.25,Private Investment,2292,En étude,2018
+114,FIPA,2018-02-27,Plateforme fintech Tozeur,Kairouan,Assurance,184.61,Public Investment,2404,Suspendu,2024
+115,Banque Mondiale,2022-03-02,Usine textile Gafsa,Mahdia,Agriculture,309.96,Public Investment,2508,Validé,2023
+116,APII,2023-03-17,Resort touristique Ben Arous,Jendouba,Industrie,70.32,Local Investment,1256,Suspendu,2018
+117,APII,2020-08-19,Resort touristique Tozeur,Bizerte,Énergie,227.1,Private Investment,2415,Validé,2021
+118,Banque Mondiale,2019-02-10,Parc industriel Mahdia,Zaghouan,Énergie,469.56,Public Investment,144,En étude,2019
+119,FIPA,2022-12-27,Centre médical Médenine,Kairouan,Immobilier,183.98,Public Investment,258,Suspendu,2020
+120,APII,2019-05-16,Parc industriel Kef,Sousse,Immobilier,106.45,Local Investment,217,En étude,2019
+121,APII,2024-05-01,Centre médical Sousse,Tozeur,TIC,293.4,Foreign Direct Investment,1355,Validé,2024
+122,Banque Mondiale,2018-01-12,Plateforme fintech Bizerte,Bizerte,Commerce,125.7,Foreign Direct Investment,460,En cours,2019
+123,APII,2022-01-07,Unité agroalimentaire Gafsa,Siliana,Tourisme,8.38,Public Investment,224,Validé,2023
+124,FIPA,2023-11-25,Usine textile Sousse,Mahdia,Assurance,389.12,Local Investment,1861,Terminé,2019
+125,Banque Mondiale,2018-06-27,Clinique privée Sidi Bouzid,Ben Arous,Assurance,321.85,Local Investment,259,Suspendu,2024
+126,FIPA,2022-10-13,Ferme éolienne Kairouan,Mahdia,Transport,454.9,Local Investment,340,En étude,2022
+127,APII,2018-09-27,Hôtel balnéaire Monastir,Zaghouan,Immobilier,292.89,Public Investment,1570,Terminé,2022
+128,FIPA,2023-02-02,Résidence universitaire Zaghouan,Jendouba,Industrie,396.65,Local Investment,2691,Terminé,2023
+129,APII,2022-10-28,Zone logistique Gafsa,Jendouba,Tourisme,413.8,Private Investment,1713,En cours,2020
+130,FIPA,2021-07-04,Ferme éolienne Monastir,Médenine,Santé,343.57,Private Investment,284,En cours,2024
+131,APII,2019-01-17,Data center Kairouan,Médenine,Santé,278.41,Public Investment,2754,En cours,2021
+132,FIPA,2022-09-29,Parc industriel Sfax,Ben Arous,Éducation,156.57,Local Investment,2377,Terminé,2019
+133,APII,2023-05-30,Centre médical Kairouan,Médenine,Commerce,184.1,Public Investment,2361,Validé,2024
+134,FIPA,2024-04-16,Unité agroalimentaire Zaghouan,Zaghouan,Immobilier,321.53,Local Investment,2504,En étude,2018
+135,APII,2021-01-24,Clinique privée Ben Arous,Kasserine,Tourisme,3.55,Foreign Direct Investment,2329,Suspendu,2018
+136,APII,2018-05-06,Usine textile Sidi Bouzid,Ariana,Énergie,210.21,Public Investment,654,En étude,2020
+137,Banque Mondiale,2021-08-21,Unité agroalimentaire Siliana,Zaghouan,Industrie,441.73,Foreign Direct Investment,654,Terminé,2018
+138,Banque Mondiale,2018-12-01,Plateforme fintech Kef,Jendouba,Assurance,303.73,Private Investment,1128,Validé,2024
+139,Banque Mondiale,2019-04-12,Complexe agro Jendouba,Kairouan,Fintech,339.27,Private Investment,2168,En étude,2018
+140,APII,2022-06-07,Station dessalement Sfax,Tunis,TIC,151.06,Foreign Direct Investment,572,En étude,2020
+141,FIPA,2019-05-07,Parc solaire Mahdia,Jendouba,Santé,65.03,Foreign Direct Investment,2059,Terminé,2024
+142,Banque Mondiale,2021-12-21,Usine textile Nabeul,Sfax,Énergie,9.86,Local Investment,1292,Terminé,2021
+143,Banque Mondiale,2022-07-15,Clinique privée Jendouba,Ben Arous,Industrie,202.81,Public Investment,713,Terminé,2021
+144,Banque Mondiale,2022-01-22,Usine textile Jendouba,Kairouan,TIC,218.12,Private Investment,2156,En cours,2021
+145,FIPA,2021-10-22,Centre médical Kasserine,Gabès,Industrie,255.49,Local Investment,2183,Terminé,2019
+146,FIPA,2021-12-09,Clinique privée Bizerte,Gafsa,Industrie,73.65,Foreign Direct Investment,720,Terminé,2019
+147,Banque Mondiale,2018-11-05,Hôtel balnéaire Mahdia,Kef,Éducation,380.06,Private Investment,2799,Terminé,2023
+148,Banque Mondiale,2021-08-16,Parc industriel Kasserine,Bizerte,Assurance,34.61,Private Investment,2596,En étude,2024
+149,FIPA,2024-08-19,Parc solaire Médenine,Sidi Bouzid,Industrie,155.55,Private Investment,164,En cours,2020
+150,FIPA,2018-11-11,Ferme éolienne Sousse,Zaghouan,Éducation,253.78,Private Investment,2387,Terminé,2024
+151,Banque Mondiale,2018-06-18,Zone logistique Siliana,Ariana,Tourisme,302.7,Foreign Direct Investment,263,Suspendu,2018
+152,FIPA,2018-12-12,Résidence universitaire Gabès,Sfax,TIC,353.96,Private Investment,2156,Terminé,2022
+153,APII,2022-01-30,Complexe agro Ben Arous,Nabeul,Énergie,387.35,Local Investment,2594,En étude,2018
+154,FIPA,2019-01-23,Résidence universitaire Nabeul,Ben Arous,Fintech,362.0,Foreign Direct Investment,1375,En cours,2022
+155,Banque Mondiale,2019-08-03,Resort touristique Médenine,Ben Arous,Immobilier,349.39,Private Investment,538,Terminé,2023
+156,APII,2021-06-22,Résidence universitaire Nabeul,Kasserine,Santé,335.22,Local Investment,2656,Suspendu,2022
+157,FIPA,2018-03-16,Complexe agro Ben Arous,Gabès,TIC,171.2,Private Investment,796,Validé,2019
+158,APII,2018-11-13,Plateforme fintech Kairouan,Sidi Bouzid,Commerce,417.64,Local Investment,2721,En étude,2024
+159,Banque Mondiale,2019-06-21,Station dessalement Nabeul,Bizerte,Santé,90.83,Foreign Direct Investment,2963,Suspendu,2018
+160,FIPA,2022-02-01,Ferme éolienne Gafsa,Kef,Éducation,142.82,Private Investment,968,Terminé,2019
+161,FIPA,2023-04-06,Resort touristique Ariana,Médenine,Immobilier,473.59,Private Investment,1901,En étude,2024
+162,FIPA,2023-08-22,Résidence universitaire Jendouba,Gabès,TIC,400.73,Foreign Direct Investment,1034,En cours,2023
+163,FIPA,2022-03-01,Résidence universitaire Kairouan,Sidi Bouzid,Industrie,142.89,Foreign Direct Investment,1127,Suspendu,2022
+164,APII,2022-11-27,Usine textile Gafsa,Kef,Tourisme,465.27,Private Investment,228,Suspendu,2022
+165,FIPA,2020-08-23,Data center Sousse,Médenine,TIC,14.58,Local Investment,2937,En étude,2024
+166,APII,2019-07-18,Parc solaire Ben Arous,Mahdia,Transport,415.64,Private Investment,1847,Terminé,2018
+167,APII,2018-03-19,Plateforme fintech Ariana,Bizerte,Commerce,470.14,Private Investment,465,En étude,2019
+168,FIPA,2019-05-15,Parc solaire Gafsa,Jendouba,Immobilier,397.05,Private Investment,267,En cours,2024
+169,FIPA,2024-09-10,Résidence universitaire Tunis,Sidi Bouzid,Éducation,121.35,Foreign Direct Investment,1203,Suspendu,2018
+170,Banque Mondiale,2021-12-16,Centre médical Siliana,Jendouba,Santé,332.35,Local Investment,2154,En étude,2018
+171,Banque Mondiale,2024-02-07,Résidence universitaire Sidi Bouzid,Tozeur,Agriculture,195.53,Private Investment,188,Suspendu,2020
+172,FIPA,2018-03-08,Complexe agro Sousse,Médenine,TIC,366.6,Local Investment,2393,En étude,2019
+173,APII,2021-12-14,Résidence universitaire Kasserine,Gabès,Immobilier,232.58,Private Investment,2597,Validé,2024
+174,APII,2018-09-16,Clinique privée Kef,Sfax,Fintech,101.19,Foreign Direct Investment,181,En étude,2020
+175,Banque Mondiale,2022-06-20,Parc industriel Tozeur,Mahdia,Fintech,18.79,Foreign Direct Investment,1181,En étude,2024
+176,APII,2021-09-21,Plateforme fintech Kairouan,Médenine,Énergie,444.8,Private Investment,1593,En étude,2019
+177,FIPA,2023-07-31,Complexe agro Sidi Bouzid,Monastir,Industrie,363.68,Local Investment,1773,Terminé,2024
+178,APII,2024-02-13,Plateforme fintech Kasserine,Kairouan,Industrie,164.3,Public Investment,1265,Suspendu,2022
+179,Banque Mondiale,2022-10-12,Hôtel balnéaire Kef,Médenine,Assurance,21.66,Public Investment,2528,Suspendu,2020
+180,Banque Mondiale,2018-08-23,Usine textile Nabeul,Médenine,Commerce,400.65,Foreign Direct Investment,137,Validé,2024
+181,Banque Mondiale,2022-11-30,Parc solaire Bizerte,Sousse,TIC,389.37,Public Investment,1493,Suspendu,2022
+182,APII,2024-10-14,Hôtel balnéaire Kef,Médenine,Tourisme,222.25,Local Investment,2360,Validé,2022
+183,FIPA,2022-06-19,Complexe agro Monastir,Gafsa,Industrie,13.44,Foreign Direct Investment,2054,Terminé,2021
+184,Banque Mondiale,2019-04-28,Plateforme fintech Monastir,Kef,TIC,498.18,Public Investment,2852,Suspendu,2019
+185,APII,2019-07-10,Parc industriel Sousse,Kef,Santé,449.39,Private Investment,369,En étude,2023
+186,FIPA,2018-09-23,Résidence universitaire Tozeur,Ben Arous,Fintech,425.76,Foreign Direct Investment,1490,Terminé,2019
+187,APII,2020-04-03,Unité agroalimentaire Bizerte,Gafsa,Assurance,13.63,Public Investment,1924,Terminé,2019
+188,Banque Mondiale,2018-12-20,Usine textile Ben Arous,Nabeul,Transport,359.58,Private Investment,1687,Terminé,2018
+189,APII,2021-07-22,Ferme éolienne Sousse,Kef,Assurance,340.21,Public Investment,535,Terminé,2023
+190,Banque Mondiale,2020-01-16,Unité agroalimentaire Bizerte,Jendouba,Commerce,455.4,Local Investment,518,Terminé,2019
+191,FIPA,2019-11-06,Hôtel balnéaire Kasserine,Gafsa,Tourisme,473.77,Public Investment,333,En étude,2019
+192,Banque Mondiale,2024-03-06,Plateforme fintech Bizerte,Ben Arous,Éducation,266.97,Foreign Direct Investment,2434,Terminé,2019
+193,APII,2024-10-14,Complexe agro Siliana,Sfax,Agriculture,41.07,Public Investment,2677,Validé,2024
+194,Banque Mondiale,2022-09-03,Station dessalement Tunis,Mahdia,Immobilier,273.02,Public Investment,1988,Validé,2024
+195,Banque Mondiale,2022-07-22,Plateforme fintech Kef,Sousse,Transport,30.43,Private Investment,1712,Suspendu,2021
+196,APII,2021-10-25,Station dessalement Bizerte,Kasserine,Transport,160.0,Public Investment,1643,Validé,2024
+197,FIPA,2023-10-11,Résidence universitaire Kairouan,Kasserine,TIC,233.5,Public Investment,1851,Validé,2019
+198,APII,2018-07-27,Plateforme fintech Nabeul,Zaghouan,Énergie,124.51,Foreign Direct Investment,1351,Terminé,2023
+199,FIPA,2020-02-17,Unité agroalimentaire Gabès,Mahdia,Commerce,233.67,Public Investment,2047,En cours,2018
+200,FIPA,2023-09-02,Zone logistique Gafsa,Ariana,Éducation,176.77,Local Investment,1162,Suspendu,2022
+201,Banque Mondiale,2023-04-12,Plateforme fintech Tozeur,Tunis,Industrie,215.75,Public Investment,2989,En étude,2024
+202,FIPA,2022-02-07,Parc solaire Nabeul,Sfax,Éducation,281.13,Public Investment,2276,En étude,2018
+203,FIPA,2023-08-28,Zone logistique Tozeur,Monastir,Éducation,340.36,Local Investment,537,En cours,2021
+204,FIPA,2021-10-20,Résidence universitaire Médenine,Bizerte,TIC,301.43,Private Investment,2058,En cours,2018
+205,APII,2019-07-16,Clinique privée Kasserine,Mahdia,Commerce,228.77,Foreign Direct Investment,1353,Terminé,2020
+206,APII,2022-05-29,Station dessalement Ben Arous,Siliana,Tourisme,253.9,Private Investment,2912,Terminé,2020
+207,FIPA,2018-03-10,Complexe agro Kasserine,Kairouan,Énergie,292.06,Local Investment,2454,Suspendu,2020
+208,Banque Mondiale,2024-06-27,Station dessalement Gafsa,Sfax,Éducation,240.48,Private Investment,615,Validé,2018
+209,Banque Mondiale,2019-03-27,Centre médical Tunis,Kef,Tourisme,209.68,Private Investment,2838,Validé,2021
+210,Banque Mondiale,2024-11-09,Resort touristique Mahdia,Sfax,Transport,69.47,Foreign Direct Investment,2307,En étude,2023
+211,FIPA,2023-11-23,Data center Kasserine,Gabès,Assurance,456.11,Public Investment,2247,En étude,2023
+212,Banque Mondiale,2020-12-18,Station dessalement Mahdia,Ariana,TIC,139.86,Public Investment,931,En étude,2024
+213,FIPA,2020-04-29,Clinique privée Mahdia,Kasserine,Assurance,174.73,Public Investment,1188,En cours,2022
+214,Banque Mondiale,2024-02-03,Data center Nabeul,Médenine,Santé,145.58,Public Investment,2935,En cours,2020
+215,FIPA,2020-11-16,Clinique privée Mahdia,Ariana,TIC,414.06,Public Investment,2312,En étude,2019
+216,APII,2024-11-26,Clinique privée Siliana,Gafsa,TIC,25.86,Foreign Direct Investment,2623,Validé,2018
+217,APII,2022-08-20,Complexe agro Mahdia,Kairouan,Immobilier,385.5,Local Investment,2264,Validé,2021
+218,Banque Mondiale,2023-05-03,Zone logistique Ariana,Ben Arous,Tourisme,143.06,Local Investment,376,Terminé,2019
+219,Banque Mondiale,2018-06-02,Resort touristique Gabès,Jendouba,Santé,466.99,Local Investment,1636,Suspendu,2019
+220,Banque Mondiale,2021-03-31,Resort touristique Sfax,Tunis,Fintech,284.2,Local Investment,1382,En étude,2021
+221,Banque Mondiale,2024-02-04,Résidence universitaire Mahdia,Bizerte,Commerce,234.28,Foreign Direct Investment,471,En étude,2019
+222,Banque Mondiale,2023-02-23,Ferme éolienne Monastir,Gabès,Agriculture,368.44,Public Investment,2335,Validé,2019
+223,Banque Mondiale,2022-07-19,Parc industriel Jendouba,Sidi Bouzid,Tourisme,43.83,Local Investment,766,Validé,2021
+224,FIPA,2020-10-13,Parc solaire Monastir,Nabeul,TIC,223.64,Public Investment,1360,En étude,2022
+225,Banque Mondiale,2024-06-04,Parc solaire Monastir,Médenine,Transport,118.53,Local Investment,1916,En étude,2019
+226,FIPA,2023-08-21,Resort touristique Ben Arous,Kairouan,Immobilier,458.11,Public Investment,1515,Terminé,2019
+227,APII,2019-07-02,Zone logistique Bizerte,Kef,Transport,494.42,Public Investment,1713,Terminé,2021
+228,Banque Mondiale,2020-06-13,Unité agroalimentaire Gafsa,Zaghouan,Industrie,262.99,Public Investment,329,Terminé,2018
+229,APII,2024-02-22,Resort touristique Sidi Bouzid,Ariana,Éducation,268.56,Foreign Direct Investment,1353,Terminé,2021
+230,APII,2020-04-21,Clinique privée Siliana,Mahdia,Industrie,449.5,Private Investment,237,Suspendu,2019
+231,Banque Mondiale,2022-08-29,Zone logistique Siliana,Sfax,Commerce,231.46,Public Investment,2972,En cours,2021
+232,FIPA,2018-01-13,Clinique privée Ariana,Siliana,Industrie,23.12,Public Investment,2878,En cours,2022
+233,APII,2018-10-10,Resort touristique Mahdia,Sfax,Fintech,204.73,Foreign Direct Investment,2637,Suspendu,2020
+234,FIPA,2023-01-12,Parc industriel Nabeul,Nabeul,Industrie,341.52,Foreign Direct Investment,2686,En étude,2018
+235,APII,2024-01-10,Data center Sidi Bouzid,Bizerte,Transport,489.37,Local Investment,103,En étude,2021
+236,Banque Mondiale,2024-02-09,Data center Tozeur,Nabeul,TIC,124.13,Public Investment,645,En étude,2019
+237,Banque Mondiale,2019-04-08,Parc solaire Jendouba,Zaghouan,Agriculture,120.71,Local Investment,423,Terminé,2018
+238,FIPA,2024-09-14,Ferme éolienne Sfax,Gafsa,Transport,22.6,Private Investment,969,Terminé,2019
+239,APII,2019-07-28,Résidence universitaire Ben Arous,Gafsa,Transport,288.27,Public Investment,980,En étude,2019
+240,Banque Mondiale,2023-11-06,Centre médical Jendouba,Ben Arous,Fintech,30.95,Foreign Direct Investment,2574,Suspendu,2022
+241,FIPA,2018-07-12,Complexe agro Nabeul,Sidi Bouzid,Tourisme,348.31,Private Investment,621,En étude,2021
+242,APII,2024-01-13,Zone logistique Gafsa,Gafsa,Fintech,428.84,Foreign Direct Investment,1906,En cours,2022
+243,FIPA,2022-09-03,Résidence universitaire Sidi Bouzid,Bizerte,Énergie,121.81,Foreign Direct Investment,1362,En cours,2021
+244,FIPA,2019-01-14,Résidence universitaire Ariana,Sfax,Fintech,188.9,Local Investment,308,Validé,2024
+245,Banque Mondiale,2024-04-08,Centre médical Mahdia,Ariana,Tourisme,151.94,Local Investment,877,Validé,2023
+246,APII,2023-05-16,Resort touristique Gafsa,Zaghouan,Transport,102.65,Foreign Direct Investment,2271,En étude,2024
+247,FIPA,2022-04-09,Zone logistique Tozeur,Médenine,Fintech,131.15,Private Investment,1918,En cours,2024
+248,Banque Mondiale,2023-04-08,Unité agroalimentaire Kasserine,Ariana,Tourisme,156.8,Local Investment,2314,Validé,2023
+249,APII,2018-03-08,Plateforme fintech Tozeur,Siliana,Éducation,360.15,Public Investment,634,Validé,2020
+250,APII,2022-04-05,Station dessalement Gafsa,Mahdia,Commerce,327.48,Public Investment,1064,Suspendu,2023
+251,Banque Mondiale,2023-07-03,Zone logistique Gabès,Médenine,Santé,70.41,Private Investment,763,Terminé,2023
+252,APII,2023-11-17,Parc solaire Sousse,Sfax,Agriculture,206.49,Foreign Direct Investment,288,Validé,2018
+253,APII,2023-09-03,Zone logistique Médenine,Sfax,Éducation,319.05,Private Investment,2710,Suspendu,2018
+254,APII,2023-12-20,Résidence universitaire Jendouba,Tunis,Agriculture,264.94,Public Investment,2204,En étude,2018
+255,Banque Mondiale,2022-10-30,Unité agroalimentaire Gabès,Kairouan,Industrie,262.43,Foreign Direct Investment,796,Terminé,2022
+256,FIPA,2021-12-22,Plateforme fintech Nabeul,Sousse,Tourisme,479.67,Private Investment,2324,Validé,2023
+257,APII,2021-05-13,Ferme éolienne Sousse,Sfax,Industrie,202.94,Private Investment,2273,Suspendu,2018
+258,Banque Mondiale,2018-02-08,Clinique privée Gabès,Sousse,Assurance,422.74,Public Investment,2327,En cours,2022
+259,APII,2020-07-30,Centre médical Siliana,Mahdia,Fintech,23.76,Local Investment,2813,En étude,2022
+260,Banque Mondiale,2018-05-15,Hôtel balnéaire Kasserine,Tunis,TIC,293.72,Private Investment,325,En étude,2019
+261,Banque Mondiale,2020-09-11,Station dessalement Nabeul,Tozeur,Tourisme,192.23,Foreign Direct Investment,2833,En cours,2022
+262,Banque Mondiale,2021-11-17,Parc solaire Kairouan,Jendouba,TIC,419.42,Public Investment,2488,Terminé,2022
+263,FIPA,2021-08-29,Parc solaire Monastir,Kef,Assurance,114.46,Private Investment,1778,Validé,2023
+264,Banque Mondiale,2022-04-06,Usine textile Zaghouan,Ben Arous,TIC,356.7,Local Investment,1107,Validé,2021
+265,Banque Mondiale,2019-09-24,Clinique privée Nabeul,Kasserine,Tourisme,53.72,Local Investment,1272,Suspendu,2020
+266,FIPA,2019-02-23,Hôtel balnéaire Sousse,Gabès,Énergie,224.7,Private Investment,433,En cours,2018
+267,FIPA,2024-03-20,Usine textile Zaghouan,Zaghouan,Tourisme,431.93,Local Investment,1205,Suspendu,2021
+268,APII,2024-04-10,Resort touristique Gafsa,Siliana,Commerce,85.21,Private Investment,704,Validé,2020
+269,FIPA,2021-01-04,Zone logistique Bizerte,Sousse,Santé,217.62,Private Investment,1237,Suspendu,2024
+270,APII,2022-01-19,Plateforme fintech Gafsa,Mahdia,Éducation,308.53,Private Investment,448,Validé,2020
+271,APII,2022-06-09,Complexe agro Zaghouan,Nabeul,Tourisme,220.39,Private Investment,2676,Terminé,2019
+272,FIPA,2021-08-06,Station dessalement Ariana,Mahdia,Tourisme,89.23,Private Investment,1317,En étude,2023
+273,Banque Mondiale,2023-07-05,Station dessalement Gafsa,Kasserine,Énergie,140.51,Private Investment,1505,En cours,2022
+274,APII,2024-08-22,Résidence universitaire Gabès,Tozeur,Agriculture,476.53,Private Investment,2911,Validé,2021
+275,FIPA,2018-10-11,Parc industriel Jendouba,Mahdia,Santé,316.85,Foreign Direct Investment,1044,Validé,2023
+276,FIPA,2022-03-25,Usine textile Kef,Zaghouan,Assurance,291.33,Private Investment,2236,En cours,2024
+277,FIPA,2024-01-09,Station dessalement Sousse,Kairouan,TIC,328.97,Public Investment,691,Terminé,2018
+278,Banque Mondiale,2022-06-25,Unité agroalimentaire Kasserine,Jendouba,Industrie,5.77,Public Investment,919,Terminé,2023
+279,Banque Mondiale,2024-04-04,Station dessalement Siliana,Gafsa,Assurance,187.37,Private Investment,2793,Terminé,2023
+280,Banque Mondiale,2019-09-10,Complexe agro Tunis,Mahdia,Industrie,148.07,Local Investment,485,Validé,2020
+281,FIPA,2021-11-06,Zone logistique Ariana,Sidi Bouzid,Assurance,174.48,Local Investment,1804,Suspendu,2020
+282,APII,2021-05-14,Parc solaire Kairouan,Tunis,Tourisme,324.16,Foreign Direct Investment,1009,Terminé,2019
+283,Banque Mondiale,2019-10-18,Complexe agro Tozeur,Jendouba,Assurance,116.31,Private Investment,2589,Validé,2019
+284,Banque Mondiale,2022-11-06,Data center Tunis,Zaghouan,TIC,225.06,Private Investment,1602,En cours,2023
+285,APII,2020-04-22,Plateforme fintech Sousse,Siliana,Industrie,399.85,Foreign Direct Investment,1508,En étude,2019
+286,FIPA,2019-04-12,Plateforme fintech Mahdia,Sidi Bouzid,Immobilier,157.05,Private Investment,2513,Suspendu,2022
+287,APII,2021-11-26,Complexe agro Kef,Zaghouan,Santé,406.96,Public Investment,2526,Terminé,2018
+288,Banque Mondiale,2019-07-03,Complexe agro Kairouan,Gafsa,Fintech,58.92,Public Investment,2850,Validé,2022
+289,FIPA,2022-09-10,Station dessalement Bizerte,Siliana,Énergie,211.81,Private Investment,2613,Terminé,2023
+290,Banque Mondiale,2019-12-11,Résidence universitaire Gabès,Mahdia,Fintech,70.58,Public Investment,1857,Terminé,2018
+291,FIPA,2018-02-09,Zone logistique Bizerte,Ariana,Énergie,481.93,Private Investment,1685,Suspendu,2021
+292,Banque Mondiale,2022-12-24,Zone logistique Gabès,Sousse,Éducation,15.91,Foreign Direct Investment,1206,En cours,2020
+293,APII,2024-01-12,Plateforme fintech Gabès,Kef,Éducation,371.39,Private Investment,2261,Terminé,2018
+294,Banque Mondiale,2019-04-13,Plateforme fintech Tozeur,Médenine,Commerce,411.39,Local Investment,2954,Suspendu,2022
+295,APII,2022-10-08,Usine textile Gafsa,Ben Arous,Agriculture,225.14,Public Investment,366,Suspendu,2024
+296,APII,2020-08-28,Centre médical Siliana,Médenine,Transport,305.33,Private Investment,689,Terminé,2019
+297,APII,2020-04-27,Unité agroalimentaire Sfax,Siliana,Tourisme,266.37,Foreign Direct Investment,1335,En étude,2020
+298,Banque Mondiale,2020-12-31,Parc industriel Sidi Bouzid,Kairouan,Santé,481.4,Private Investment,252,En étude,2024
+299,Banque Mondiale,2019-06-04,Clinique privée Bizerte,Gafsa,Santé,355.84,Foreign Direct Investment,2779,Suspendu,2021
+300,APII,2024-06-23,Ferme éolienne Monastir,Jendouba,Énergie,226.27,Local Investment,1660,Terminé,2023
+301,FIPA,2022-02-20,Zone logistique Mahdia,Kasserine,Éducation,1.74,Local Investment,1887,En étude,2024
+302,APII,2023-12-30,Data center Ariana,Jendouba,TIC,247.61,Public Investment,1171,En étude,2022
+303,Banque Mondiale,2019-06-19,Station dessalement Mahdia,Kasserine,Immobilier,381.25,Local Investment,417,Suspendu,2018
+304,APII,2019-10-10,Zone logistique Kef,Tunis,Énergie,101.56,Foreign Direct Investment,2672,En étude,2019
+305,FIPA,2019-01-18,Ferme éolienne Médenine,Monastir,Industrie,186.24,Foreign Direct Investment,222,Suspendu,2023
+306,FIPA,2020-08-17,Data center Sousse,Kairouan,Agriculture,107.1,Local Investment,553,Terminé,2019
+307,Banque Mondiale,2022-12-28,Parc solaire Tunis,Kasserine,Industrie,494.08,Private Investment,2852,Validé,2021
+308,APII,2020-07-26,Data center Sousse,Kairouan,Industrie,157.02,Public Investment,571,Suspendu,2024
+309,APII,2019-08-09,Usine textile Sidi Bouzid,Siliana,Agriculture,305.35,Foreign Direct Investment,1812,En étude,2023
+310,APII,2019-09-13,Resort touristique Jendouba,Zaghouan,Immobilier,221.47,Foreign Direct Investment,365,En cours,2019
+311,APII,2024-08-11,Clinique privée Nabeul,Médenine,Énergie,157.59,Foreign Direct Investment,1024,En étude,2023
+312,APII,2020-10-13,Résidence universitaire Zaghouan,Zaghouan,Transport,303.99,Local Investment,2706,En étude,2019
+313,Banque Mondiale,2024-10-21,Résidence universitaire Ariana,Nabeul,Fintech,323.26,Foreign Direct Investment,2037,Suspendu,2018
+314,APII,2023-08-09,Ferme éolienne Zaghouan,Sousse,Commerce,444.42,Local Investment,1489,En étude,2019
+315,FIPA,2024-05-17,Data center Médenine,Tozeur,Immobilier,86.8,Private Investment,308,En cours,2022
+316,APII,2018-02-26,Plateforme fintech Ariana,Sfax,Agriculture,474.37,Private Investment,2085,En étude,2023
+317,Banque Mondiale,2023-08-15,Unité agroalimentaire Jendouba,Jendouba,Transport,201.44,Foreign Direct Investment,1146,En cours,2020
+318,APII,2023-09-26,Resort touristique Ariana,Bizerte,Commerce,163.71,Local Investment,1280,Suspendu,2023
+319,APII,2018-08-26,Centre médical Sousse,Jendouba,Industrie,226.96,Local Investment,1276,Validé,2018
+320,APII,2019-07-17,Clinique privée Tunis,Gabès,Assurance,476.53,Public Investment,693,En étude,2019
+321,Banque Mondiale,2021-01-05,Clinique privée Kairouan,Tunis,Tourisme,403.65,Public Investment,2155,En cours,2020
+322,Banque Mondiale,2024-06-19,Ferme éolienne Sousse,Mahdia,Assurance,255.64,Local Investment,2056,Terminé,2019
+323,FIPA,2019-10-07,Plateforme fintech Kairouan,Siliana,Immobilier,361.53,Foreign Direct Investment,2094,En cours,2018
+324,APII,2020-09-28,Parc solaire Mahdia,Médenine,Énergie,460.15,Foreign Direct Investment,154,Terminé,2024
+325,Banque Mondiale,2022-09-14,Centre médical Kasserine,Gafsa,Énergie,457.97,Public Investment,1121,En cours,2022
+326,FIPA,2019-05-05,Résidence universitaire Sfax,Gabès,TIC,402.27,Local Investment,1652,En cours,2021
+327,FIPA,2021-06-26,Complexe agro Sousse,Tozeur,Assurance,4.48,Foreign Direct Investment,1204,Terminé,2024
+328,FIPA,2024-12-25,Centre médical Kef,Médenine,Éducation,485.94,Foreign Direct Investment,2248,Validé,2019
+329,APII,2022-08-07,Parc solaire Gafsa,Tozeur,Tourisme,318.15,Local Investment,1382,En cours,2024
+330,Banque Mondiale,2022-03-22,Parc industriel Ben Arous,Kairouan,TIC,265.14,Foreign Direct Investment,1729,Suspendu,2018
+331,APII,2021-02-20,Usine textile Sfax,Gafsa,Commerce,206.82,Public Investment,1887,En cours,2022
+332,APII,2023-09-02,Hôtel balnéaire Nabeul,Sousse,Éducation,284.13,Private Investment,2723,Validé,2019
+333,FIPA,2020-12-05,Parc industriel Kasserine,Nabeul,Transport,416.03,Public Investment,1312,Suspendu,2020
+334,APII,2018-11-02,Centre médical Bizerte,Siliana,Industrie,78.13,Foreign Direct Investment,1851,Suspendu,2020
+335,FIPA,2019-05-10,Résidence universitaire Médenine,Ariana,Assurance,154.5,Public Investment,501,En cours,2019
+336,Banque Mondiale,2021-05-31,Parc industriel Zaghouan,Sfax,TIC,418.04,Public Investment,617,En cours,2023
+337,APII,2021-12-28,Data center Sidi Bouzid,Sfax,Immobilier,149.77,Foreign Direct Investment,137,Suspendu,2024
+338,FIPA,2024-03-27,Clinique privée Tozeur,Gafsa,Industrie,231.29,Foreign Direct Investment,507,En cours,2018
+339,APII,2019-06-20,Centre médical Nabeul,Médenine,Immobilier,315.33,Local Investment,2395,Terminé,2020
+340,APII,2018-03-31,Usine textile Ariana,Kef,Santé,46.44,Public Investment,511,En cours,2021
+341,APII,2019-11-20,Resort touristique Siliana,Jendouba,Transport,197.8,Local Investment,1577,Suspendu,2019
+342,FIPA,2020-05-29,Resort touristique Gabès,Monastir,Fintech,223.28,Foreign Direct Investment,151,Terminé,2022
+343,Banque Mondiale,2020-10-03,Ferme éolienne Ben Arous,Mahdia,Énergie,441.45,Private Investment,259,En cours,2020
+344,FIPA,2019-07-17,Data center Ariana,Sidi Bouzid,TIC,315.56,Local Investment,1576,En étude,2021
+345,Banque Mondiale,2023-06-09,Complexe agro Siliana,Sidi Bouzid,Tourisme,194.5,Foreign Direct Investment,116,En étude,2022
+346,APII,2018-05-01,Resort touristique Monastir,Sfax,Assurance,264.95,Foreign Direct Investment,663,En cours,2019
+347,Banque Mondiale,2020-09-14,Plateforme fintech Tozeur,Sfax,TIC,288.06,Private Investment,1463,Validé,2019
+348,APII,2024-08-23,Complexe agro Médenine,Siliana,Agriculture,351.87,Public Investment,2335,Terminé,2019
+349,Banque Mondiale,2020-02-11,Parc industriel Mahdia,Tozeur,Fintech,88.19,Local Investment,379,En cours,2019
+350,Banque Mondiale,2020-06-15,Parc solaire Sidi Bouzid,Mahdia,Agriculture,166.2,Foreign Direct Investment,544,En étude,2023
+351,APII,2021-08-18,Parc solaire Tunis,Bizerte,Éducation,352.5,Foreign Direct Investment,464,Terminé,2024
+352,FIPA,2018-10-25,Complexe agro Nabeul,Siliana,Industrie,168.61,Public Investment,568,Validé,2023
+353,FIPA,2023-06-19,Ferme éolienne Kasserine,Gabès,Transport,484.39,Public Investment,924,Terminé,2024
+354,APII,2022-03-30,Plateforme fintech Ben Arous,Bizerte,Santé,364.55,Private Investment,2334,En cours,2019
+355,Banque Mondiale,2021-07-27,Resort touristique Zaghouan,Gafsa,Immobilier,282.99,Private Investment,586,En étude,2023
+356,APII,2020-09-01,Complexe agro Kasserine,Gabès,Immobilier,442.72,Local Investment,2913,En étude,2021
+357,APII,2020-12-22,Centre médical Gafsa,Sousse,Tourisme,128.7,Local Investment,2960,En cours,2018
+358,FIPA,2022-11-30,Clinique privée Jendouba,Gabès,Énergie,246.79,Private Investment,1448,Terminé,2021
+359,APII,2023-05-18,Unité agroalimentaire Siliana,Gafsa,Santé,225.92,Local Investment,1217,En cours,2020
+360,FIPA,2019-03-05,Usine textile Kasserine,Gabès,Énergie,80.87,Local Investment,2250,En cours,2020
+361,Banque Mondiale,2024-11-18,Resort touristique Mahdia,Tunis,Énergie,471.25,Foreign Direct Investment,2497,Suspendu,2019
+362,APII,2019-02-19,Complexe agro Ariana,Ariana,Énergie,348.75,Public Investment,2715,En étude,2020
+363,APII,2019-01-28,Parc solaire Nabeul,Siliana,Commerce,420.01,Foreign Direct Investment,233,En étude,2018
+364,FIPA,2018-12-25,Plateforme fintech Zaghouan,Mahdia,TIC,48.94,Foreign Direct Investment,709,En étude,2018
+365,FIPA,2019-04-19,Plateforme fintech Nabeul,Mahdia,Assurance,447.49,Public Investment,383,Terminé,2021
+366,APII,2022-02-28,Resort touristique Nabeul,Médenine,Santé,223.16,Public Investment,1811,Suspendu,2020
+367,APII,2021-01-05,Station dessalement Sfax,Bizerte,Transport,333.9,Local Investment,2746,En étude,2024
+368,Banque Mondiale,2022-08-23,Unité agroalimentaire Siliana,Gafsa,Commerce,30.96,Private Investment,2150,Suspendu,2022
+369,Banque Mondiale,2023-04-29,Station dessalement Gafsa,Mahdia,Fintech,39.94,Local Investment,2066,Terminé,2022
+370,Banque Mondiale,2024-12-15,Hôtel balnéaire Kairouan,Kef,Santé,474.56,Foreign Direct Investment,877,Validé,2019
+371,APII,2022-10-01,Usine textile Jendouba,Ariana,Immobilier,74.37,Public Investment,1319,En cours,2018
+372,FIPA,2024-03-28,Data center Tozeur,Kasserine,Fintech,260.08,Local Investment,2878,Terminé,2022
+373,Banque Mondiale,2022-09-15,Usine textile Jendouba,Bizerte,Santé,283.51,Local Investment,442,Terminé,2024
+374,APII,2021-03-17,Parc industriel Tozeur,Médenine,Énergie,132.44,Private Investment,2353,Terminé,2021
+375,APII,2019-12-07,Plateforme fintech Nabeul,Bizerte,Éducation,304.52,Private Investment,168,Suspendu,2020
+376,Banque Mondiale,2020-08-31,Parc solaire Mahdia,Monastir,Tourisme,10.61,Public Investment,1283,En étude,2024
+377,FIPA,2019-02-07,Parc industriel Gafsa,Bizerte,Fintech,487.12,Private Investment,1324,En étude,2023
+378,FIPA,2024-10-13,Ferme éolienne Sousse,Ariana,Assurance,106.09,Private Investment,1994,Terminé,2024
+379,FIPA,2018-08-19,Résidence universitaire Gabès,Sousse,Fintech,354.93,Private Investment,565,Terminé,2022
+380,APII,2019-12-13,Centre médical Ariana,Sfax,TIC,17.02,Local Investment,1486,Validé,2020
+381,FIPA,2023-03-17,Résidence universitaire Nabeul,Kairouan,Immobilier,15.77,Public Investment,2012,Terminé,2021
+382,APII,2023-04-28,Station dessalement Tozeur,Médenine,Tourisme,82.18,Public Investment,2831,En cours,2020
+383,APII,2022-05-03,Parc solaire Gabès,Siliana,TIC,428.63,Foreign Direct Investment,2785,Validé,2020
+384,Banque Mondiale,2022-08-05,Résidence universitaire Tunis,Tunis,Assurance,455.8,Foreign Direct Investment,2472,En cours,2019
+385,FIPA,2024-10-27,Unité agroalimentaire Ben Arous,Monastir,Énergie,447.79,Public Investment,1890,En étude,2019
+386,FIPA,2021-05-22,Ferme éolienne Sidi Bouzid,Zaghouan,Énergie,292.45,Local Investment,2105,En étude,2022
+387,Banque Mondiale,2024-08-29,Station dessalement Ben Arous,Ben Arous,Immobilier,54.5,Local Investment,1387,En étude,2023
+388,FIPA,2021-02-08,Plateforme fintech Ben Arous,Ariana,Santé,258.89,Foreign Direct Investment,242,Terminé,2021
+389,Banque Mondiale,2021-08-02,Ferme éolienne Bizerte,Tunis,Immobilier,248.94,Public Investment,1072,Suspendu,2021
+390,FIPA,2018-05-25,Station dessalement Siliana,Ariana,Tourisme,363.41,Foreign Direct Investment,2821,Terminé,2023
+391,FIPA,2022-01-08,Résidence universitaire Ben Arous,Gabès,Immobilier,438.31,Foreign Direct Investment,1213,En cours,2021
+392,APII,2020-11-25,Clinique privée Tozeur,Gabès,Immobilier,449.85,Local Investment,920,En étude,2019
+393,Banque Mondiale,2021-06-11,Data center Kasserine,Médenine,Fintech,292.99,Private Investment,492,Suspendu,2018
+394,Banque Mondiale,2024-07-18,Station dessalement Zaghouan,Sousse,Assurance,444.77,Local Investment,2798,Suspendu,2022
+395,FIPA,2022-08-20,Parc solaire Bizerte,Bizerte,TIC,171.66,Private Investment,596,En étude,2024
+396,Banque Mondiale,2020-01-09,Unité agroalimentaire Sousse,Mahdia,Tourisme,315.7,Foreign Direct Investment,1293,En cours,2018
+397,FIPA,2021-01-25,Centre médical Gabès,Siliana,Santé,245.04,Local Investment,540,Terminé,2021
+398,Banque Mondiale,2022-10-25,Data center Jendouba,Mahdia,Énergie,2.83,Foreign Direct Investment,1538,En cours,2020
+399,Banque Mondiale,2020-02-20,Parc solaire Tunis,Gafsa,TIC,346.92,Public Investment,1288,Validé,2018
+400,FIPA,2023-08-24,Station dessalement Ben Arous,Gabès,Industrie,412.01,Public Investment,1201,Suspendu,2023

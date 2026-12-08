@@ -1,0 +1,551 @@
+﻿id,source,extraction_date,governorate,indicator_name,value,unit,year
+1,Ministère des Finances,2021-01-13,Ariana,Exportations,882.7,Million TND,2021
+2,Ministère du Développement Régional,2021-09-02,Ariana,Investissements,469.2,Million TND,2021
+3,INS,2021-09-21,Ariana,Nombre d'entreprises,10619.0,Unités,2021
+4,INS,2021-04-02,Ariana,Population,707574.0,Habitants,2021
+5,Ministère des Finances,2021-03-10,Ariana,Taux de chômage,10.1,%,2021
+6,Ministère des Finances,2021-02-14,Ariana,Taux de pauvreté,5.1,%,2021
+7,Ministère des Finances,2022-02-01,Ariana,Exportations,3026.3,Million TND,2022
+8,Ministère des Finances,2022-02-11,Ariana,Investissements,452.9,Million TND,2022
+9,Open Data Tunisie,2022-03-07,Ariana,Nombre d'entreprises,6473.0,Unités,2022
+10,Ministère du Développement Régional,2022-05-16,Ariana,Population,714650.0,Habitants,2022
+11,Ministère des Finances,2022-12-18,Ariana,Taux de chômage,11.8,%,2022
+12,Open Data Tunisie,2022-02-07,Ariana,Taux de pauvreté,4.4,%,2022
+13,Ministère des Finances,2023-12-07,Ariana,Exportations,2426.1,Million TND,2023
+14,Ministère du Développement Régional,2023-06-12,Ariana,Investissements,698.5,Million TND,2023
+15,Ministère des Finances,2023-05-16,Ariana,Nombre d'entreprises,6425.0,Unités,2023
+16,INS,2023-11-26,Ariana,Population,721725.0,Habitants,2023
+17,Ministère du Développement Régional,2023-02-04,Ariana,Taux de pauvreté,5.5,%,2023
+18,Open Data Tunisie,2024-08-05,Ariana,Exportations,3296.1,Million TND,2024
+19,Ministère du Développement Régional,2024-12-17,Ariana,Nombre d'entreprises,6551.0,Unités,2024
+20,Ministère du Développement Régional,2024-08-23,Ariana,Population,728801.0,Habitants,2024
+21,INS,2024-03-20,Ariana,Taux de chômage,11.3,%,2024
+22,Open Data Tunisie,2024-11-22,Ariana,Taux de pauvreté,4.2,%,2024
+23,Ministère du Développement Régional,2025-01-03,Ariana,Exportations,1934.8,Million TND,2025
+24,Ministère du Développement Régional,2025-03-12,Ariana,Investissements,1052.5,Million TND,2025
+25,Ministère du Développement Régional,2025-05-17,Ariana,Nombre d'entreprises,5690.0,Unités,2025
+26,Open Data Tunisie,2025-03-11,Ariana,Population,735877.0,Habitants,2025
+27,Open Data Tunisie,2025-02-25,Ariana,Taux de chômage,13.9,%,2025
+28,Ministère du Développement Régional,2025-03-21,Ariana,Taux de pauvreté,5.6,%,2025
+29,Ministère des Finances,2021-10-17,Ben Arous,Exportations,908.1,Million TND,2021
+30,INS,2021-12-22,Ben Arous,Investissements,1082.4,Million TND,2021
+31,Ministère des Finances,2021-08-26,Ben Arous,Population,657717.0,Habitants,2021
+32,Open Data Tunisie,2021-08-02,Ben Arous,Taux de chômage,14.9,%,2021
+33,INS,2021-05-20,Ben Arous,Taux de pauvreté,5.6,%,2021
+34,Ministère des Finances,2022-11-26,Ben Arous,Exportations,3515.6,Million TND,2022
+35,Ministère des Finances,2022-06-19,Ben Arous,Nombre d'entreprises,5529.0,Unités,2022
+36,Ministère des Finances,2022-11-23,Ben Arous,Population,664294.0,Habitants,2022
+37,INS,2022-08-04,Ben Arous,Taux de chômage,14.6,%,2022
+38,INS,2023-11-25,Ben Arous,Exportations,3623.8,Million TND,2023
+39,Ministère des Finances,2023-11-11,Ben Arous,Population,670871.0,Habitants,2023
+40,Ministère des Finances,2023-11-17,Ben Arous,Taux de chômage,10.1,%,2023
+41,Ministère du Développement Régional,2024-10-21,Ben Arous,Exportations,1175.9,Million TND,2024
+42,Ministère du Développement Régional,2024-05-09,Ben Arous,Investissements,325.8,Million TND,2024
+43,Open Data Tunisie,2024-07-16,Ben Arous,Nombre d'entreprises,5291.0,Unités,2024
+44,INS,2024-06-12,Ben Arous,Taux de chômage,11.4,%,2024
+45,Open Data Tunisie,2024-05-09,Ben Arous,Taux de pauvreté,7.9,%,2024
+46,INS,2025-07-19,Ben Arous,Exportations,1120.5,Million TND,2025
+47,Ministère du Développement Régional,2025-11-13,Ben Arous,Investissements,323.1,Million TND,2025
+48,Ministère des Finances,2025-08-21,Ben Arous,Nombre d'entreprises,7134.0,Unités,2025
+49,INS,2025-10-03,Ben Arous,Taux de chômage,12.3,%,2025
+50,Ministère des Finances,2025-03-03,Ben Arous,Taux de pauvreté,7.4,%,2025
+51,INS,2021-10-22,Bizerte,Exportations,536.7,Million TND,2021
+52,INS,2021-08-09,Bizerte,Nombre d'entreprises,1201.0,Unités,2021
+53,Ministère du Développement Régional,2021-05-11,Bizerte,Population,590920.0,Habitants,2021
+54,Ministère des Finances,2021-05-02,Bizerte,Taux de chômage,18.4,%,2021
+55,INS,2021-11-01,Bizerte,Taux de pauvreté,10.6,%,2021
+56,Ministère du Développement Régional,2022-03-25,Bizerte,Exportations,440.8,Million TND,2022
+57,Ministère des Finances,2022-08-26,Bizerte,Investissements,431.9,Million TND,2022
+58,Open Data Tunisie,2022-07-25,Bizerte,Population,596829.0,Habitants,2022
+59,Open Data Tunisie,2022-03-25,Bizerte,Taux de chômage,19.2,%,2022
+60,INS,2022-04-03,Bizerte,Taux de pauvreté,15.8,%,2022
+61,Ministère du Développement Régional,2023-04-09,Bizerte,Exportations,228.2,Million TND,2023
+62,Ministère du Développement Régional,2023-07-20,Bizerte,Investissements,284.1,Million TND,2023
+63,Ministère des Finances,2023-02-16,Bizerte,Nombre d'entreprises,2753.0,Unités,2023
+64,Ministère des Finances,2023-11-16,Bizerte,Population,602738.0,Habitants,2023
+65,INS,2023-09-11,Bizerte,Taux de chômage,19.0,%,2023
+66,Ministère du Développement Régional,2023-08-20,Bizerte,Taux de pauvreté,15.3,%,2023
+67,Open Data Tunisie,2024-09-07,Bizerte,Exportations,412.6,Million TND,2024
+68,Ministère des Finances,2024-05-22,Bizerte,Taux de chômage,16.5,%,2024
+69,Ministère des Finances,2024-08-18,Bizerte,Taux de pauvreté,14.2,%,2024
+70,Ministère du Développement Régional,2025-03-22,Bizerte,Exportations,183.5,Million TND,2025
+71,INS,2025-02-08,Bizerte,Investissements,108.9,Million TND,2025
+72,Ministère du Développement Régional,2025-08-03,Bizerte,Population,614557.0,Habitants,2025
+73,INS,2025-08-14,Bizerte,Taux de chômage,15.6,%,2025
+74,Ministère du Développement Régional,2021-07-11,Béja,Exportations,132.8,Million TND,2021
+75,INS,2021-02-21,Béja,Investissements,175.1,Million TND,2021
+76,Ministère du Développement Régional,2021-02-03,Béja,Nombre d'entreprises,892.0,Unités,2021
+77,Open Data Tunisie,2022-05-13,Béja,Investissements,72.7,Million TND,2022
+78,INS,2022-09-10,Béja,Nombre d'entreprises,905.0,Unités,2022
+79,Ministère des Finances,2022-08-18,Béja,Population,325386.0,Habitants,2022
+80,Ministère du Développement Régional,2022-01-14,Béja,Taux de chômage,26.4,%,2022
+81,INS,2022-03-05,Béja,Taux de pauvreté,30.5,%,2022
+82,Open Data Tunisie,2023-10-05,Béja,Exportations,71.3,Million TND,2023
+83,Ministère du Développement Régional,2023-08-18,Béja,Investissements,170.0,Million TND,2023
+84,INS,2023-11-14,Béja,Nombre d'entreprises,586.0,Unités,2023
+85,Ministère du Développement Régional,2023-04-10,Béja,Taux de chômage,24.9,%,2023
+86,Open Data Tunisie,2023-02-15,Béja,Taux de pauvreté,20.8,%,2023
+87,Ministère des Finances,2024-01-14,Béja,Exportations,125.7,Million TND,2024
+88,INS,2024-08-22,Béja,Investissements,117.0,Million TND,2024
+89,INS,2024-10-18,Béja,Nombre d'entreprises,905.0,Unités,2024
+90,Ministère des Finances,2024-06-12,Béja,Population,331829.0,Habitants,2024
+91,Ministère des Finances,2024-05-28,Béja,Taux de chômage,33.9,%,2024
+92,INS,2024-11-09,Béja,Taux de pauvreté,27.2,%,2024
+93,Ministère du Développement Régional,2025-12-24,Béja,Investissements,175.3,Million TND,2025
+94,Ministère du Développement Régional,2025-10-15,Béja,Nombre d'entreprises,762.0,Unités,2025
+95,INS,2025-01-24,Béja,Population,335051.0,Habitants,2025
+96,INS,2025-03-04,Béja,Taux de pauvreté,30.2,%,2025
+97,Ministère du Développement Régional,2021-05-08,Gabès,Exportations,118.7,Million TND,2021
+98,Ministère du Développement Régional,2021-01-22,Gabès,Population,374300.0,Habitants,2021
+99,INS,2021-02-08,Gabès,Taux de chômage,14.2,%,2021
+100,Ministère du Développement Régional,2022-05-18,Gabès,Exportations,275.3,Million TND,2022
+101,Open Data Tunisie,2022-07-22,Gabès,Investissements,161.5,Million TND,2022
+102,Ministère des Finances,2022-12-26,Gabès,Population,378043.0,Habitants,2022
+103,Ministère des Finances,2022-04-07,Gabès,Taux de chômage,18.4,%,2022
+104,Ministère du Développement Régional,2022-10-06,Gabès,Taux de pauvreté,8.1,%,2022
+105,Open Data Tunisie,2023-05-22,Gabès,Exportations,260.0,Million TND,2023
+106,Ministère des Finances,2023-04-04,Gabès,Investissements,174.7,Million TND,2023
+107,Ministère du Développement Régional,2023-09-19,Gabès,Nombre d'entreprises,2093.0,Unités,2023
+108,INS,2023-07-26,Gabès,Taux de chômage,19.5,%,2023
+109,Ministère des Finances,2023-06-10,Gabès,Taux de pauvreté,12.6,%,2023
+110,Ministère du Développement Régional,2024-04-12,Gabès,Exportations,436.3,Million TND,2024
+111,INS,2024-05-04,Gabès,Population,385529.0,Habitants,2024
+112,INS,2024-11-19,Gabès,Taux de chômage,16.5,%,2024
+113,INS,2024-12-26,Gabès,Taux de pauvreté,11.8,%,2024
+114,Ministère du Développement Régional,2025-11-09,Gabès,Exportations,500.1,Million TND,2025
+115,Open Data Tunisie,2025-09-06,Gabès,Investissements,362.0,Million TND,2025
+116,INS,2025-02-08,Gabès,Nombre d'entreprises,1114.0,Unités,2025
+117,Open Data Tunisie,2025-03-07,Gabès,Population,389272.0,Habitants,2025
+118,Open Data Tunisie,2025-10-09,Gabès,Taux de chômage,15.5,%,2025
+119,Ministère des Finances,2025-10-18,Gabès,Taux de pauvreté,13.4,%,2025
+120,Open Data Tunisie,2021-07-15,Gafsa,Taux de chômage,23.9,%,2021
+121,INS,2021-10-01,Gafsa,Taux de pauvreté,31.3,%,2021
+122,Open Data Tunisie,2022-09-10,Gafsa,Exportations,80.7,Million TND,2022
+123,Ministère des Finances,2022-01-27,Gafsa,Nombre d'entreprises,1132.0,Unités,2022
+124,Ministère du Développement Régional,2022-06-14,Gafsa,Population,340704.0,Habitants,2022
+125,Ministère des Finances,2022-05-22,Gafsa,Taux de chômage,30.5,%,2022
+126,INS,2022-02-10,Gafsa,Taux de pauvreté,18.8,%,2022
+127,Ministère du Développement Régional,2023-03-25,Gafsa,Exportations,122.3,Million TND,2023
+128,Open Data Tunisie,2023-01-21,Gafsa,Investissements,165.1,Million TND,2023
+129,Ministère du Développement Régional,2023-04-12,Gafsa,Nombre d'entreprises,912.0,Unités,2023
+130,Ministère du Développement Régional,2023-08-19,Gafsa,Population,344078.0,Habitants,2023
+131,Ministère des Finances,2023-03-12,Gafsa,Taux de chômage,33.9,%,2023
+132,Ministère du Développement Régional,2023-05-06,Gafsa,Taux de pauvreté,21.6,%,2023
+133,Open Data Tunisie,2025-01-16,Gafsa,Exportations,101.8,Million TND,2025
+134,Ministère du Développement Régional,2025-09-21,Gafsa,Investissements,60.8,Million TND,2025
+135,Ministère des Finances,2025-12-25,Gafsa,Nombre d'entreprises,413.0,Unités,2025
+136,Ministère du Développement Régional,2025-09-04,Gafsa,Population,350824.0,Habitants,2025
+137,Ministère du Développement Régional,2025-01-25,Gafsa,Taux de pauvreté,25.5,%,2025
+138,Ministère du Développement Régional,2021-01-23,Jendouba,Exportations,19.1,Million TND,2021
+139,INS,2021-09-20,Jendouba,Investissements,107.1,Million TND,2021
+140,Ministère du Développement Régional,2021-05-15,Jendouba,Nombre d'entreprises,668.0,Unités,2021
+141,INS,2021-10-02,Jendouba,Population,401477.0,Habitants,2021
+142,Ministère des Finances,2021-08-24,Jendouba,Taux de chômage,23.5,%,2021
+143,Open Data Tunisie,2021-11-04,Jendouba,Taux de pauvreté,25.7,%,2021
+144,Ministère du Développement Régional,2022-07-05,Jendouba,Exportations,86.8,Million TND,2022
+145,Open Data Tunisie,2022-07-22,Jendouba,Investissements,121.1,Million TND,2022
+146,Open Data Tunisie,2022-08-11,Jendouba,Nombre d'entreprises,962.0,Unités,2022
+147,Open Data Tunisie,2022-09-13,Jendouba,Population,405492.0,Habitants,2022
+148,Open Data Tunisie,2022-02-18,Jendouba,Taux de chômage,32.0,%,2022
+149,Ministère des Finances,2023-07-09,Jendouba,Exportations,149.0,Million TND,2023
+150,INS,2023-10-28,Jendouba,Nombre d'entreprises,285.0,Unités,2023
+151,Open Data Tunisie,2023-03-25,Jendouba,Population,409507.0,Habitants,2023
+152,Ministère des Finances,2023-04-24,Jendouba,Taux de chômage,22.2,%,2023
+153,INS,2023-03-28,Jendouba,Taux de pauvreté,24.1,%,2023
+154,Ministère des Finances,2024-08-06,Jendouba,Nombre d'entreprises,209.0,Unités,2024
+155,Open Data Tunisie,2024-10-17,Jendouba,Taux de chômage,32.2,%,2024
+156,Ministère du Développement Régional,2024-03-20,Jendouba,Taux de pauvreté,20.2,%,2024
+157,Ministère des Finances,2025-04-28,Jendouba,Nombre d'entreprises,834.0,Unités,2025
+158,INS,2025-09-01,Jendouba,Population,417536.0,Habitants,2025
+159,INS,2025-08-25,Jendouba,Taux de chômage,26.3,%,2025
+160,INS,2021-11-11,Kairouan,Exportations,105.1,Million TND,2021
+161,Ministère des Finances,2021-05-22,Kairouan,Investissements,153.8,Million TND,2021
+162,Ministère du Développement Régional,2021-06-05,Kairouan,Nombre d'entreprises,1187.0,Unités,2021
+163,INS,2021-10-21,Kairouan,Population,570559.0,Habitants,2021
+164,Ministère des Finances,2021-07-19,Kairouan,Taux de chômage,30.6,%,2021
+165,Open Data Tunisie,2021-04-18,Kairouan,Taux de pauvreté,25.5,%,2021
+166,INS,2022-08-18,Kairouan,Exportations,128.4,Million TND,2022
+167,Ministère des Finances,2022-06-06,Kairouan,Investissements,110.4,Million TND,2022
+168,Ministère du Développement Régional,2022-12-02,Kairouan,Nombre d'entreprises,761.0,Unités,2022
+169,Open Data Tunisie,2022-10-16,Kairouan,Population,576265.0,Habitants,2022
+170,Ministère du Développement Régional,2023-10-20,Kairouan,Exportations,140.4,Million TND,2023
+171,Ministère des Finances,2023-08-23,Kairouan,Investissements,43.0,Million TND,2023
+172,INS,2023-10-13,Kairouan,Nombre d'entreprises,1070.0,Unités,2023
+173,Ministère des Finances,2023-09-24,Kairouan,Taux de chômage,33.7,%,2023
+174,Open Data Tunisie,2024-02-11,Kairouan,Exportations,57.0,Million TND,2024
+175,Open Data Tunisie,2024-03-19,Kairouan,Investissements,169.0,Million TND,2024
+176,Ministère des Finances,2024-10-08,Kairouan,Population,587676.0,Habitants,2024
+177,Ministère du Développement Régional,2024-10-25,Kairouan,Taux de pauvreté,25.6,%,2024
+178,Ministère du Développement Régional,2025-09-02,Kairouan,Exportations,30.3,Million TND,2025
+179,Ministère du Développement Régional,2025-10-14,Kairouan,Investissements,70.9,Million TND,2025
+180,INS,2025-10-17,Kairouan,Nombre d'entreprises,271.0,Unités,2025
+181,Ministère du Développement Régional,2025-03-04,Kairouan,Population,593381.0,Habitants,2025
+182,INS,2025-03-11,Kairouan,Taux de chômage,24.2,%,2025
+183,Ministère des Finances,2025-03-06,Kairouan,Taux de pauvreté,27.0,%,2025
+184,INS,2021-07-21,Kasserine,Exportations,122.8,Million TND,2021
+185,Ministère des Finances,2021-01-24,Kasserine,Investissements,173.2,Million TND,2021
+186,Ministère des Finances,2021-05-04,Kasserine,Nombre d'entreprises,418.0,Unités,2021
+187,Ministère du Développement Régional,2021-11-01,Kasserine,Population,439243.0,Habitants,2021
+188,Ministère des Finances,2021-07-25,Kasserine,Taux de chômage,31.8,%,2021
+189,INS,2021-09-26,Kasserine,Taux de pauvreté,31.9,%,2021
+190,Ministère du Développement Régional,2022-12-22,Kasserine,Investissements,49.5,Million TND,2022
+191,Open Data Tunisie,2022-02-06,Kasserine,Nombre d'entreprises,475.0,Unités,2022
+192,INS,2022-08-26,Kasserine,Population,443635.0,Habitants,2022
+193,Ministère du Développement Régional,2022-03-08,Kasserine,Taux de chômage,27.8,%,2022
+194,Ministère des Finances,2022-06-02,Kasserine,Taux de pauvreté,20.9,%,2022
+195,INS,2023-12-27,Kasserine,Exportations,101.6,Million TND,2023
+196,Ministère des Finances,2023-02-20,Kasserine,Investissements,36.5,Million TND,2023
+197,INS,2023-09-08,Kasserine,Nombre d'entreprises,403.0,Unités,2023
+198,Ministère des Finances,2023-11-09,Kasserine,Population,448028.0,Habitants,2023
+199,Ministère des Finances,2024-09-12,Kasserine,Exportations,73.9,Million TND,2024
+200,INS,2024-06-19,Kasserine,Investissements,81.9,Million TND,2024
+201,Ministère des Finances,2024-11-23,Kasserine,Nombre d'entreprises,179.0,Unités,2024
+202,Open Data Tunisie,2024-06-09,Kasserine,Population,452420.0,Habitants,2024
+203,Ministère des Finances,2024-06-13,Kasserine,Taux de chômage,33.7,%,2024
+204,Ministère des Finances,2024-08-05,Kasserine,Taux de pauvreté,30.1,%,2024
+205,Open Data Tunisie,2025-02-17,Kasserine,Investissements,57.0,Million TND,2025
+206,Ministère du Développement Régional,2025-06-14,Kasserine,Nombre d'entreprises,299.0,Unités,2025
+207,INS,2025-07-22,Kasserine,Population,456813.0,Habitants,2025
+208,Open Data Tunisie,2025-05-05,Kasserine,Taux de pauvreté,22.7,%,2025
+209,Ministère des Finances,2021-11-28,Kebili,Exportations,135.5,Million TND,2021
+210,Open Data Tunisie,2021-03-24,Kebili,Investissements,86.4,Million TND,2021
+211,Open Data Tunisie,2021-05-05,Kebili,Nombre d'entreprises,1052.0,Unités,2021
+212,Ministère des Finances,2021-06-23,Kebili,Population,156961.0,Habitants,2021
+213,Ministère des Finances,2021-07-17,Kebili,Taux de chômage,23.5,%,2021
+214,Ministère des Finances,2021-03-18,Kebili,Taux de pauvreté,23.7,%,2021
+215,Open Data Tunisie,2022-10-13,Kebili,Investissements,170.4,Million TND,2022
+216,Ministère des Finances,2022-12-13,Kebili,Nombre d'entreprises,1136.0,Unités,2022
+217,Ministère du Développement Régional,2022-05-03,Kebili,Population,158531.0,Habitants,2022
+218,Ministère des Finances,2022-03-15,Kebili,Taux de chômage,35.9,%,2022
+219,Open Data Tunisie,2023-03-09,Kebili,Investissements,139.6,Million TND,2023
+220,Ministère du Développement Régional,2023-04-21,Kebili,Taux de pauvreté,24.1,%,2023
+221,Ministère du Développement Régional,2024-05-25,Kebili,Exportations,83.6,Million TND,2024
+222,INS,2024-04-28,Kebili,Investissements,93.5,Million TND,2024
+223,Ministère du Développement Régional,2024-01-15,Kebili,Nombre d'entreprises,1149.0,Unités,2024
+224,INS,2024-06-16,Kebili,Population,161670.0,Habitants,2024
+225,Ministère du Développement Régional,2025-10-20,Kebili,Investissements,95.0,Million TND,2025
+226,Ministère des Finances,2025-05-22,Kebili,Nombre d'entreprises,879.0,Unités,2025
+227,Ministère du Développement Régional,2025-10-17,Kebili,Population,163239.0,Habitants,2025
+228,Ministère des Finances,2025-09-11,Kebili,Taux de chômage,27.4,%,2025
+229,Open Data Tunisie,2021-02-21,Le Kef,Exportations,5.4,Million TND,2021
+230,Ministère du Développement Régional,2021-09-20,Le Kef,Investissements,77.0,Million TND,2021
+231,Ministère du Développement Régional,2021-01-05,Le Kef,Nombre d'entreprises,929.0,Unités,2021
+232,Ministère du Développement Régional,2021-02-11,Le Kef,Population,243156.0,Habitants,2021
+233,Ministère des Finances,2021-01-04,Le Kef,Taux de chômage,25.7,%,2021
+234,Ministère du Développement Régional,2021-03-11,Le Kef,Taux de pauvreté,27.4,%,2021
+235,INS,2022-06-20,Le Kef,Exportations,90.8,Million TND,2022
+236,INS,2022-07-22,Le Kef,Nombre d'entreprises,756.0,Unités,2022
+237,INS,2022-06-07,Le Kef,Population,245588.0,Habitants,2022
+238,INS,2023-07-19,Le Kef,Exportations,40.4,Million TND,2023
+239,INS,2023-05-24,Le Kef,Nombre d'entreprises,782.0,Unités,2023
+240,Open Data Tunisie,2023-09-15,Le Kef,Population,248019.0,Habitants,2023
+241,INS,2023-03-03,Le Kef,Taux de chômage,23.0,%,2023
+242,Open Data Tunisie,2024-09-22,Le Kef,Exportations,7.6,Million TND,2024
+243,Ministère du Développement Régional,2024-09-19,Le Kef,Investissements,110.6,Million TND,2024
+244,INS,2024-02-28,Le Kef,Population,250451.0,Habitants,2024
+245,Open Data Tunisie,2024-04-24,Le Kef,Taux de pauvreté,31.4,%,2024
+246,Ministère du Développement Régional,2025-07-23,Le Kef,Exportations,53.7,Million TND,2025
+247,Ministère du Développement Régional,2025-11-26,Le Kef,Investissements,91.0,Million TND,2025
+248,Ministère du Développement Régional,2025-12-08,Le Kef,Nombre d'entreprises,1038.0,Unités,2025
+249,Ministère du Développement Régional,2025-02-12,Le Kef,Population,252882.0,Habitants,2025
+250,Ministère des Finances,2025-04-12,Le Kef,Taux de pauvreté,30.6,%,2025
+251,Open Data Tunisie,2021-10-20,Mahdia,Exportations,492.6,Million TND,2021
+252,Ministère du Développement Régional,2021-12-12,Mahdia,Nombre d'entreprises,2741.0,Unités,2021
+253,Open Data Tunisie,2021-07-01,Mahdia,Population,410812.0,Habitants,2021
+254,Ministère des Finances,2022-05-28,Mahdia,Exportations,191.7,Million TND,2022
+255,Ministère des Finances,2022-02-12,Mahdia,Investissements,407.0,Million TND,2022
+256,Ministère du Développement Régional,2022-12-09,Mahdia,Nombre d'entreprises,2394.0,Unités,2022
+257,Open Data Tunisie,2022-07-10,Mahdia,Population,414920.0,Habitants,2022
+258,INS,2022-06-19,Mahdia,Taux de chômage,17.2,%,2022
+259,Ministère du Développement Régional,2022-02-09,Mahdia,Taux de pauvreté,11.3,%,2022
+260,Open Data Tunisie,2023-11-22,Mahdia,Exportations,224.7,Million TND,2023
+261,Ministère du Développement Régional,2023-03-03,Mahdia,Population,419028.0,Habitants,2023
+262,Ministère des Finances,2023-01-03,Mahdia,Taux de chômage,18.0,%,2023
+263,Ministère des Finances,2023-02-17,Mahdia,Taux de pauvreté,12.6,%,2023
+264,Ministère du Développement Régional,2024-09-01,Mahdia,Investissements,108.3,Million TND,2024
+265,Open Data Tunisie,2024-06-15,Mahdia,Nombre d'entreprises,848.0,Unités,2024
+266,INS,2024-04-16,Mahdia,Population,423136.0,Habitants,2024
+267,Ministère du Développement Régional,2024-10-20,Mahdia,Taux de chômage,17.9,%,2024
+268,Ministère du Développement Régional,2025-01-17,Mahdia,Exportations,507.7,Million TND,2025
+269,INS,2025-01-21,Mahdia,Investissements,235.1,Million TND,2025
+270,Open Data Tunisie,2025-11-16,Mahdia,Nombre d'entreprises,2560.0,Unités,2025
+271,INS,2025-06-22,Mahdia,Population,427244.0,Habitants,2025
+272,Ministère du Développement Régional,2025-07-05,Mahdia,Taux de pauvreté,15.5,%,2025
+273,Ministère des Finances,2021-04-04,Manouba,Exportations,416.5,Million TND,2021
+274,Open Data Tunisie,2021-07-11,Manouba,Investissements,249.9,Million TND,2021
+275,Ministère des Finances,2021-01-23,Manouba,Nombre d'entreprises,1774.0,Unités,2021
+276,Open Data Tunisie,2021-05-18,Manouba,Population,444812.0,Habitants,2021
+277,Ministère du Développement Régional,2021-05-12,Manouba,Taux de chômage,14.9,%,2021
+278,Ministère des Finances,2021-11-24,Manouba,Taux de pauvreté,13.3,%,2021
+279,INS,2022-03-24,Manouba,Exportations,303.5,Million TND,2022
+280,Ministère du Développement Régional,2022-02-10,Manouba,Investissements,211.7,Million TND,2022
+281,Ministère du Développement Régional,2022-02-26,Manouba,Nombre d'entreprises,1135.0,Unités,2022
+282,Ministère du Développement Régional,2022-09-27,Manouba,Population,449260.0,Habitants,2022
+283,Ministère des Finances,2022-05-28,Manouba,Taux de pauvreté,14.4,%,2022
+284,INS,2023-08-08,Manouba,Exportations,564.3,Million TND,2023
+285,INS,2023-02-13,Manouba,Investissements,407.0,Million TND,2023
+286,Ministère des Finances,2023-04-11,Manouba,Nombre d'entreprises,2655.0,Unités,2023
+287,Ministère des Finances,2023-02-12,Manouba,Population,453708.0,Habitants,2023
+288,Open Data Tunisie,2023-03-27,Manouba,Taux de chômage,19.6,%,2023
+289,Ministère des Finances,2023-12-17,Manouba,Taux de pauvreté,14.9,%,2023
+290,Ministère des Finances,2024-07-06,Manouba,Exportations,290.4,Million TND,2024
+291,INS,2024-01-13,Manouba,Investissements,446.4,Million TND,2024
+292,Ministère du Développement Régional,2024-02-14,Manouba,Nombre d'entreprises,2245.0,Unités,2024
+293,INS,2024-11-12,Manouba,Population,458156.0,Habitants,2024
+294,Ministère des Finances,2024-12-18,Manouba,Taux de chômage,19.4,%,2024
+295,Open Data Tunisie,2024-06-21,Manouba,Taux de pauvreté,16.0,%,2024
+296,INS,2025-01-14,Manouba,Exportations,141.0,Million TND,2025
+297,Ministère des Finances,2025-01-16,Manouba,Investissements,210.8,Million TND,2025
+298,INS,2025-08-19,Manouba,Nombre d'entreprises,2242.0,Unités,2025
+299,INS,2025-11-16,Manouba,Population,462604.0,Habitants,2025
+300,Open Data Tunisie,2025-05-17,Manouba,Taux de chômage,14.1,%,2025
+301,INS,2025-09-20,Manouba,Taux de pauvreté,14.1,%,2025
+302,INS,2021-04-18,Monastir,Investissements,829.8,Million TND,2021
+303,Ministère des Finances,2021-10-06,Monastir,Nombre d'entreprises,5808.0,Unités,2021
+304,INS,2021-01-05,Monastir,Taux de chômage,12.1,%,2021
+305,INS,2021-10-08,Monastir,Taux de pauvreté,9.0,%,2021
+306,Ministère des Finances,2023-03-21,Monastir,Exportations,2295.5,Million TND,2023
+307,Ministère du Développement Régional,2023-06-23,Monastir,Nombre d'entreprises,7861.0,Unités,2023
+308,Ministère du Développement Régional,2023-05-11,Monastir,Population,559805.0,Habitants,2023
+309,Ministère des Finances,2023-03-16,Monastir,Taux de chômage,12.0,%,2023
+310,Open Data Tunisie,2023-02-22,Monastir,Taux de pauvreté,8.0,%,2023
+311,Ministère des Finances,2024-10-27,Monastir,Exportations,2450.5,Million TND,2024
+312,INS,2024-12-02,Monastir,Investissements,660.6,Million TND,2024
+313,Open Data Tunisie,2024-01-18,Monastir,Population,565293.0,Habitants,2024
+314,INS,2024-06-19,Monastir,Taux de chômage,12.1,%,2024
+315,Open Data Tunisie,2025-04-11,Monastir,Exportations,1417.1,Million TND,2025
+316,INS,2025-03-05,Monastir,Investissements,812.7,Million TND,2025
+317,Ministère des Finances,2025-12-04,Monastir,Taux de chômage,12.3,%,2025
+318,Ministère du Développement Régional,2025-03-16,Monastir,Taux de pauvreté,9.7,%,2025
+319,Open Data Tunisie,2021-11-23,Médenine,Exportations,270.5,Million TND,2021
+320,INS,2021-06-01,Médenine,Investissements,435.5,Million TND,2021
+321,INS,2021-06-23,Médenine,Population,506239.0,Habitants,2021
+322,Ministère du Développement Régional,2021-01-20,Médenine,Taux de chômage,19.4,%,2021
+323,Ministère des Finances,2022-11-02,Médenine,Population,511301.0,Habitants,2022
+324,Ministère du Développement Régional,2022-04-28,Médenine,Taux de pauvreté,14.7,%,2022
+325,Ministère des Finances,2023-07-11,Médenine,Exportations,199.5,Million TND,2023
+326,Open Data Tunisie,2023-11-25,Médenine,Investissements,271.1,Million TND,2023
+327,Open Data Tunisie,2023-07-09,Médenine,Nombre d'entreprises,1435.0,Unités,2023
+328,Ministère des Finances,2023-04-07,Médenine,Population,516364.0,Habitants,2023
+329,INS,2023-10-11,Médenine,Taux de chômage,18.3,%,2023
+330,Ministère des Finances,2024-01-17,Médenine,Exportations,112.3,Million TND,2024
+331,Ministère des Finances,2024-09-20,Médenine,Nombre d'entreprises,1472.0,Unités,2024
+332,INS,2024-03-02,Médenine,Population,521426.0,Habitants,2024
+333,Ministère du Développement Régional,2024-01-10,Médenine,Taux de chômage,18.1,%,2024
+334,Ministère du Développement Régional,2024-02-17,Médenine,Taux de pauvreté,12.9,%,2024
+335,INS,2025-09-24,Médenine,Exportations,502.1,Million TND,2025
+336,INS,2025-09-19,Médenine,Investissements,161.5,Million TND,2025
+337,Ministère du Développement Régional,2025-10-17,Médenine,Nombre d'entreprises,1078.0,Unités,2025
+338,Ministère du Développement Régional,2025-09-04,Médenine,Taux de chômage,20.0,%,2025
+339,Ministère du Développement Régional,2025-04-20,Médenine,Taux de pauvreté,14.5,%,2025
+340,Ministère des Finances,2021-01-15,Nabeul,Nombre d'entreprises,10524.0,Unités,2021
+341,INS,2021-10-06,Nabeul,Population,829434.0,Habitants,2021
+342,Ministère des Finances,2021-03-05,Nabeul,Taux de chômage,15.3,%,2021
+343,Open Data Tunisie,2021-12-10,Nabeul,Taux de pauvreté,8.3,%,2021
+344,Ministère du Développement Régional,2022-08-07,Nabeul,Investissements,1104.4,Million TND,2022
+345,INS,2022-07-14,Nabeul,Nombre d'entreprises,8680.0,Unités,2022
+346,INS,2022-09-14,Nabeul,Population,837728.0,Habitants,2022
+347,INS,2022-07-04,Nabeul,Taux de pauvreté,9.9,%,2022
+348,Ministère du Développement Régional,2023-02-01,Nabeul,Exportations,3610.0,Million TND,2023
+349,Open Data Tunisie,2023-12-01,Nabeul,Investissements,1044.8,Million TND,2023
+350,Ministère du Développement Régional,2023-01-19,Nabeul,Population,846023.0,Habitants,2023
+351,INS,2023-08-10,Nabeul,Taux de chômage,11.1,%,2023
+352,Ministère du Développement Régional,2023-08-09,Nabeul,Taux de pauvreté,8.3,%,2023
+353,Open Data Tunisie,2024-08-11,Nabeul,Exportations,1257.5,Million TND,2024
+354,Ministère des Finances,2024-07-27,Nabeul,Investissements,1026.1,Million TND,2024
+355,INS,2024-07-25,Nabeul,Nombre d'entreprises,7307.0,Unités,2024
+356,Open Data Tunisie,2024-02-22,Nabeul,Population,854317.0,Habitants,2024
+357,Ministère du Développement Régional,2024-02-01,Nabeul,Taux de chômage,12.7,%,2024
+358,Ministère des Finances,2024-05-02,Nabeul,Taux de pauvreté,8.5,%,2024
+359,Ministère du Développement Régional,2025-05-15,Nabeul,Investissements,953.6,Million TND,2025
+360,Open Data Tunisie,2025-11-05,Nabeul,Nombre d'entreprises,3751.0,Unités,2025
+361,Ministère des Finances,2025-09-02,Nabeul,Population,862611.0,Habitants,2025
+362,Ministère des Finances,2021-09-13,Sfax,Exportations,875.4,Million TND,2021
+363,Open Data Tunisie,2021-04-03,Sfax,Investissements,751.3,Million TND,2021
+364,Ministère des Finances,2021-09-20,Sfax,Nombre d'entreprises,7025.0,Unités,2021
+365,Ministère des Finances,2021-08-21,Sfax,Population,955421.0,Habitants,2021
+366,INS,2021-04-25,Sfax,Taux de pauvreté,5.8,%,2021
+367,Open Data Tunisie,2022-05-06,Sfax,Exportations,4229.0,Million TND,2022
+368,Ministère du Développement Régional,2022-08-28,Sfax,Investissements,773.6,Million TND,2022
+369,Ministère du Développement Régional,2022-07-06,Sfax,Nombre d'entreprises,5656.0,Unités,2022
+370,Ministère des Finances,2022-05-08,Sfax,Population,964975.0,Habitants,2022
+371,Ministère du Développement Régional,2022-01-02,Sfax,Taux de chômage,11.6,%,2022
+372,Ministère des Finances,2023-02-18,Sfax,Investissements,999.7,Million TND,2023
+373,INS,2023-08-19,Sfax,Nombre d'entreprises,6466.0,Unités,2023
+374,INS,2023-10-19,Sfax,Population,974529.0,Habitants,2023
+375,Ministère des Finances,2023-08-05,Sfax,Taux de chômage,15.9,%,2023
+376,Ministère des Finances,2023-08-28,Sfax,Taux de pauvreté,4.6,%,2023
+377,Ministère du Développement Régional,2024-02-23,Sfax,Exportations,2808.0,Million TND,2024
+378,INS,2024-06-23,Sfax,Investissements,1121.6,Million TND,2024
+379,Ministère des Finances,2024-09-11,Sfax,Nombre d'entreprises,10728.0,Unités,2024
+380,Open Data Tunisie,2024-05-10,Sfax,Taux de chômage,15.8,%,2024
+381,Ministère des Finances,2024-12-03,Sfax,Taux de pauvreté,9.2,%,2024
+382,Ministère du Développement Régional,2025-01-08,Sfax,Investissements,307.4,Million TND,2025
+383,Open Data Tunisie,2025-04-09,Sfax,Nombre d'entreprises,4475.0,Unités,2025
+384,Ministère des Finances,2025-10-25,Sfax,Taux de chômage,12.4,%,2025
+385,Ministère du Développement Régional,2025-11-03,Sfax,Taux de pauvreté,6.1,%,2025
+386,Ministère du Développement Régional,2021-12-02,Sidi Bouzid,Exportations,19.6,Million TND,2021
+387,Open Data Tunisie,2021-07-01,Sidi Bouzid,Investissements,150.0,Million TND,2021
+388,Ministère du Développement Régional,2021-04-05,Sidi Bouzid,Taux de chômage,32.4,%,2021
+389,Open Data Tunisie,2021-12-21,Sidi Bouzid,Taux de pauvreté,28.0,%,2021
+390,Open Data Tunisie,2022-12-08,Sidi Bouzid,Exportations,89.1,Million TND,2022
+391,Ministère du Développement Régional,2022-10-11,Sidi Bouzid,Nombre d'entreprises,365.0,Unités,2022
+392,Ministère du Développement Régional,2022-02-14,Sidi Bouzid,Population,434211.0,Habitants,2022
+393,Ministère du Développement Régional,2022-09-05,Sidi Bouzid,Taux de chômage,24.8,%,2022
+394,Ministère des Finances,2023-06-14,Sidi Bouzid,Exportations,68.9,Million TND,2023
+395,INS,2023-09-06,Sidi Bouzid,Investissements,93.4,Million TND,2023
+396,Ministère du Développement Régional,2023-04-03,Sidi Bouzid,Nombre d'entreprises,266.0,Unités,2023
+397,Ministère du Développement Régional,2023-02-06,Sidi Bouzid,Population,438510.0,Habitants,2023
+398,INS,2023-12-12,Sidi Bouzid,Taux de chômage,32.4,%,2023
+399,Open Data Tunisie,2023-06-15,Sidi Bouzid,Taux de pauvreté,25.2,%,2023
+400,Ministère du Développement Régional,2024-04-22,Sidi Bouzid,Investissements,28.3,Million TND,2024
+401,Ministère des Finances,2024-04-03,Sidi Bouzid,Nombre d'entreprises,302.0,Unités,2024
+402,Open Data Tunisie,2025-09-07,Sidi Bouzid,Exportations,44.7,Million TND,2025
+403,Open Data Tunisie,2025-02-11,Sidi Bouzid,Investissements,145.1,Million TND,2025
+404,INS,2025-12-26,Sidi Bouzid,Nombre d'entreprises,771.0,Unités,2025
+405,Open Data Tunisie,2025-12-14,Sidi Bouzid,Population,447108.0,Habitants,2025
+406,Ministère des Finances,2025-04-16,Sidi Bouzid,Taux de chômage,31.3,%,2025
+407,Open Data Tunisie,2025-09-27,Sidi Bouzid,Taux de pauvreté,22.3,%,2025
+408,Open Data Tunisie,2021-06-12,Siliana,Exportations,139.0,Million TND,2021
+409,Ministère des Finances,2021-04-14,Siliana,Investissements,59.7,Million TND,2021
+410,Ministère des Finances,2021-11-17,Siliana,Nombre d'entreprises,583.0,Unités,2021
+411,Open Data Tunisie,2021-12-05,Siliana,Population,223087.0,Habitants,2021
+412,Ministère des Finances,2021-05-13,Siliana,Taux de chômage,37.3,%,2021
+413,Ministère du Développement Régional,2022-02-25,Siliana,Investissements,93.2,Million TND,2022
+414,Open Data Tunisie,2022-03-22,Siliana,Population,225318.0,Habitants,2022
+415,INS,2022-09-08,Siliana,Taux de chômage,29.4,%,2022
+416,Ministère du Développement Régional,2022-11-17,Siliana,Taux de pauvreté,22.6,%,2022
+417,Ministère des Finances,2023-01-19,Siliana,Investissements,111.9,Million TND,2023
+418,Open Data Tunisie,2023-12-23,Siliana,Taux de chômage,28.5,%,2023
+419,Ministère du Développement Régional,2024-05-19,Siliana,Exportations,23.3,Million TND,2024
+420,INS,2024-06-06,Siliana,Nombre d'entreprises,302.0,Unités,2024
+421,Open Data Tunisie,2024-12-12,Siliana,Taux de chômage,28.2,%,2024
+422,INS,2024-10-15,Siliana,Taux de pauvreté,26.2,%,2024
+423,INS,2025-06-21,Siliana,Exportations,133.6,Million TND,2025
+424,Open Data Tunisie,2025-06-14,Siliana,Investissements,67.4,Million TND,2025
+425,Ministère des Finances,2025-03-11,Siliana,Population,232010.0,Habitants,2025
+426,Open Data Tunisie,2025-03-06,Siliana,Taux de chômage,35.7,%,2025
+427,INS,2025-11-17,Siliana,Taux de pauvreté,22.5,%,2025
+428,Ministère des Finances,2021-09-19,Sousse,Exportations,3866.6,Million TND,2021
+429,Ministère du Développement Régional,2021-06-20,Sousse,Investissements,788.7,Million TND,2021
+430,INS,2021-02-19,Sousse,Nombre d'entreprises,9899.0,Unités,2021
+431,Ministère des Finances,2021-08-27,Sousse,Taux de chômage,10.9,%,2021
+432,Open Data Tunisie,2021-09-05,Sousse,Taux de pauvreté,6.5,%,2021
+433,Ministère du Développement Régional,2022-06-28,Sousse,Exportations,3989.9,Million TND,2022
+434,Ministère du Développement Régional,2022-04-17,Sousse,Nombre d'entreprises,5860.0,Unités,2022
+435,Ministère du Développement Régional,2022-08-28,Sousse,Population,724524.0,Habitants,2022
+436,Ministère des Finances,2022-04-18,Sousse,Taux de chômage,13.6,%,2022
+437,Ministère des Finances,2022-06-17,Sousse,Taux de pauvreté,9.3,%,2022
+438,INS,2023-03-17,Sousse,Exportations,1070.9,Million TND,2023
+439,INS,2023-05-23,Sousse,Investissements,715.8,Million TND,2023
+440,Ministère du Développement Régional,2023-11-02,Sousse,Nombre d'entreprises,10074.0,Unités,2023
+441,INS,2023-11-12,Sousse,Population,731697.0,Habitants,2023
+442,INS,2023-05-01,Sousse,Taux de chômage,14.9,%,2023
+443,Ministère du Développement Régional,2023-09-25,Sousse,Taux de pauvreté,4.2,%,2023
+444,INS,2024-03-18,Sousse,Exportations,1631.7,Million TND,2024
+445,Ministère des Finances,2024-06-11,Sousse,Investissements,636.4,Million TND,2024
+446,Ministère des Finances,2024-11-02,Sousse,Nombre d'entreprises,5096.0,Unités,2024
+447,Open Data Tunisie,2024-12-22,Sousse,Population,738870.0,Habitants,2024
+448,Open Data Tunisie,2024-12-08,Sousse,Taux de chômage,10.3,%,2024
+449,Ministère des Finances,2024-08-09,Sousse,Taux de pauvreté,9.9,%,2024
+450,Ministère du Développement Régional,2025-05-14,Sousse,Exportations,1057.4,Million TND,2025
+451,Open Data Tunisie,2025-07-10,Sousse,Investissements,1083.3,Million TND,2025
+452,Open Data Tunisie,2025-12-09,Sousse,Nombre d'entreprises,10961.0,Unités,2025
+453,Ministère du Développement Régional,2025-07-25,Sousse,Taux de chômage,12.3,%,2025
+454,Open Data Tunisie,2025-07-03,Sousse,Taux de pauvreté,4.5,%,2025
+455,Open Data Tunisie,2021-11-25,Tataouine,Exportations,114.0,Million TND,2021
+456,Ministère des Finances,2021-12-22,Tataouine,Investissements,176.2,Million TND,2021
+457,Ministère du Développement Régional,2021-04-03,Tataouine,Population,149453.0,Habitants,2021
+458,Ministère du Développement Régional,2021-04-08,Tataouine,Taux de pauvreté,20.7,%,2021
+459,Open Data Tunisie,2022-09-03,Tataouine,Exportations,94.2,Million TND,2022
+460,Open Data Tunisie,2022-10-17,Tataouine,Investissements,120.6,Million TND,2022
+461,Open Data Tunisie,2022-12-28,Tataouine,Nombre d'entreprises,668.0,Unités,2022
+462,Ministère des Finances,2022-12-04,Tataouine,Population,150948.0,Habitants,2022
+463,Ministère du Développement Régional,2022-02-03,Tataouine,Taux de chômage,26.3,%,2022
+464,Open Data Tunisie,2022-06-19,Tataouine,Taux de pauvreté,29.3,%,2022
+465,INS,2023-04-24,Tataouine,Exportations,97.7,Million TND,2023
+466,Open Data Tunisie,2023-02-25,Tataouine,Investissements,96.5,Million TND,2023
+467,Open Data Tunisie,2023-03-28,Tataouine,Nombre d'entreprises,780.0,Unités,2023
+468,Open Data Tunisie,2023-05-19,Tataouine,Population,152442.0,Habitants,2023
+469,Open Data Tunisie,2023-02-04,Tataouine,Taux de chômage,36.7,%,2023
+470,INS,2023-07-04,Tataouine,Taux de pauvreté,21.5,%,2023
+471,INS,2024-09-13,Tataouine,Investissements,33.7,Million TND,2024
+472,INS,2024-03-14,Tataouine,Nombre d'entreprises,150.0,Unités,2024
+473,Ministère des Finances,2024-12-21,Tataouine,Taux de pauvreté,26.8,%,2024
+474,Ministère des Finances,2025-06-04,Tataouine,Exportations,42.4,Million TND,2025
+475,Ministère du Développement Régional,2025-12-21,Tataouine,Nombre d'entreprises,1141.0,Unités,2025
+476,Open Data Tunisie,2025-07-06,Tataouine,Population,155431.0,Habitants,2025
+477,INS,2025-11-16,Tataouine,Taux de chômage,34.7,%,2025
+478,Ministère du Développement Régional,2025-10-06,Tataouine,Taux de pauvreté,21.1,%,2025
+479,Open Data Tunisie,2021-12-27,Tozeur,Exportations,124.8,Million TND,2021
+480,Ministère du Développement Régional,2021-12-12,Tozeur,Investissements,30.6,Million TND,2021
+481,Ministère du Développement Régional,2021-12-18,Tozeur,Nombre d'entreprises,617.0,Unités,2021
+482,Ministère des Finances,2021-08-21,Tozeur,Population,111473.0,Habitants,2021
+483,Ministère des Finances,2021-04-16,Tozeur,Taux de chômage,29.3,%,2021
+484,Open Data Tunisie,2022-07-28,Tozeur,Investissements,79.8,Million TND,2022
+485,Ministère des Finances,2022-09-23,Tozeur,Nombre d'entreprises,898.0,Unités,2022
+486,Ministère du Développement Régional,2022-06-23,Tozeur,Population,112588.0,Habitants,2022
+487,INS,2022-02-22,Tozeur,Taux de chômage,28.7,%,2022
+488,Ministère du Développement Régional,2022-06-25,Tozeur,Taux de pauvreté,26.9,%,2022
+489,Ministère des Finances,2023-09-24,Tozeur,Exportations,103.4,Million TND,2023
+490,Open Data Tunisie,2023-11-14,Tozeur,Investissements,124.5,Million TND,2023
+491,Ministère du Développement Régional,2023-10-27,Tozeur,Nombre d'entreprises,353.0,Unités,2023
+492,INS,2023-07-19,Tozeur,Population,113702.0,Habitants,2023
+493,Open Data Tunisie,2023-08-25,Tozeur,Taux de chômage,34.4,%,2023
+494,INS,2023-10-16,Tozeur,Taux de pauvreté,25.7,%,2023
+495,Open Data Tunisie,2024-12-19,Tozeur,Exportations,9.9,Million TND,2024
+496,Ministère des Finances,2024-06-22,Tozeur,Investissements,41.4,Million TND,2024
+497,Open Data Tunisie,2024-03-08,Tozeur,Nombre d'entreprises,663.0,Unités,2024
+498,Open Data Tunisie,2024-06-19,Tozeur,Taux de chômage,27.7,%,2024
+499,INS,2024-07-17,Tozeur,Taux de pauvreté,21.9,%,2024
+500,Open Data Tunisie,2025-01-10,Tozeur,Exportations,125.4,Million TND,2025
+501,Ministère des Finances,2025-07-16,Tozeur,Investissements,110.3,Million TND,2025
+502,Open Data Tunisie,2025-11-21,Tozeur,Nombre d'entreprises,1074.0,Unités,2025
+503,Ministère du Développement Régional,2025-09-26,Tozeur,Population,115932.0,Habitants,2025
+504,INS,2025-03-28,Tozeur,Taux de chômage,30.6,%,2025
+505,Ministère du Développement Régional,2025-11-10,Tozeur,Taux de pauvreté,28.1,%,2025
+506,Open Data Tunisie,2021-01-10,Tunis,Population,1056247.0,Habitants,2021
+507,Open Data Tunisie,2021-02-13,Tunis,Taux de chômage,12.4,%,2021
+508,Ministère du Développement Régional,2022-02-25,Tunis,Investissements,776.0,Million TND,2022
+509,INS,2022-08-19,Tunis,Nombre d'entreprises,8538.0,Unités,2022
+510,INS,2022-08-12,Tunis,Population,1066809.0,Habitants,2022
+511,Ministère du Développement Régional,2022-07-20,Tunis,Taux de chômage,10.6,%,2022
+512,INS,2023-03-22,Tunis,Investissements,345.1,Million TND,2023
+513,INS,2023-02-05,Tunis,Nombre d'entreprises,5901.0,Unités,2023
+514,Ministère des Finances,2023-08-20,Tunis,Population,1077372.0,Habitants,2023
+515,Open Data Tunisie,2023-10-14,Tunis,Taux de pauvreté,4.0,%,2023
+516,Open Data Tunisie,2024-04-25,Tunis,Exportations,3178.6,Million TND,2024
+517,Ministère du Développement Régional,2024-08-25,Tunis,Investissements,1172.3,Million TND,2024
+518,Ministère des Finances,2024-05-25,Tunis,Nombre d'entreprises,9031.0,Unités,2024
+519,Ministère des Finances,2024-10-01,Tunis,Population,1087934.0,Habitants,2024
+520,INS,2024-09-20,Tunis,Taux de chômage,15.0,%,2024
+521,Ministère du Développement Régional,2024-02-11,Tunis,Taux de pauvreté,6.3,%,2024
+522,INS,2025-01-15,Tunis,Exportations,4420.5,Million TND,2025
+523,INS,2025-10-25,Tunis,Investissements,943.7,Million TND,2025
+524,INS,2025-12-02,Tunis,Nombre d'entreprises,9070.0,Unités,2025
+525,Ministère des Finances,2025-10-12,Tunis,Population,1098497.0,Habitants,2025
+526,INS,2025-11-22,Tunis,Taux de chômage,15.9,%,2025
+527,Open Data Tunisie,2025-12-08,Tunis,Taux de pauvreté,5.6,%,2025
+528,Ministère du Développement Régional,2021-06-22,Zaghouan,Investissements,437.6,Million TND,2021
+529,Ministère du Développement Régional,2021-04-28,Zaghouan,Nombre d'entreprises,1151.0,Unités,2021
+530,Open Data Tunisie,2021-02-01,Zaghouan,Population,195991.0,Habitants,2021
+531,INS,2021-02-20,Zaghouan,Taux de pauvreté,15.1,%,2021
+532,Ministère du Développement Régional,2022-09-28,Zaghouan,Exportations,313.7,Million TND,2022
+533,INS,2022-01-01,Zaghouan,Investissements,308.7,Million TND,2022
+534,INS,2022-01-02,Zaghouan,Taux de chômage,18.1,%,2022
+535,INS,2023-10-25,Zaghouan,Exportations,301.1,Million TND,2023
+536,INS,2023-01-15,Zaghouan,Investissements,143.0,Million TND,2023
+537,Ministère des Finances,2023-07-09,Zaghouan,Nombre d'entreprises,2716.0,Unités,2023
+538,INS,2023-02-25,Zaghouan,Taux de chômage,18.2,%,2023
+539,INS,2023-10-27,Zaghouan,Taux de pauvreté,15.5,%,2023
+540,Open Data Tunisie,2024-01-07,Zaghouan,Exportations,437.1,Million TND,2024
+541,Ministère des Finances,2024-01-02,Zaghouan,Investissements,379.6,Million TND,2024
+542,Open Data Tunisie,2024-02-04,Zaghouan,Nombre d'entreprises,1937.0,Unités,2024
+543,Ministère du Développement Régional,2024-04-03,Zaghouan,Population,201871.0,Habitants,2024
+544,Open Data Tunisie,2024-12-17,Zaghouan,Taux de chômage,19.0,%,2024
+545,INS,2025-08-27,Zaghouan,Exportations,555.1,Million TND,2025
+546,Ministère du Développement Régional,2025-09-18,Zaghouan,Investissements,200.8,Million TND,2025
+547,Ministère du Développement Régional,2025-02-15,Zaghouan,Nombre d'entreprises,2246.0,Unités,2025
+548,INS,2025-06-03,Zaghouan,Population,203831.0,Habitants,2025
+549,Ministère des Finances,2025-10-18,Zaghouan,Taux de chômage,18.2,%,2025
+550,Ministère des Finances,2025-05-03,Zaghouan,Taux de pauvreté,8.5,%,2025

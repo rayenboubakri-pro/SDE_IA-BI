@@ -1,0 +1,241 @@
+﻿id,source,extraction_date,sector,metric,value,unit,year
+1,APII,2021-09-23,Agriculture,Growth Rate,1.04,%,2021
+2,APII,2022-04-10,Agriculture,Growth Rate,-1.92,%,2022
+3,APII,2023-10-01,Agriculture,Growth Rate,-0.41,%,2023
+4,INS,2024-09-23,Agriculture,Growth Rate,-0.74,%,2024
+5,Rapport sectoriel BCT,2025-07-19,Agriculture,Growth Rate,8.6,%,2025
+6,INS,2021-11-11,Agriculture,Revenue,7465.03,Million TND,2021
+7,FIPA,2022-05-20,Agriculture,Revenue,1439.91,Million TND,2022
+8,APII,2023-02-19,Agriculture,Revenue,1774.49,Million TND,2023
+9,INS,2024-06-04,Agriculture,Revenue,3149.01,Million TND,2024
+10,Rapport sectoriel BCT,2025-07-04,Agriculture,Revenue,1104.53,Million TND,2025
+11,FIPA,2021-04-07,Agriculture,Exports,2501.95,Million TND,2021
+12,APII,2022-04-25,Agriculture,Exports,1380.49,Million TND,2022
+13,APII,2023-11-14,Agriculture,Exports,273.74,Million TND,2023
+14,INS,2024-12-24,Agriculture,Exports,3853.81,Million TND,2024
+15,Rapport sectoriel BCT,2025-08-21,Agriculture,Exports,1953.0,Million TND,2025
+16,FIPA,2021-09-05,Agriculture,Employment,289.34,Milliers d'emplois,2021
+17,INS,2022-12-22,Agriculture,Employment,239.8,Milliers d'emplois,2022
+18,INS,2023-12-02,Agriculture,Employment,301.56,Milliers d'emplois,2023
+19,Rapport sectoriel UTICA,2024-04-01,Agriculture,Employment,88.13,Milliers d'emplois,2024
+20,Rapport sectoriel UTICA,2025-11-18,Agriculture,Employment,365.36,Milliers d'emplois,2025
+21,FIPA,2021-06-19,Agriculture,Investments,535.86,Million TND,2021
+22,APII,2022-06-11,Agriculture,Investments,751.97,Million TND,2022
+23,APII,2023-10-23,Agriculture,Investments,1514.98,Million TND,2023
+24,Rapport sectoriel UTICA,2024-01-22,Agriculture,Investments,1798.1,Million TND,2024
+25,APII,2025-03-06,Agriculture,Investments,874.14,Million TND,2025
+26,APII,2021-05-21,Agriculture,Market Size,7625.83,Million TND,2021
+27,INS,2022-01-14,Agriculture,Market Size,3628.56,Million TND,2022
+28,FIPA,2023-09-21,Agriculture,Market Size,2551.55,Million TND,2023
+29,Rapport sectoriel BCT,2024-01-09,Agriculture,Market Size,10367.6,Million TND,2024
+30,Rapport sectoriel UTICA,2025-05-03,Agriculture,Market Size,11550.71,Million TND,2025
+31,Rapport sectoriel UTICA,2021-10-11,Industrie,Growth Rate,2.71,%,2021
+32,Rapport sectoriel BCT,2022-02-10,Industrie,Growth Rate,3.35,%,2022
+33,Rapport sectoriel UTICA,2023-07-10,Industrie,Growth Rate,0.72,%,2023
+34,INS,2024-08-03,Industrie,Growth Rate,4.58,%,2024
+35,FIPA,2025-03-22,Industrie,Growth Rate,1.15,%,2025
+36,INS,2021-08-13,Industrie,Revenue,1446.93,Million TND,2021
+37,Rapport sectoriel UTICA,2022-02-09,Industrie,Revenue,8734.08,Million TND,2022
+38,Rapport sectoriel UTICA,2023-05-24,Industrie,Revenue,7505.05,Million TND,2023
+39,APII,2024-06-08,Industrie,Revenue,5177.49,Million TND,2024
+40,APII,2025-09-16,Industrie,Revenue,6901.67,Million TND,2025
+41,FIPA,2021-07-23,Industrie,Exports,2647.56,Million TND,2021
+42,FIPA,2022-08-09,Industrie,Exports,5144.27,Million TND,2022
+43,Rapport sectoriel UTICA,2023-10-12,Industrie,Exports,1243.51,Million TND,2023
+44,FIPA,2024-06-16,Industrie,Exports,631.22,Million TND,2024
+45,Rapport sectoriel BCT,2025-02-13,Industrie,Exports,4732.65,Million TND,2025
+46,Rapport sectoriel UTICA,2021-11-24,Industrie,Employment,192.67,Milliers d'emplois,2021
+47,FIPA,2022-04-06,Industrie,Employment,223.78,Milliers d'emplois,2022
+48,INS,2023-01-11,Industrie,Employment,357.14,Milliers d'emplois,2023
+49,Rapport sectoriel UTICA,2024-12-07,Industrie,Employment,21.43,Milliers d'emplois,2024
+50,APII,2025-04-18,Industrie,Employment,75.15,Milliers d'emplois,2025
+51,Rapport sectoriel UTICA,2021-02-13,Industrie,Investments,175.89,Million TND,2021
+52,Rapport sectoriel BCT,2022-11-10,Industrie,Investments,922.52,Million TND,2022
+53,Rapport sectoriel UTICA,2023-11-06,Industrie,Investments,265.65,Million TND,2023
+54,Rapport sectoriel UTICA,2024-06-18,Industrie,Investments,1252.73,Million TND,2024
+55,INS,2025-11-20,Industrie,Investments,1689.28,Million TND,2025
+56,FIPA,2021-04-04,Industrie,Market Size,687.53,Million TND,2021
+57,Rapport sectoriel UTICA,2022-02-06,Industrie,Market Size,685.16,Million TND,2022
+58,INS,2023-03-14,Industrie,Market Size,1830.46,Million TND,2023
+59,Rapport sectoriel UTICA,2024-06-08,Industrie,Market Size,10706.36,Million TND,2024
+60,INS,2025-03-10,Industrie,Market Size,3658.56,Million TND,2025
+61,FIPA,2021-03-22,Santé,Growth Rate,7.87,%,2021
+62,Rapport sectoriel BCT,2022-05-15,Santé,Growth Rate,8.35,%,2022
+63,Rapport sectoriel UTICA,2023-05-23,Santé,Growth Rate,10.26,%,2023
+64,Rapport sectoriel BCT,2024-08-13,Santé,Growth Rate,14.24,%,2024
+65,Rapport sectoriel UTICA,2025-12-09,Santé,Growth Rate,14.09,%,2025
+66,FIPA,2021-04-16,Santé,Revenue,2481.67,Million TND,2021
+67,Rapport sectoriel BCT,2022-06-08,Santé,Revenue,3800.88,Million TND,2022
+68,Rapport sectoriel UTICA,2023-01-09,Santé,Revenue,4535.69,Million TND,2023
+69,APII,2024-07-04,Santé,Revenue,9004.4,Million TND,2024
+70,APII,2025-09-10,Santé,Revenue,2804.36,Million TND,2025
+71,INS,2021-11-07,Santé,Exports,939.95,Million TND,2021
+72,Rapport sectoriel BCT,2022-11-11,Santé,Exports,3440.85,Million TND,2022
+73,Rapport sectoriel UTICA,2023-01-19,Santé,Exports,2609.98,Million TND,2023
+74,FIPA,2024-03-21,Santé,Exports,295.37,Million TND,2024
+75,APII,2025-06-27,Santé,Exports,3954.28,Million TND,2025
+76,Rapport sectoriel BCT,2021-03-02,Santé,Employment,453.34,Milliers d'emplois,2021
+77,INS,2022-12-03,Santé,Employment,37.57,Milliers d'emplois,2022
+78,INS,2023-03-15,Santé,Employment,193.11,Milliers d'emplois,2023
+79,APII,2024-04-17,Santé,Employment,43.81,Milliers d'emplois,2024
+80,APII,2025-01-02,Santé,Employment,181.4,Milliers d'emplois,2025
+81,INS,2021-12-18,Santé,Investments,1011.42,Million TND,2021
+82,Rapport sectoriel UTICA,2022-08-04,Santé,Investments,1505.66,Million TND,2022
+83,Rapport sectoriel UTICA,2023-04-28,Santé,Investments,624.15,Million TND,2023
+84,Rapport sectoriel BCT,2024-01-01,Santé,Investments,897.6,Million TND,2024
+85,APII,2025-12-18,Santé,Investments,67.75,Million TND,2025
+86,FIPA,2021-10-25,Santé,Market Size,1799.82,Million TND,2021
+87,Rapport sectoriel BCT,2022-10-18,Santé,Market Size,7756.47,Million TND,2022
+88,Rapport sectoriel BCT,2023-01-13,Santé,Market Size,6923.13,Million TND,2023
+89,FIPA,2024-10-17,Santé,Market Size,11160.51,Million TND,2024
+90,APII,2025-09-13,Santé,Market Size,11807.81,Million TND,2025
+91,APII,2021-03-07,TIC,Growth Rate,10.03,%,2021
+92,FIPA,2022-05-09,TIC,Growth Rate,9.99,%,2022
+93,APII,2023-09-11,TIC,Growth Rate,16.55,%,2023
+94,Rapport sectoriel UTICA,2024-07-23,TIC,Growth Rate,17.93,%,2024
+95,APII,2025-04-14,TIC,Growth Rate,16.49,%,2025
+96,FIPA,2021-08-13,TIC,Revenue,6894.75,Million TND,2021
+97,FIPA,2022-04-07,TIC,Revenue,919.52,Million TND,2022
+98,INS,2023-06-14,TIC,Revenue,7395.0,Million TND,2023
+99,Rapport sectoriel BCT,2024-06-02,TIC,Revenue,4461.82,Million TND,2024
+100,Rapport sectoriel UTICA,2025-11-18,TIC,Revenue,3639.39,Million TND,2025
+101,APII,2021-06-06,TIC,Exports,1390.68,Million TND,2021
+102,Rapport sectoriel UTICA,2022-08-23,TIC,Exports,2534.53,Million TND,2022
+103,FIPA,2023-05-10,TIC,Exports,3439.72,Million TND,2023
+104,Rapport sectoriel UTICA,2024-05-19,TIC,Exports,3818.95,Million TND,2024
+105,APII,2025-04-15,TIC,Exports,2785.89,Million TND,2025
+106,INS,2021-04-16,TIC,Employment,300.92,Milliers d'emplois,2021
+107,INS,2022-11-08,TIC,Employment,126.18,Milliers d'emplois,2022
+108,Rapport sectoriel UTICA,2023-01-01,TIC,Employment,88.27,Milliers d'emplois,2023
+109,Rapport sectoriel UTICA,2024-08-18,TIC,Employment,55.11,Milliers d'emplois,2024
+110,Rapport sectoriel UTICA,2025-04-23,TIC,Employment,126.79,Milliers d'emplois,2025
+111,Rapport sectoriel UTICA,2021-08-10,TIC,Investments,1579.94,Million TND,2021
+112,Rapport sectoriel UTICA,2022-07-10,TIC,Investments,611.44,Million TND,2022
+113,APII,2023-06-17,TIC,Investments,1125.84,Million TND,2023
+114,APII,2024-02-02,TIC,Investments,695.52,Million TND,2024
+115,Rapport sectoriel UTICA,2025-09-12,TIC,Investments,1777.25,Million TND,2025
+116,Rapport sectoriel BCT,2021-07-18,TIC,Market Size,760.05,Million TND,2021
+117,FIPA,2022-03-01,TIC,Market Size,4530.95,Million TND,2022
+118,Rapport sectoriel BCT,2023-12-21,TIC,Market Size,3477.44,Million TND,2023
+119,APII,2024-05-18,TIC,Market Size,896.45,Million TND,2024
+120,INS,2025-07-21,TIC,Market Size,500.55,Million TND,2025
+121,Rapport sectoriel BCT,2021-02-21,Fintech,Growth Rate,9.12,%,2021
+122,INS,2022-05-07,Fintech,Growth Rate,19.48,%,2022
+123,Rapport sectoriel BCT,2023-03-12,Fintech,Growth Rate,17.7,%,2023
+124,Rapport sectoriel UTICA,2024-05-14,Fintech,Growth Rate,30.18,%,2024
+125,Rapport sectoriel BCT,2025-05-01,Fintech,Growth Rate,26.66,%,2025
+126,Rapport sectoriel BCT,2021-04-04,Fintech,Revenue,8898.87,Million TND,2021
+127,FIPA,2022-09-22,Fintech,Revenue,4100.99,Million TND,2022
+128,INS,2023-12-26,Fintech,Revenue,2465.79,Million TND,2023
+129,INS,2024-01-05,Fintech,Revenue,4183.38,Million TND,2024
+130,Rapport sectoriel UTICA,2025-08-10,Fintech,Revenue,7122.55,Million TND,2025
+131,FIPA,2021-10-26,Fintech,Exports,2056.13,Million TND,2021
+132,APII,2022-07-10,Fintech,Exports,3117.71,Million TND,2022
+133,INS,2023-07-04,Fintech,Exports,3606.56,Million TND,2023
+134,Rapport sectoriel BCT,2024-03-20,Fintech,Exports,4564.8,Million TND,2024
+135,APII,2025-11-10,Fintech,Exports,3471.49,Million TND,2025
+136,Rapport sectoriel UTICA,2021-01-05,Fintech,Employment,254.22,Milliers d'emplois,2021
+137,APII,2022-12-03,Fintech,Employment,51.36,Milliers d'emplois,2022
+138,APII,2023-03-09,Fintech,Employment,99.48,Milliers d'emplois,2023
+139,FIPA,2024-01-23,Fintech,Employment,190.75,Milliers d'emplois,2024
+140,Rapport sectoriel UTICA,2025-01-24,Fintech,Employment,252.29,Milliers d'emplois,2025
+141,FIPA,2021-01-02,Fintech,Investments,459.21,Million TND,2021
+142,Rapport sectoriel UTICA,2022-06-15,Fintech,Investments,253.74,Million TND,2022
+143,INS,2023-12-07,Fintech,Investments,1681.9,Million TND,2023
+144,APII,2024-12-26,Fintech,Investments,695.19,Million TND,2024
+145,FIPA,2025-01-13,Fintech,Investments,910.71,Million TND,2025
+146,Rapport sectoriel BCT,2021-12-12,Fintech,Market Size,10197.99,Million TND,2021
+147,Rapport sectoriel UTICA,2022-08-24,Fintech,Market Size,4559.24,Million TND,2022
+148,INS,2023-08-05,Fintech,Market Size,3807.51,Million TND,2023
+149,INS,2024-06-05,Fintech,Market Size,7277.8,Million TND,2024
+150,FIPA,2025-12-02,Fintech,Market Size,10907.35,Million TND,2025
+151,APII,2021-11-23,Tourisme,Growth Rate,2.13,%,2021
+152,Rapport sectoriel UTICA,2022-07-10,Tourisme,Growth Rate,11.0,%,2022
+153,Rapport sectoriel BCT,2023-07-02,Tourisme,Growth Rate,10.08,%,2023
+154,Rapport sectoriel BCT,2024-02-26,Tourisme,Growth Rate,8.83,%,2024
+155,FIPA,2025-11-21,Tourisme,Growth Rate,19.53,%,2025
+156,APII,2021-01-18,Tourisme,Revenue,8745.97,Million TND,2021
+157,APII,2022-04-12,Tourisme,Revenue,7281.33,Million TND,2022
+158,INS,2023-11-01,Tourisme,Revenue,6071.3,Million TND,2023
+159,APII,2024-07-21,Tourisme,Revenue,1204.35,Million TND,2024
+160,INS,2025-11-12,Tourisme,Revenue,6048.29,Million TND,2025
+161,INS,2021-03-05,Tourisme,Exports,5123.92,Million TND,2021
+162,FIPA,2022-10-03,Tourisme,Exports,3584.51,Million TND,2022
+163,INS,2023-11-09,Tourisme,Exports,634.71,Million TND,2023
+164,FIPA,2024-02-26,Tourisme,Exports,4831.12,Million TND,2024
+165,Rapport sectoriel BCT,2025-02-17,Tourisme,Exports,762.31,Million TND,2025
+166,INS,2021-07-04,Tourisme,Employment,416.15,Milliers d'emplois,2021
+167,FIPA,2022-10-02,Tourisme,Employment,411.19,Milliers d'emplois,2022
+168,Rapport sectoriel UTICA,2023-05-13,Tourisme,Employment,41.95,Milliers d'emplois,2023
+169,FIPA,2024-04-08,Tourisme,Employment,363.59,Milliers d'emplois,2024
+170,INS,2025-01-24,Tourisme,Employment,161.8,Milliers d'emplois,2025
+171,Rapport sectoriel BCT,2021-07-08,Tourisme,Investments,1343.82,Million TND,2021
+172,FIPA,2022-10-11,Tourisme,Investments,1639.7,Million TND,2022
+173,Rapport sectoriel UTICA,2023-04-02,Tourisme,Investments,189.96,Million TND,2023
+174,INS,2024-05-19,Tourisme,Investments,59.11,Million TND,2024
+175,Rapport sectoriel BCT,2025-07-24,Tourisme,Investments,46.67,Million TND,2025
+176,Rapport sectoriel UTICA,2021-07-14,Tourisme,Market Size,5399.29,Million TND,2021
+177,INS,2022-10-13,Tourisme,Market Size,10845.13,Million TND,2022
+178,Rapport sectoriel UTICA,2023-10-27,Tourisme,Market Size,7784.52,Million TND,2023
+179,Rapport sectoriel BCT,2024-07-02,Tourisme,Market Size,5209.3,Million TND,2024
+180,Rapport sectoriel BCT,2025-08-24,Tourisme,Market Size,5694.09,Million TND,2025
+181,Rapport sectoriel BCT,2021-07-08,Énergie,Growth Rate,2.31,%,2021
+182,Rapport sectoriel BCT,2022-11-06,Énergie,Growth Rate,5.64,%,2022
+183,FIPA,2023-04-26,Énergie,Growth Rate,8.06,%,2023
+184,Rapport sectoriel BCT,2024-09-17,Énergie,Growth Rate,3.09,%,2024
+185,Rapport sectoriel BCT,2025-12-03,Énergie,Growth Rate,8.62,%,2025
+186,Rapport sectoriel UTICA,2021-10-17,Énergie,Revenue,9395.15,Million TND,2021
+187,Rapport sectoriel BCT,2022-05-19,Énergie,Revenue,9420.06,Million TND,2022
+188,Rapport sectoriel UTICA,2023-01-12,Énergie,Revenue,7374.91,Million TND,2023
+189,FIPA,2024-11-02,Énergie,Revenue,2694.24,Million TND,2024
+190,INS,2025-07-06,Énergie,Revenue,6084.36,Million TND,2025
+191,APII,2021-08-12,Énergie,Exports,5159.53,Million TND,2021
+192,INS,2022-02-06,Énergie,Exports,169.88,Million TND,2022
+193,INS,2023-09-13,Énergie,Exports,2006.02,Million TND,2023
+194,INS,2024-04-04,Énergie,Exports,1053.03,Million TND,2024
+195,INS,2025-07-14,Énergie,Exports,1795.03,Million TND,2025
+196,Rapport sectoriel BCT,2021-02-28,Énergie,Employment,398.77,Milliers d'emplois,2021
+197,Rapport sectoriel BCT,2022-10-05,Énergie,Employment,235.16,Milliers d'emplois,2022
+198,FIPA,2023-12-26,Énergie,Employment,250.38,Milliers d'emplois,2023
+199,APII,2024-09-11,Énergie,Employment,272.27,Milliers d'emplois,2024
+200,INS,2025-04-14,Énergie,Employment,236.04,Milliers d'emplois,2025
+201,Rapport sectoriel UTICA,2021-11-19,Énergie,Investments,121.55,Million TND,2021
+202,FIPA,2022-11-28,Énergie,Investments,1642.51,Million TND,2022
+203,FIPA,2023-10-11,Énergie,Investments,594.46,Million TND,2023
+204,INS,2024-04-14,Énergie,Investments,1691.29,Million TND,2024
+205,Rapport sectoriel BCT,2025-03-15,Énergie,Investments,412.57,Million TND,2025
+206,Rapport sectoriel BCT,2021-05-06,Énergie,Market Size,1209.87,Million TND,2021
+207,APII,2022-07-18,Énergie,Market Size,10709.42,Million TND,2022
+208,APII,2023-11-25,Énergie,Market Size,1465.74,Million TND,2023
+209,Rapport sectoriel UTICA,2024-06-21,Énergie,Market Size,8754.24,Million TND,2024
+210,INS,2025-03-08,Énergie,Market Size,6665.01,Million TND,2025
+211,Rapport sectoriel UTICA,2021-02-25,Assurance,Growth Rate,3.44,%,2021
+212,Rapport sectoriel UTICA,2022-11-08,Assurance,Growth Rate,4.93,%,2022
+213,APII,2023-03-11,Assurance,Growth Rate,6.9,%,2023
+214,APII,2024-11-19,Assurance,Growth Rate,9.31,%,2024
+215,FIPA,2025-08-18,Assurance,Growth Rate,8.04,%,2025
+216,INS,2021-08-18,Assurance,Revenue,6096.62,Million TND,2021
+217,Rapport sectoriel UTICA,2022-11-12,Assurance,Revenue,7828.93,Million TND,2022
+218,INS,2023-04-01,Assurance,Revenue,5874.86,Million TND,2023
+219,INS,2024-06-05,Assurance,Revenue,917.35,Million TND,2024
+220,INS,2025-09-17,Assurance,Revenue,1379.73,Million TND,2025
+221,INS,2021-02-14,Assurance,Exports,4484.13,Million TND,2021
+222,Rapport sectoriel BCT,2022-05-05,Assurance,Exports,188.07,Million TND,2022
+223,Rapport sectoriel UTICA,2023-08-16,Assurance,Exports,3208.51,Million TND,2023
+224,Rapport sectoriel BCT,2024-06-07,Assurance,Exports,737.92,Million TND,2024
+225,FIPA,2025-02-18,Assurance,Exports,3010.05,Million TND,2025
+226,FIPA,2021-05-16,Assurance,Employment,292.06,Milliers d'emplois,2021
+227,FIPA,2022-07-09,Assurance,Employment,423.94,Milliers d'emplois,2022
+228,APII,2023-01-16,Assurance,Employment,119.13,Milliers d'emplois,2023
+229,APII,2024-07-28,Assurance,Employment,228.26,Milliers d'emplois,2024
+230,Rapport sectoriel UTICA,2025-06-11,Assurance,Employment,290.02,Milliers d'emplois,2025
+231,Rapport sectoriel BCT,2021-11-17,Assurance,Investments,318.64,Million TND,2021
+232,INS,2022-03-27,Assurance,Investments,558.34,Million TND,2022
+233,APII,2023-02-11,Assurance,Investments,893.81,Million TND,2023
+234,FIPA,2024-04-23,Assurance,Investments,1164.32,Million TND,2024
+235,Rapport sectoriel UTICA,2025-12-19,Assurance,Investments,696.25,Million TND,2025
+236,FIPA,2021-03-01,Assurance,Market Size,5213.6,Million TND,2021
+237,APII,2022-08-04,Assurance,Market Size,11256.92,Million TND,2022
+238,INS,2023-10-16,Assurance,Market Size,11770.27,Million TND,2023
+239,FIPA,2024-02-26,Assurance,Market Size,7919.73,Million TND,2024
+240,Rapport sectoriel UTICA,2025-10-02,Assurance,Market Size,7369.71,Million TND,2025

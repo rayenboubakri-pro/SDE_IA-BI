@@ -1,0 +1,251 @@
+﻿id,company_name,sector,environmental_score,social_score,governance_score,year
+1,BNA,Agriculture,89.8,35.7,56.9,2024
+2,Tunisair,Assurance,80.1,24.6,61.9,2021
+3,El Fouladh,Transport,24.4,66.3,59.7,2023
+4,BNA,Fintech,25.8,36.2,59.0,2018
+5,Carrefour Tunisie,Commerce,48.9,34.5,69.3,2022
+6,Ooredoo Tunisie,Commerce,76.2,51.1,27.9,2023
+7,Noor Scooters,Tourisme,70.6,72.7,52.0,2018
+8,Tunisie Telecom,Santé,61.2,57.9,69.3,2022
+9,Fiat Tunisie,Assurance,90.0,87.7,61.3,2020
+10,El Fouladh,Énergie,77.3,52.3,74.4,2022
+11,Géant Tunisie,Éducation,60.9,48.1,61.3,2023
+12,STEG,Tourisme,92.1,53.6,49.8,2023
+13,STB,Fintech,64.7,58.8,94.5,2020
+14,Poulina Group,Fintech,93.8,36.1,43.6,2024
+15,SONEDE,Commerce,58.3,62.8,62.9,2018
+16,STB,Assurance,46.7,30.4,47.5,2022
+17,Géant Tunisie,TIC,39.2,42.5,62.8,2022
+18,Monoprix Tunisie,Transport,25.8,44.4,56.2,2021
+19,Noor Scooters,Industrie,64.6,42.5,74.8,2022
+20,SIAME,Industrie,78.5,89.1,45.1,2024
+21,GAT Assurances,Énergie,89.8,29.0,77.8,2023
+22,Fiat Tunisie,Agriculture,67.5,67.4,24.1,2022
+23,STB,Tourisme,60.5,31.2,57.7,2019
+24,One Tech Group,Agriculture,70.5,94.8,92.8,2024
+25,Fiat Tunisie,Éducation,57.9,36.7,41.7,2021
+26,One Tech Group,Santé,45.2,55.7,75.9,2022
+27,Sotuver,Fintech,26.4,57.6,78.0,2019
+28,Somocer,Assurance,61.9,56.6,68.9,2019
+29,Electrostar,Éducation,94.8,59.3,38.2,2020
+30,GAT Assurances,Tourisme,71.4,63.2,28.4,2021
+31,GAT Assurances,Tourisme,46.1,44.1,64.5,2018
+32,Amen Bank,Santé,94.1,66.2,94.3,2021
+33,Toyota Tunisie,Santé,53.0,89.3,37.5,2023
+34,El Fouladh,Santé,76.8,84.0,28.4,2018
+35,Géant Tunisie,Éducation,89.5,85.2,81.5,2018
+36,BT,Transport,80.3,42.9,55.3,2020
+37,Monoprix Tunisie,Transport,60.4,35.3,59.2,2020
+38,Electrostar,Assurance,66.7,94.4,72.1,2023
+39,BIAT,Énergie,63.7,69.8,23.3,2019
+40,Attijari Bank,Fintech,35.1,72.2,40.3,2021
+41,Poulina Group,Industrie,49.1,40.3,83.9,2023
+42,El Fouladh,Industrie,21.4,85.1,68.7,2019
+43,SIAME,Commerce,93.2,27.5,43.7,2024
+44,Fiat Tunisie,Commerce,26.6,34.9,92.5,2022
+45,BIAT,Agriculture,38.6,59.7,45.0,2021
+46,Tunisie Telecom,Agriculture,46.0,46.4,66.9,2019
+47,GlobalNet,Fintech,80.9,66.9,85.9,2024
+48,BIAT,Commerce,91.2,36.9,45.6,2021
+49,Somocer,Industrie,74.7,59.1,70.8,2024
+50,Carrefour Tunisie,Énergie,38.0,31.5,92.8,2022
+51,BT,Assurance,60.7,35.5,30.4,2022
+52,Orange Tunisie,Santé,43.2,72.9,59.3,2019
+53,GAT Assurances,Santé,69.2,62.4,31.9,2018
+54,Electrostar,Commerce,91.1,28.9,43.8,2019
+55,BIAT,Tourisme,86.0,51.1,50.8,2021
+56,SONEDE,Santé,78.4,28.0,33.9,2024
+57,Toyota Tunisie,Éducation,40.0,62.5,37.3,2019
+58,Carrefour Tunisie,Immobilier,22.0,26.0,78.5,2019
+59,GlobalNet,Éducation,55.2,68.7,33.8,2021
+60,Planet,Assurance,30.3,34.5,22.4,2024
+61,Poulina Group,Fintech,91.3,36.7,70.4,2019
+62,Monoprix Tunisie,Industrie,33.3,91.6,52.9,2022
+63,Planet,Transport,44.4,54.3,38.5,2021
+64,STB,Éducation,75.1,48.5,43.5,2022
+65,Noor Scooters,Éducation,60.2,68.1,72.8,2018
+66,Icone,Industrie,53.9,82.0,23.2,2019
+67,Icone,Commerce,49.7,75.1,61.8,2022
+68,Attijari Bank,TIC,41.8,49.9,42.8,2024
+69,Carthage Cement,Assurance,32.5,42.1,88.9,2023
+70,Icone,Santé,54.8,68.5,26.8,2022
+71,Sotumag,Santé,78.4,90.3,72.2,2019
+72,Sotuver,Énergie,44.3,21.9,54.0,2023
+73,Orange Tunisie,Assurance,26.8,44.3,68.6,2023
+74,Tunisie Telecom,Transport,75.0,26.8,73.0,2023
+75,El Fouladh,Industrie,59.3,48.8,79.3,2022
+76,Toyota Tunisie,Santé,48.4,48.5,77.6,2020
+77,Noor Scooters,Immobilier,84.7,32.2,30.8,2024
+78,Attijari Bank,Énergie,43.1,74.8,92.1,2020
+79,Ooredoo Tunisie,Industrie,87.4,92.0,20.3,2024
+80,STEG,Agriculture,54.4,84.2,60.8,2018
+81,Fiat Tunisie,Assurance,37.8,64.2,55.7,2021
+82,Carte,Industrie,65.1,20.5,86.2,2020
+83,Toyota Tunisie,Immobilier,61.8,81.9,23.7,2019
+84,Attijari Bank,Immobilier,46.2,30.9,22.4,2022
+85,Fiat Tunisie,Fintech,44.8,26.6,28.2,2019
+86,Tunisie Telecom,Immobilier,41.3,69.6,72.5,2022
+87,Electrostar,Santé,92.5,76.2,47.0,2018
+88,Tunisair,Fintech,44.2,87.3,81.5,2024
+89,GAT Assurances,Commerce,24.9,55.3,29.2,2024
+90,SONEDE,Tourisme,59.5,59.3,72.2,2022
+91,Attijari Bank,Industrie,62.9,93.5,59.7,2018
+92,Topnet,Transport,71.6,90.0,94.0,2020
+93,GAT Assurances,Éducation,83.6,39.5,63.1,2022
+94,Ciments de Bizerte,Santé,66.1,57.2,74.7,2021
+95,Planet,Santé,86.3,37.5,41.8,2019
+96,Poulina Group,Industrie,21.8,66.9,28.8,2024
+97,Monoprix Tunisie,Éducation,94.9,51.1,45.0,2022
+98,Monoprix Tunisie,Agriculture,68.0,71.8,39.1,2018
+99,Amen Bank,Fintech,58.0,44.3,20.5,2023
+100,BT,Tourisme,49.7,62.7,92.0,2024
+101,Ooredoo Tunisie,TIC,44.8,45.3,70.4,2021
+102,STB,Immobilier,30.2,31.7,54.5,2024
+103,Batam,Tourisme,54.7,81.1,89.6,2018
+104,Icone,Fintech,62.4,70.9,61.6,2018
+105,Monoprix Tunisie,Éducation,71.4,80.0,86.6,2020
+106,BNA,Santé,41.0,22.3,93.8,2023
+107,Batam,Santé,62.8,49.2,64.6,2024
+108,Amen Bank,Transport,84.3,73.2,40.4,2018
+109,Planet,TIC,47.9,82.2,42.7,2022
+110,Amen Bank,Santé,28.4,78.9,78.3,2018
+111,Carte,Commerce,21.9,56.2,57.5,2019
+112,BT,Assurance,74.9,59.3,78.2,2019
+113,Délice Holding,Commerce,70.8,30.0,74.3,2021
+114,SIAME,Transport,84.9,28.7,43.3,2018
+115,Fiat Tunisie,Industrie,45.0,86.7,27.7,2024
+116,Amen Bank,Agriculture,63.3,43.4,86.9,2020
+117,Orange Tunisie,TIC,41.5,59.9,78.0,2023
+118,Sotumag,Fintech,31.2,40.5,21.1,2022
+119,Electrostar,Commerce,27.7,60.7,61.2,2020
+120,One Tech Group,Transport,80.3,63.1,32.8,2020
+121,Toyota Tunisie,Tourisme,60.5,23.8,22.2,2023
+122,Attijari Bank,Industrie,48.8,26.5,49.4,2023
+123,Fiat Tunisie,Éducation,67.2,71.8,53.4,2020
+124,Amen Bank,Tourisme,81.3,73.5,70.3,2022
+125,Tunisair,Assurance,62.6,27.0,80.2,2023
+126,Hexabyte,Industrie,54.2,71.3,73.3,2021
+127,Topnet,TIC,91.1,30.8,87.2,2020
+128,El Fouladh,Énergie,33.8,88.8,44.8,2024
+129,UIB,Assurance,56.6,24.9,28.5,2021
+130,Hexabyte,Santé,41.2,46.1,63.1,2022
+131,Délice Holding,Énergie,81.3,79.8,44.4,2023
+132,BNA,Fintech,60.0,50.1,51.0,2022
+133,Géant Tunisie,Commerce,31.9,56.2,25.0,2019
+134,Kia Tunisie,Énergie,78.8,52.7,79.0,2022
+135,Géant Tunisie,Santé,69.7,25.8,89.8,2022
+136,Planet,Industrie,64.4,54.7,61.6,2024
+137,Carte,Santé,43.1,50.4,64.9,2023
+138,Fiat Tunisie,Énergie,44.6,68.4,24.6,2019
+139,Somocer,Éducation,87.7,67.7,20.0,2019
+140,One Tech Group,Assurance,59.8,49.2,63.3,2019
+141,Monoprix Tunisie,Immobilier,85.8,42.5,79.6,2023
+142,Amen Bank,Énergie,73.8,88.6,94.3,2022
+143,Poulina Group,Éducation,94.0,50.3,29.6,2020
+144,Attijari Bank,Tourisme,87.6,92.6,20.1,2022
+145,Ciments de Bizerte,Industrie,84.6,84.9,37.6,2023
+146,Kia Tunisie,Énergie,66.9,73.4,50.5,2021
+147,Batam,TIC,69.7,55.6,34.1,2021
+148,El Fouladh,Énergie,31.6,94.8,70.3,2019
+149,Poulina Group,Industrie,68.6,30.8,86.4,2023
+150,GAT Assurances,Santé,26.3,68.2,51.2,2021
+151,Fiat Tunisie,Énergie,66.7,54.1,51.8,2024
+152,Carte,Énergie,46.6,33.9,65.3,2022
+153,Planet,Transport,37.8,57.6,50.8,2022
+154,Noor Scooters,Tourisme,22.5,22.8,56.2,2020
+155,Sotumag,Éducation,56.1,71.8,30.7,2023
+156,Icone,Fintech,54.9,25.9,86.7,2018
+157,Géant Tunisie,Assurance,67.3,69.8,70.2,2023
+158,Batam,Éducation,43.4,24.0,45.8,2024
+159,Poulina Group,Assurance,54.1,88.0,63.0,2020
+160,STAR Assurances,Tourisme,92.0,79.9,41.7,2018
+161,Fiat Tunisie,Transport,42.8,78.9,39.5,2023
+162,Topnet,Éducation,32.7,23.9,94.3,2024
+163,Toyota Tunisie,Agriculture,41.5,26.2,57.9,2024
+164,SONEDE,Fintech,29.9,41.1,84.3,2018
+165,Sotumag,Éducation,33.1,64.4,31.3,2021
+166,El Fouladh,Santé,39.6,72.6,56.4,2024
+167,Icone,Agriculture,45.7,26.3,30.9,2024
+168,One Tech Group,Assurance,76.5,51.0,48.7,2023
+169,Carte,Transport,67.8,35.8,75.1,2020
+170,Attijari Bank,Immobilier,39.8,81.5,23.9,2021
+171,Sotuver,Assurance,42.6,76.0,76.4,2022
+172,Carrefour Tunisie,Énergie,71.3,49.3,39.7,2022
+173,GAT Assurances,Agriculture,41.7,79.8,48.7,2020
+174,Icone,Immobilier,91.7,27.3,59.8,2020
+175,GAT Assurances,Éducation,88.9,84.4,45.1,2020
+176,Délice Holding,Fintech,69.1,49.3,78.0,2023
+177,Géant Tunisie,Transport,70.4,77.8,59.0,2023
+178,Ooredoo Tunisie,Tourisme,61.1,70.5,82.4,2018
+179,STAR Assurances,Industrie,59.4,71.4,46.4,2023
+180,Carthage Cement,Fintech,34.5,21.8,26.9,2022
+181,Monoprix Tunisie,Éducation,67.9,73.1,29.0,2024
+182,Fiat Tunisie,Santé,48.2,77.3,68.6,2024
+183,Ooredoo Tunisie,Industrie,72.2,39.0,55.0,2018
+184,Hexabyte,Fintech,77.7,71.9,70.1,2024
+185,UIB,Fintech,32.1,25.5,78.3,2021
+186,SIAME,Tourisme,94.7,39.4,81.0,2019
+187,Carte,Industrie,56.9,89.6,65.8,2019
+188,Planet,Industrie,30.8,77.7,36.4,2023
+189,Délice Holding,Assurance,73.7,27.7,25.5,2022
+190,STEG,Assurance,21.4,57.3,69.0,2018
+191,STB,Immobilier,49.3,31.4,44.7,2021
+192,Noor Scooters,Agriculture,58.7,90.5,56.8,2021
+193,Sotuver,Transport,78.6,78.9,60.5,2018
+194,SIAME,Transport,81.3,56.2,62.5,2020
+195,BT,Immobilier,42.7,24.1,94.8,2023
+196,Tunisair,Tourisme,60.1,92.1,26.0,2021
+197,Carthage Cement,Immobilier,35.2,61.6,92.6,2023
+198,Orange Tunisie,Fintech,72.2,87.2,67.3,2020
+199,Planet,Industrie,86.4,52.8,34.2,2018
+200,Orange Tunisie,Agriculture,74.0,64.5,56.7,2018
+201,Batam,Immobilier,43.1,60.0,82.6,2021
+202,BIAT,Agriculture,45.4,45.3,74.1,2021
+203,Sotumag,TIC,80.5,70.0,54.4,2023
+204,Batam,Santé,75.6,37.5,25.4,2023
+205,One Tech Group,Assurance,69.0,55.3,88.9,2018
+206,Géant Tunisie,Transport,68.7,21.1,67.4,2020
+207,Délice Holding,Assurance,65.8,82.7,24.8,2024
+208,Délice Holding,Industrie,57.3,79.9,36.5,2024
+209,Orange Tunisie,Énergie,45.3,82.7,75.3,2021
+210,UIB,Industrie,93.2,63.2,30.3,2024
+211,Monoprix Tunisie,Agriculture,64.5,45.2,29.1,2019
+212,STAR Assurances,Santé,72.2,61.5,52.9,2022
+213,STB,Santé,27.5,83.6,65.9,2024
+214,Tunisie Telecom,Agriculture,86.0,26.1,20.5,2018
+215,Kia Tunisie,Fintech,51.2,80.6,77.9,2023
+216,Somocer,TIC,30.7,40.3,53.8,2019
+217,Ooredoo Tunisie,Éducation,71.9,64.7,73.8,2022
+218,Tunisair,Immobilier,82.0,42.6,51.4,2022
+219,Géant Tunisie,TIC,28.8,59.8,27.2,2020
+220,Batam,Commerce,36.4,77.8,69.4,2020
+221,Attijari Bank,TIC,28.5,31.2,83.3,2021
+222,Planet,Santé,32.0,89.2,24.1,2020
+223,Carthage Cement,TIC,52.6,45.1,80.4,2024
+224,Hexabyte,Agriculture,27.8,23.9,60.3,2019
+225,BIAT,Assurance,58.6,25.3,37.6,2021
+226,Kia Tunisie,Éducation,44.4,34.9,70.8,2020
+227,Carrefour Tunisie,Industrie,44.5,27.4,75.3,2024
+228,Orange Tunisie,Énergie,86.9,25.5,63.9,2018
+229,GAT Assurances,Santé,36.2,65.7,33.4,2020
+230,Somocer,Assurance,74.0,67.4,93.2,2019
+231,BT,Santé,22.4,62.6,41.0,2018
+232,Hexabyte,Assurance,51.4,77.0,36.5,2020
+233,Fiat Tunisie,Santé,79.2,67.8,65.9,2019
+234,Noor Scooters,Commerce,84.1,26.5,84.3,2021
+235,Monoprix Tunisie,Éducation,55.5,54.7,21.1,2021
+236,Géant Tunisie,TIC,44.5,63.5,86.9,2022
+237,One Tech Group,Éducation,87.4,51.3,23.3,2021
+238,GlobalNet,Agriculture,51.9,49.6,80.7,2023
+239,Délice Holding,Assurance,57.1,26.2,76.5,2023
+240,STAR Assurances,TIC,30.0,42.2,68.6,2018
+241,BIAT,Assurance,70.2,32.1,54.4,2022
+242,Kia Tunisie,Agriculture,93.2,54.8,30.4,2023
+243,Sotuver,Santé,79.2,47.8,54.8,2023
+244,Poulina Group,Immobilier,25.3,87.0,45.0,2018
+245,Carthage Cement,Énergie,76.5,72.4,65.9,2022
+246,Monoprix Tunisie,Immobilier,26.1,86.1,75.2,2018
+247,GlobalNet,Immobilier,47.3,23.9,48.7,2021
+248,Toyota Tunisie,Agriculture,47.4,33.1,61.9,2018
+249,Electrostar,Transport,78.0,30.4,45.1,2022
+250,Sotumag,Immobilier,55.9,90.4,63.5,2023

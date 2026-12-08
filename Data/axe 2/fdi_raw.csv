@@ -1,0 +1,401 @@
+﻿id,country_origin,governorate,sector,amount_MDT,year
+1,Royaume-Uni,Nabeul,Énergie,250.01,2023
+2,Pays-Bas,Médenine,Assurance,240.03,2024
+3,Italie,Zaghouan,TIC,85.1,2023
+4,Allemagne,Mahdia,Santé,52.4,2019
+5,Espagne,Mahdia,Industrie,238.15,2021
+6,UAE,Gafsa,TIC,167.27,2018
+7,Arabie Saoudite,Monastir,Tourisme,203.24,2019
+8,Turquie,Sfax,Industrie,101.65,2018
+9,Espagne,Gafsa,Industrie,168.81,2021
+10,UAE,Kasserine,Tourisme,230.93,2024
+11,Turquie,Monastir,Santé,256.1,2024
+12,Turquie,Zaghouan,Immobilier,31.69,2018
+13,USA,Kef,Industrie,292.41,2024
+14,Espagne,Zaghouan,Industrie,247.17,2018
+15,Turquie,Kairouan,Santé,189.16,2024
+16,Qatar,Médenine,Santé,218.64,2023
+17,USA,Sidi Bouzid,Assurance,219.9,2018
+18,Italie,Médenine,Tourisme,245.84,2018
+19,Qatar,Kef,Énergie,230.88,2018
+20,Qatar,Mahdia,Tourisme,86.38,2019
+21,Allemagne,Monastir,Tourisme,214.7,2021
+22,Arabie Saoudite,Gafsa,Santé,226.09,2022
+23,Chine,Gafsa,Santé,240.63,2021
+24,Chine,Kef,Commerce,238.48,2020
+25,France,Kef,Santé,231.16,2023
+26,Turquie,Sousse,Industrie,101.82,2021
+27,Italie,Jendouba,Agriculture,118.28,2018
+28,Pays-Bas,Bizerte,Éducation,17.81,2023
+29,Royaume-Uni,Sidi Bouzid,Fintech,126.08,2023
+30,Royaume-Uni,Tozeur,Fintech,216.6,2020
+31,Arabie Saoudite,Tunis,Fintech,270.11,2022
+32,Italie,Nabeul,Assurance,193.34,2022
+33,Espagne,Zaghouan,Immobilier,132.92,2020
+34,Pays-Bas,Nabeul,TIC,264.35,2018
+35,France,Tozeur,Tourisme,117.3,2023
+36,Royaume-Uni,Bizerte,Commerce,297.58,2020
+37,Qatar,Sousse,Commerce,165.76,2022
+38,Arabie Saoudite,Gabès,Agriculture,8.85,2024
+39,Turquie,Siliana,Fintech,72.78,2024
+40,UAE,Jendouba,Commerce,33.58,2018
+41,Arabie Saoudite,Monastir,Immobilier,152.5,2018
+42,France,Kairouan,Assurance,89.74,2023
+43,France,Kef,Tourisme,294.89,2024
+44,Royaume-Uni,Siliana,Éducation,214.54,2023
+45,Pays-Bas,Tozeur,Éducation,70.53,2020
+46,UAE,Siliana,Immobilier,42.42,2021
+47,Turquie,Gafsa,Industrie,98.69,2022
+48,Qatar,Médenine,Assurance,29.85,2023
+49,Chine,Jendouba,Industrie,28.13,2021
+50,Italie,Mahdia,TIC,134.13,2020
+51,Pays-Bas,Sidi Bouzid,Énergie,176.68,2022
+52,Chine,Monastir,Éducation,149.9,2021
+53,USA,Mahdia,Transport,292.0,2024
+54,Italie,Bizerte,Commerce,38.57,2023
+55,USA,Bizerte,Transport,154.2,2022
+56,Allemagne,Ariana,Assurance,142.27,2023
+57,Italie,Tozeur,Tourisme,276.55,2018
+58,Espagne,Jendouba,Industrie,36.7,2022
+59,UAE,Sfax,Commerce,46.41,2020
+60,UAE,Médenine,Fintech,88.55,2018
+61,Italie,Bizerte,Éducation,126.82,2020
+62,UAE,Ariana,Santé,245.83,2021
+63,France,Kairouan,Commerce,104.92,2024
+64,France,Jendouba,Assurance,172.13,2022
+65,USA,Kasserine,Énergie,142.83,2023
+66,Espagne,Bizerte,Santé,151.68,2021
+67,USA,Kef,Santé,259.97,2020
+68,Allemagne,Zaghouan,Immobilier,187.27,2021
+69,Qatar,Nabeul,Tourisme,162.53,2023
+70,USA,Monastir,Immobilier,27.01,2019
+71,Royaume-Uni,Tunis,Éducation,189.22,2024
+72,Royaume-Uni,Ben Arous,Commerce,193.73,2023
+73,Turquie,Sousse,TIC,286.57,2022
+74,Espagne,Sfax,Éducation,156.77,2024
+75,USA,Sidi Bouzid,Agriculture,36.52,2022
+76,Italie,Tunis,Fintech,236.13,2019
+77,Royaume-Uni,Siliana,Assurance,25.85,2022
+78,Espagne,Kasserine,Énergie,176.87,2021
+79,France,Kasserine,Énergie,54.56,2018
+80,Turquie,Kasserine,Énergie,77.52,2018
+81,Allemagne,Tozeur,Santé,85.96,2019
+82,UAE,Sousse,Santé,92.38,2021
+83,Pays-Bas,Gabès,Agriculture,184.54,2020
+84,Italie,Tunis,Transport,18.02,2021
+85,Allemagne,Kasserine,Santé,124.14,2020
+86,UAE,Nabeul,Industrie,16.04,2019
+87,Espagne,Siliana,TIC,148.15,2024
+88,Turquie,Nabeul,Industrie,81.15,2020
+89,USA,Tozeur,Énergie,20.1,2018
+90,Chine,Gafsa,Agriculture,81.11,2022
+91,Pays-Bas,Kairouan,TIC,229.01,2023
+92,Italie,Ben Arous,Éducation,122.32,2018
+93,Pays-Bas,Sidi Bouzid,TIC,234.97,2019
+94,Arabie Saoudite,Tozeur,Santé,234.72,2022
+95,Chine,Tozeur,Assurance,13.02,2024
+96,USA,Zaghouan,Fintech,196.09,2019
+97,France,Sfax,Assurance,82.35,2020
+98,Pays-Bas,Nabeul,Tourisme,252.81,2019
+99,Espagne,Sidi Bouzid,Fintech,14.12,2023
+100,Turquie,Siliana,Industrie,90.54,2021
+101,Royaume-Uni,Kairouan,Santé,217.66,2020
+102,Chine,Ariana,Éducation,151.69,2024
+103,Arabie Saoudite,Kasserine,Immobilier,78.78,2024
+104,Royaume-Uni,Kef,Fintech,74.16,2020
+105,Arabie Saoudite,Ariana,Assurance,287.72,2020
+106,France,Bizerte,Immobilier,276.72,2022
+107,USA,Tunis,Agriculture,201.98,2021
+108,Turquie,Mahdia,Énergie,161.67,2024
+109,Pays-Bas,Sousse,Commerce,9.77,2024
+110,Pays-Bas,Kef,Immobilier,37.46,2024
+111,Chine,Zaghouan,Tourisme,116.33,2024
+112,Royaume-Uni,Tunis,Industrie,139.08,2019
+113,USA,Tunis,TIC,223.07,2024
+114,UAE,Médenine,TIC,27.44,2022
+115,Pays-Bas,Ben Arous,Transport,66.73,2021
+116,Arabie Saoudite,Sfax,Fintech,148.1,2023
+117,Royaume-Uni,Zaghouan,TIC,2.64,2024
+118,Pays-Bas,Nabeul,Industrie,261.04,2022
+119,Turquie,Mahdia,Santé,165.76,2023
+120,Royaume-Uni,Siliana,Immobilier,204.87,2022
+121,Italie,Sousse,Éducation,38.91,2018
+122,Italie,Monastir,Éducation,256.72,2022
+123,Royaume-Uni,Monastir,TIC,254.38,2018
+124,Royaume-Uni,Tozeur,Éducation,76.25,2022
+125,USA,Tunis,Énergie,192.47,2023
+126,France,Kasserine,Énergie,253.38,2021
+127,UAE,Kairouan,Immobilier,155.73,2021
+128,Arabie Saoudite,Sidi Bouzid,Agriculture,265.2,2019
+129,France,Monastir,Énergie,159.96,2020
+130,France,Nabeul,TIC,100.74,2022
+131,France,Gafsa,Transport,127.43,2018
+132,Qatar,Ariana,Santé,99.1,2018
+133,Pays-Bas,Kairouan,Agriculture,144.25,2024
+134,France,Siliana,Immobilier,280.55,2024
+135,UAE,Gafsa,Industrie,142.34,2020
+136,France,Kasserine,Commerce,238.34,2018
+137,Espagne,Zaghouan,Assurance,229.35,2023
+138,USA,Siliana,Industrie,26.12,2018
+139,France,Nabeul,Tourisme,267.08,2023
+140,Allemagne,Bizerte,Agriculture,275.78,2021
+141,France,Ben Arous,Éducation,188.04,2018
+142,Allemagne,Sfax,Commerce,16.13,2024
+143,Chine,Nabeul,Industrie,185.38,2021
+144,Qatar,Zaghouan,Immobilier,187.39,2021
+145,Chine,Kef,Énergie,264.04,2022
+146,Allemagne,Kasserine,Immobilier,281.31,2024
+147,France,Kef,Commerce,98.79,2019
+148,Allemagne,Kairouan,Agriculture,178.75,2018
+149,Espagne,Ariana,Éducation,38.23,2022
+150,UAE,Médenine,Énergie,144.68,2022
+151,USA,Gabès,TIC,41.73,2018
+152,France,Bizerte,Fintech,175.56,2022
+153,Pays-Bas,Médenine,Fintech,175.31,2022
+154,Italie,Bizerte,Assurance,92.95,2020
+155,UAE,Médenine,Agriculture,155.55,2023
+156,Pays-Bas,Bizerte,Agriculture,71.6,2024
+157,Turquie,Sfax,Énergie,103.47,2019
+158,Pays-Bas,Ariana,Industrie,102.79,2023
+159,USA,Kef,Éducation,207.88,2024
+160,Espagne,Siliana,Tourisme,185.02,2021
+161,Arabie Saoudite,Gabès,Industrie,136.56,2024
+162,France,Mahdia,TIC,276.03,2023
+163,Qatar,Gafsa,Assurance,187.36,2019
+164,USA,Kasserine,Transport,113.09,2021
+165,Italie,Tunis,Tourisme,3.46,2020
+166,France,Tozeur,Industrie,43.15,2021
+167,Qatar,Siliana,Tourisme,13.65,2018
+168,Qatar,Ariana,Fintech,52.66,2020
+169,Royaume-Uni,Gabès,Tourisme,254.34,2019
+170,Italie,Ariana,Agriculture,53.24,2020
+171,Allemagne,Tunis,Immobilier,41.6,2023
+172,Allemagne,Kasserine,TIC,91.87,2019
+173,Arabie Saoudite,Médenine,Immobilier,51.82,2022
+174,Espagne,Jendouba,Transport,20.08,2019
+175,Italie,Ariana,TIC,160.0,2023
+176,Arabie Saoudite,Kasserine,Éducation,129.15,2023
+177,Qatar,Sfax,Éducation,176.4,2024
+178,Turquie,Ben Arous,Santé,98.64,2018
+179,Pays-Bas,Monastir,Santé,255.53,2022
+180,USA,Ariana,Transport,24.88,2021
+181,Pays-Bas,Zaghouan,Industrie,50.65,2021
+182,Pays-Bas,Sidi Bouzid,Tourisme,149.83,2021
+183,Italie,Kasserine,Transport,112.48,2023
+184,USA,Mahdia,Assurance,80.87,2021
+185,Pays-Bas,Siliana,Immobilier,11.46,2019
+186,Qatar,Kef,TIC,119.07,2020
+187,Chine,Nabeul,Éducation,47.58,2024
+188,Arabie Saoudite,Monastir,Commerce,25.89,2024
+189,Allemagne,Ben Arous,Assurance,155.89,2019
+190,Espagne,Sfax,Assurance,153.92,2020
+191,Chine,Kef,Assurance,130.04,2020
+192,USA,Kasserine,Fintech,115.02,2019
+193,USA,Gafsa,Fintech,193.78,2020
+194,Allemagne,Ben Arous,Commerce,154.08,2023
+195,Allemagne,Monastir,TIC,29.97,2018
+196,Arabie Saoudite,Sfax,Commerce,60.49,2019
+197,Pays-Bas,Kasserine,Fintech,91.16,2024
+198,Pays-Bas,Monastir,TIC,211.84,2019
+199,Royaume-Uni,Tozeur,Fintech,3.06,2020
+200,UAE,Médenine,Énergie,283.77,2024
+201,Espagne,Tunis,Assurance,196.4,2024
+202,Italie,Nabeul,TIC,68.46,2023
+203,Qatar,Mahdia,TIC,154.99,2024
+204,Turquie,Kef,Transport,244.41,2020
+205,Allemagne,Kasserine,TIC,128.92,2023
+206,Chine,Ariana,Assurance,135.27,2022
+207,France,Médenine,Santé,173.46,2019
+208,UAE,Tunis,Assurance,243.22,2024
+209,Arabie Saoudite,Kasserine,TIC,126.03,2023
+210,Chine,Tozeur,Fintech,98.16,2018
+211,Espagne,Sfax,Santé,46.53,2020
+212,Espagne,Zaghouan,Éducation,172.38,2021
+213,Chine,Ariana,Énergie,19.58,2021
+214,Qatar,Mahdia,Industrie,98.99,2021
+215,Pays-Bas,Ben Arous,Industrie,51.84,2023
+216,Turquie,Gabès,Agriculture,248.03,2022
+217,USA,Tunis,Santé,60.1,2021
+218,UAE,Ariana,TIC,87.69,2022
+219,Allemagne,Kef,Agriculture,110.91,2018
+220,Italie,Kasserine,Énergie,117.64,2018
+221,Italie,Tozeur,Énergie,143.74,2018
+222,Chine,Ariana,Santé,261.2,2020
+223,Chine,Mahdia,Santé,181.31,2020
+224,Espagne,Ariana,Commerce,215.17,2021
+225,UAE,Ariana,Agriculture,297.33,2021
+226,Allemagne,Nabeul,Éducation,242.37,2022
+227,Arabie Saoudite,Siliana,Assurance,138.33,2022
+228,France,Sousse,Fintech,194.07,2021
+229,Arabie Saoudite,Ben Arous,Énergie,184.1,2024
+230,Italie,Jendouba,TIC,54.28,2022
+231,Royaume-Uni,Jendouba,Assurance,115.71,2023
+232,Italie,Siliana,Industrie,118.37,2018
+233,Qatar,Gabès,Fintech,264.83,2022
+234,UAE,Sousse,Transport,218.1,2019
+235,USA,Jendouba,Commerce,36.81,2020
+236,Allemagne,Kairouan,Commerce,230.08,2020
+237,Chine,Kef,Santé,76.2,2022
+238,France,Kef,Agriculture,22.42,2023
+239,Pays-Bas,Kef,Énergie,103.43,2021
+240,Qatar,Nabeul,Agriculture,3.72,2018
+241,Royaume-Uni,Bizerte,Tourisme,201.25,2021
+242,USA,Kef,Industrie,25.22,2023
+243,Qatar,Kef,Santé,141.5,2020
+244,Italie,Gabès,Agriculture,182.29,2019
+245,UAE,Kairouan,Commerce,222.56,2019
+246,Allemagne,Tunis,Immobilier,82.34,2021
+247,Arabie Saoudite,Gabès,TIC,214.47,2023
+248,Turquie,Ariana,Assurance,209.17,2024
+249,Pays-Bas,Sidi Bouzid,Immobilier,198.93,2023
+250,Allemagne,Nabeul,Transport,92.84,2018
+251,Espagne,Tunis,Agriculture,231.84,2024
+252,Qatar,Gafsa,Tourisme,272.67,2019
+253,Allemagne,Tunis,Énergie,8.87,2018
+254,Arabie Saoudite,Ariana,Immobilier,200.85,2019
+255,Allemagne,Gabès,Transport,50.53,2021
+256,Turquie,Kairouan,Tourisme,97.14,2023
+257,Qatar,Zaghouan,TIC,280.33,2021
+258,Chine,Kairouan,TIC,64.53,2020
+259,Arabie Saoudite,Gabès,Agriculture,120.94,2020
+260,France,Nabeul,TIC,137.9,2018
+261,Pays-Bas,Monastir,Immobilier,187.36,2018
+262,Allemagne,Ariana,Énergie,90.81,2022
+263,USA,Kairouan,Transport,161.09,2024
+264,Espagne,Gabès,Fintech,287.73,2022
+265,Arabie Saoudite,Nabeul,Immobilier,277.4,2024
+266,Royaume-Uni,Bizerte,Tourisme,53.01,2024
+267,Royaume-Uni,Kasserine,Immobilier,144.9,2020
+268,France,Zaghouan,Éducation,134.95,2022
+269,Pays-Bas,Gafsa,Commerce,176.45,2018
+270,Qatar,Tunis,Éducation,227.8,2018
+271,UAE,Gafsa,Transport,128.84,2019
+272,Espagne,Sousse,Agriculture,41.7,2021
+273,UAE,Ariana,Santé,113.04,2023
+274,France,Gafsa,Transport,179.62,2021
+275,Royaume-Uni,Kasserine,Santé,83.8,2023
+276,France,Sidi Bouzid,Énergie,194.59,2020
+277,France,Gafsa,Transport,99.72,2019
+278,Qatar,Tozeur,Agriculture,272.04,2023
+279,Qatar,Gafsa,Éducation,261.88,2022
+280,Arabie Saoudite,Gabès,Assurance,189.12,2018
+281,USA,Sousse,TIC,16.11,2019
+282,Qatar,Bizerte,Industrie,52.52,2022
+283,Qatar,Gafsa,Commerce,23.91,2023
+284,USA,Ben Arous,Santé,216.64,2019
+285,Chine,Gabès,Éducation,75.07,2020
+286,Espagne,Kef,Immobilier,60.82,2024
+287,USA,Sousse,Tourisme,119.77,2019
+288,USA,Kef,Énergie,151.84,2023
+289,Chine,Bizerte,Assurance,6.43,2021
+290,Chine,Sousse,Fintech,178.76,2019
+291,Turquie,Gabès,Fintech,114.44,2020
+292,USA,Ben Arous,Énergie,168.86,2021
+293,Allemagne,Kasserine,Santé,214.6,2019
+294,Italie,Ariana,Agriculture,4.34,2022
+295,Royaume-Uni,Médenine,Assurance,121.66,2021
+296,Chine,Médenine,Énergie,147.12,2023
+297,Espagne,Sousse,Énergie,265.56,2018
+298,Chine,Siliana,Santé,58.67,2021
+299,UAE,Médenine,Commerce,212.88,2023
+300,Royaume-Uni,Médenine,Transport,17.78,2021
+301,Chine,Gafsa,TIC,143.58,2024
+302,Arabie Saoudite,Tunis,Transport,199.87,2019
+303,UAE,Zaghouan,Assurance,283.31,2019
+304,UAE,Gafsa,Éducation,173.71,2023
+305,Italie,Tunis,Industrie,231.41,2023
+306,Royaume-Uni,Nabeul,Énergie,211.97,2018
+307,Turquie,Ariana,Énergie,50.16,2021
+308,UAE,Ben Arous,Commerce,290.32,2023
+309,Chine,Siliana,Fintech,220.31,2024
+310,Royaume-Uni,Sousse,Industrie,191.04,2024
+311,Arabie Saoudite,Bizerte,Fintech,224.74,2023
+312,Chine,Ben Arous,Agriculture,296.11,2024
+313,USA,Tunis,Industrie,21.42,2023
+314,Chine,Sidi Bouzid,Énergie,196.53,2023
+315,Chine,Gabès,Santé,112.71,2023
+316,Italie,Ariana,Assurance,55.0,2018
+317,USA,Siliana,TIC,56.1,2018
+318,Royaume-Uni,Gabès,TIC,78.18,2024
+319,Chine,Kef,Immobilier,273.93,2018
+320,Pays-Bas,Gabès,Industrie,88.29,2021
+321,Allemagne,Monastir,Industrie,102.97,2022
+322,Qatar,Mahdia,Assurance,202.0,2018
+323,France,Sfax,Fintech,225.66,2018
+324,Pays-Bas,Siliana,Agriculture,29.5,2022
+325,France,Nabeul,Éducation,156.26,2024
+326,UAE,Mahdia,Assurance,227.2,2022
+327,Chine,Kasserine,Tourisme,204.72,2020
+328,Arabie Saoudite,Gafsa,Tourisme,199.69,2021
+329,Espagne,Sfax,Tourisme,261.99,2024
+330,Allemagne,Tunis,Assurance,261.23,2021
+331,Royaume-Uni,Bizerte,Agriculture,180.77,2024
+332,Turquie,Monastir,Transport,225.56,2019
+333,Arabie Saoudite,Kef,Éducation,206.01,2024
+334,USA,Sidi Bouzid,Énergie,198.24,2018
+335,Pays-Bas,Kasserine,Agriculture,190.32,2024
+336,France,Kasserine,Immobilier,133.57,2022
+337,USA,Nabeul,Transport,183.97,2018
+338,Arabie Saoudite,Jendouba,Assurance,296.07,2024
+339,Royaume-Uni,Kairouan,Transport,115.77,2022
+340,Qatar,Bizerte,Commerce,262.93,2024
+341,Royaume-Uni,Sidi Bouzid,Agriculture,38.79,2024
+342,Allemagne,Ben Arous,Immobilier,298.89,2024
+343,USA,Gabès,Assurance,286.54,2021
+344,Pays-Bas,Tozeur,TIC,73.39,2019
+345,Pays-Bas,Sousse,Industrie,130.75,2023
+346,France,Gabès,Tourisme,270.84,2024
+347,UAE,Gafsa,Transport,77.66,2021
+348,Pays-Bas,Kairouan,Immobilier,41.16,2022
+349,Pays-Bas,Mahdia,Industrie,238.76,2020
+350,Qatar,Siliana,Éducation,19.87,2020
+351,Chine,Nabeul,Immobilier,192.81,2022
+352,Chine,Gafsa,TIC,78.1,2020
+353,Allemagne,Kairouan,Industrie,102.4,2022
+354,Qatar,Kairouan,Éducation,110.64,2024
+355,Arabie Saoudite,Nabeul,Éducation,221.21,2020
+356,France,Siliana,Commerce,57.36,2021
+357,Chine,Kasserine,Tourisme,239.36,2024
+358,Italie,Sidi Bouzid,Immobilier,180.68,2019
+359,Allemagne,Nabeul,Agriculture,161.72,2021
+360,Arabie Saoudite,Bizerte,Fintech,251.25,2021
+361,Pays-Bas,Kef,Santé,180.64,2019
+362,Royaume-Uni,Sfax,Éducation,96.38,2022
+363,Royaume-Uni,Kairouan,Fintech,299.06,2023
+364,Espagne,Mahdia,Immobilier,248.69,2021
+365,UAE,Nabeul,Agriculture,294.35,2020
+366,Italie,Ariana,Transport,280.36,2019
+367,Royaume-Uni,Sfax,Santé,257.11,2023
+368,Chine,Ben Arous,Immobilier,273.76,2019
+369,France,Tozeur,Énergie,101.55,2023
+370,USA,Médenine,Énergie,117.62,2022
+371,Royaume-Uni,Ben Arous,Fintech,209.06,2019
+372,Royaume-Uni,Tozeur,Énergie,29.65,2020
+373,Espagne,Sfax,Transport,91.57,2023
+374,Italie,Siliana,Santé,132.84,2021
+375,UAE,Bizerte,TIC,65.83,2023
+376,Qatar,Tunis,Tourisme,217.92,2022
+377,Allemagne,Bizerte,Énergie,285.14,2021
+378,Pays-Bas,Gabès,Agriculture,29.27,2021
+379,Italie,Sfax,Industrie,294.09,2023
+380,Arabie Saoudite,Siliana,Énergie,290.93,2023
+381,Royaume-Uni,Nabeul,TIC,10.68,2019
+382,Chine,Mahdia,Fintech,206.55,2019
+383,Pays-Bas,Nabeul,Transport,297.35,2023
+384,Pays-Bas,Sousse,Assurance,259.54,2023
+385,Chine,Monastir,Immobilier,196.13,2020
+386,France,Kairouan,Industrie,25.25,2021
+387,Pays-Bas,Sidi Bouzid,TIC,7.4,2022
+388,Espagne,Mahdia,Fintech,208.27,2018
+389,Espagne,Gabès,Énergie,145.52,2023
+390,Royaume-Uni,Jendouba,Fintech,171.64,2018
+391,Arabie Saoudite,Sousse,Transport,272.71,2024
+392,Turquie,Gabès,Énergie,243.95,2018
+393,Chine,Tozeur,Commerce,235.15,2022
+394,USA,Sousse,Commerce,251.22,2022
+395,Royaume-Uni,Kairouan,TIC,289.72,2018
+396,Italie,Zaghouan,Transport,54.39,2022
+397,USA,Kasserine,Industrie,12.22,2022
+398,Qatar,Gabès,Industrie,168.97,2024
+399,France,Sousse,Industrie,152.09,2020
+400,Turquie,Gabès,Énergie,293.14,2023

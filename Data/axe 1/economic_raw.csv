@@ -1,0 +1,169 @@
+﻿id,source,extraction_date,indicator_name,indicator_code,value,unit,year,quarter,country
+1,INS Tunisie,2020-04-09,GDP Growth,NY.GDP.MKTP.KD.ZG,1.97,%,2020,1,Tunisie
+2,INS Tunisie,2020-07-01,GDP Growth,NY.GDP.MKTP.KD.ZG,1.57,%,2020,2,Tunisie
+3,INS Tunisie,2020-10-08,GDP Growth,NY.GDP.MKTP.KD.ZG,2.16,%,2020,3,Tunisie
+4,INS Tunisie,2020-12-30,GDP Growth,NY.GDP.MKTP.KD.ZG,1.82,%,2020,4,Tunisie
+5,INS Tunisie,2021-04-06,GDP Growth,NY.GDP.MKTP.KD.ZG,1.61,%,2021,1,Tunisie
+6,Banque Centrale de Tunisie,2021-07-02,GDP Growth,NY.GDP.MKTP.KD.ZG,1.63,%,2021,2,Tunisie
+7,Banque Centrale de Tunisie,2021-10-11,GDP Growth,NY.GDP.MKTP.KD.ZG,1.96,%,2021,3,Tunisie
+8,INS Tunisie,2022-01-09,GDP Growth,NY.GDP.MKTP.KD.ZG,2.51,%,2021,4,Tunisie
+9,Banque Centrale de Tunisie,2022-03-31,GDP Growth,NY.GDP.MKTP.KD.ZG,2.01,%,2022,1,Tunisie
+10,Banque Centrale de Tunisie,2022-06-30,GDP Growth,NY.GDP.MKTP.KD.ZG,1.8,%,2022,2,Tunisie
+11,INS Tunisie,2022-10-04,GDP Growth,NY.GDP.MKTP.KD.ZG,1.69,%,2022,3,Tunisie
+12,Banque Centrale de Tunisie,2023-01-10,GDP Growth,NY.GDP.MKTP.KD.ZG,2.63,%,2022,4,Tunisie
+13,Banque Centrale de Tunisie,2023-04-06,GDP Growth,NY.GDP.MKTP.KD.ZG,1.7,%,2023,1,Tunisie
+14,Banque Centrale de Tunisie,2023-06-30,GDP Growth,NY.GDP.MKTP.KD.ZG,1.84,%,2023,2,Tunisie
+15,Banque Centrale de Tunisie,2023-10-08,GDP Growth,NY.GDP.MKTP.KD.ZG,2.39,%,2023,3,Tunisie
+16,INS Tunisie,2023-12-29,GDP Growth,NY.GDP.MKTP.KD.ZG,1.99,%,2023,4,Tunisie
+17,Banque Centrale de Tunisie,2024-03-30,GDP Growth,NY.GDP.MKTP.KD.ZG,2.59,%,2024,1,Tunisie
+18,INS Tunisie,2024-07-05,GDP Growth,NY.GDP.MKTP.KD.ZG,2.86,%,2024,2,Tunisie
+19,Banque Centrale de Tunisie,2024-10-01,GDP Growth,NY.GDP.MKTP.KD.ZG,2.21,%,2024,3,Tunisie
+20,INS Tunisie,2025-01-08,GDP Growth,NY.GDP.MKTP.KD.ZG,2.36,%,2024,4,Tunisie
+21,INS Tunisie,2025-04-07,GDP Growth,NY.GDP.MKTP.KD.ZG,2.27,%,2025,1,Tunisie
+22,INS Tunisie,2025-07-01,GDP Growth,NY.GDP.MKTP.KD.ZG,2.75,%,2025,2,Tunisie
+23,Banque Centrale de Tunisie,2025-10-13,GDP Growth,NY.GDP.MKTP.KD.ZG,2.58,%,2025,3,Tunisie
+24,INS Tunisie,2026-01-08,GDP Growth,NY.GDP.MKTP.KD.ZG,2.83,%,2025,4,Tunisie
+25,INS Tunisie,2020-04-01,Inflation Rate,FP.CPI.TOTL.ZG,6.22,%,2020,1,Tunisie
+26,Banque Centrale de Tunisie,2020-07-05,Inflation Rate,FP.CPI.TOTL.ZG,6.94,%,2020,2,Tunisie
+27,INS Tunisie,2020-10-13,Inflation Rate,FP.CPI.TOTL.ZG,5.98,%,2020,3,Tunisie
+28,Banque Centrale de Tunisie,2021-01-01,Inflation Rate,FP.CPI.TOTL.ZG,6.98,%,2020,4,Tunisie
+29,Banque Centrale de Tunisie,2021-04-12,Inflation Rate,FP.CPI.TOTL.ZG,6.45,%,2021,1,Tunisie
+30,Banque Centrale de Tunisie,2021-07-01,Inflation Rate,FP.CPI.TOTL.ZG,6.79,%,2021,2,Tunisie
+31,INS Tunisie,2021-10-10,Inflation Rate,FP.CPI.TOTL.ZG,5.67,%,2021,3,Tunisie
+32,Banque Centrale de Tunisie,2022-01-09,Inflation Rate,FP.CPI.TOTL.ZG,6.07,%,2021,4,Tunisie
+33,Banque Centrale de Tunisie,2022-04-03,Inflation Rate,FP.CPI.TOTL.ZG,6.04,%,2022,1,Tunisie
+34,INS Tunisie,2022-07-07,Inflation Rate,FP.CPI.TOTL.ZG,5.38,%,2022,2,Tunisie
+35,INS Tunisie,2022-10-12,Inflation Rate,FP.CPI.TOTL.ZG,5.74,%,2022,3,Tunisie
+36,INS Tunisie,2023-01-10,Inflation Rate,FP.CPI.TOTL.ZG,5.05,%,2022,4,Tunisie
+37,INS Tunisie,2023-04-04,Inflation Rate,FP.CPI.TOTL.ZG,5.89,%,2023,1,Tunisie
+38,Banque Centrale de Tunisie,2023-07-07,Inflation Rate,FP.CPI.TOTL.ZG,5.34,%,2023,2,Tunisie
+39,INS Tunisie,2023-10-09,Inflation Rate,FP.CPI.TOTL.ZG,5.05,%,2023,3,Tunisie
+40,Banque Centrale de Tunisie,2024-01-10,Inflation Rate,FP.CPI.TOTL.ZG,5.73,%,2023,4,Tunisie
+41,INS Tunisie,2024-04-02,Inflation Rate,FP.CPI.TOTL.ZG,5.53,%,2024,1,Tunisie
+42,Banque Centrale de Tunisie,2024-06-29,Inflation Rate,FP.CPI.TOTL.ZG,5.12,%,2024,2,Tunisie
+43,Banque Centrale de Tunisie,2024-10-07,Inflation Rate,FP.CPI.TOTL.ZG,5.88,%,2024,3,Tunisie
+44,INS Tunisie,2025-01-11,Inflation Rate,FP.CPI.TOTL.ZG,5.49,%,2024,4,Tunisie
+45,INS Tunisie,2025-03-31,Inflation Rate,FP.CPI.TOTL.ZG,5.2,%,2025,1,Tunisie
+46,INS Tunisie,2025-07-07,Inflation Rate,FP.CPI.TOTL.ZG,4.72,%,2025,2,Tunisie
+47,INS Tunisie,2025-10-08,Inflation Rate,FP.CPI.TOTL.ZG,5.58,%,2025,3,Tunisie
+48,INS Tunisie,2025-12-30,Inflation Rate,FP.CPI.TOTL.ZG,4.49,%,2025,4,Tunisie
+49,Banque Centrale de Tunisie,2020-04-01,Unemployment Rate,SL.UEM.TOTL.ZS,16.43,%,2020,1,Tunisie
+50,INS Tunisie,2020-06-30,Unemployment Rate,SL.UEM.TOTL.ZS,15.53,%,2020,2,Tunisie
+51,INS Tunisie,2020-10-11,Unemployment Rate,SL.UEM.TOTL.ZS,16.18,%,2020,3,Tunisie
+52,INS Tunisie,2020-12-31,Unemployment Rate,SL.UEM.TOTL.ZS,15.96,%,2020,4,Tunisie
+53,INS Tunisie,2021-04-02,Unemployment Rate,SL.UEM.TOTL.ZS,16.06,%,2021,1,Tunisie
+54,Banque Centrale de Tunisie,2021-07-02,Unemployment Rate,SL.UEM.TOTL.ZS,15.9,%,2021,2,Tunisie
+55,INS Tunisie,2021-10-10,Unemployment Rate,SL.UEM.TOTL.ZS,16.28,%,2021,3,Tunisie
+56,Banque Centrale de Tunisie,2022-01-05,Unemployment Rate,SL.UEM.TOTL.ZS,15.64,%,2021,4,Tunisie
+57,Banque Centrale de Tunisie,2022-03-30,Unemployment Rate,SL.UEM.TOTL.ZS,16.2,%,2022,1,Tunisie
+58,INS Tunisie,2022-07-04,Unemployment Rate,SL.UEM.TOTL.ZS,15.52,%,2022,2,Tunisie
+59,INS Tunisie,2022-10-08,Unemployment Rate,SL.UEM.TOTL.ZS,15.27,%,2022,3,Tunisie
+60,INS Tunisie,2023-01-09,Unemployment Rate,SL.UEM.TOTL.ZS,15.45,%,2022,4,Tunisie
+61,INS Tunisie,2023-03-30,Unemployment Rate,SL.UEM.TOTL.ZS,15.83,%,2023,1,Tunisie
+62,Banque Centrale de Tunisie,2023-06-30,Unemployment Rate,SL.UEM.TOTL.ZS,16.08,%,2023,2,Tunisie
+63,Banque Centrale de Tunisie,2023-10-09,Unemployment Rate,SL.UEM.TOTL.ZS,15.66,%,2023,3,Tunisie
+64,INS Tunisie,2024-01-09,Unemployment Rate,SL.UEM.TOTL.ZS,15.61,%,2023,4,Tunisie
+65,Banque Centrale de Tunisie,2024-04-01,Unemployment Rate,SL.UEM.TOTL.ZS,16.04,%,2024,1,Tunisie
+66,Banque Centrale de Tunisie,2024-07-02,Unemployment Rate,SL.UEM.TOTL.ZS,15.86,%,2024,2,Tunisie
+67,Banque Centrale de Tunisie,2024-10-04,Unemployment Rate,SL.UEM.TOTL.ZS,15.14,%,2024,3,Tunisie
+68,Banque Centrale de Tunisie,2025-01-11,Unemployment Rate,SL.UEM.TOTL.ZS,15.45,%,2024,4,Tunisie
+69,INS Tunisie,2025-03-29,Unemployment Rate,SL.UEM.TOTL.ZS,15.73,%,2025,1,Tunisie
+70,Banque Centrale de Tunisie,2025-07-11,Unemployment Rate,SL.UEM.TOTL.ZS,15.38,%,2025,2,Tunisie
+71,INS Tunisie,2025-10-02,Unemployment Rate,SL.UEM.TOTL.ZS,15.81,%,2025,3,Tunisie
+72,Banque Centrale de Tunisie,2025-12-31,Unemployment Rate,SL.UEM.TOTL.ZS,15.12,%,2025,4,Tunisie
+73,Banque Mondiale,2020-04-05,Exports,NE.EXP.GNFS.CD,44687.5,Million TND,2020,1,Tunisie
+74,INS Tunisie,2020-07-06,Exports,NE.EXP.GNFS.CD,44374.2,Million TND,2020,2,Tunisie
+75,INS Tunisie,2020-09-29,Exports,NE.EXP.GNFS.CD,46982.1,Million TND,2020,3,Tunisie
+76,INS Tunisie,2020-12-30,Exports,NE.EXP.GNFS.CD,46733.6,Million TND,2020,4,Tunisie
+77,Banque Centrale de Tunisie,2021-03-31,Exports,NE.EXP.GNFS.CD,48205.5,Million TND,2021,1,Tunisie
+78,FMI,2021-07-02,Exports,NE.EXP.GNFS.CD,46500.7,Million TND,2021,2,Tunisie
+79,INS Tunisie,2021-10-01,Exports,NE.EXP.GNFS.CD,48708.6,Million TND,2021,3,Tunisie
+80,FMI,2022-01-02,Exports,NE.EXP.GNFS.CD,47140.9,Million TND,2021,4,Tunisie
+81,FMI,2022-04-02,Exports,NE.EXP.GNFS.CD,49706.1,Million TND,2022,1,Tunisie
+82,FMI,2022-07-01,Exports,NE.EXP.GNFS.CD,48067.0,Million TND,2022,2,Tunisie
+83,Banque Centrale de Tunisie,2022-09-29,Exports,NE.EXP.GNFS.CD,47509.6,Million TND,2022,3,Tunisie
+84,INS Tunisie,2023-01-09,Exports,NE.EXP.GNFS.CD,49441.7,Million TND,2022,4,Tunisie
+85,INS Tunisie,2023-04-07,Exports,NE.EXP.GNFS.CD,48754.4,Million TND,2023,1,Tunisie
+86,Banque Centrale de Tunisie,2023-06-29,Exports,NE.EXP.GNFS.CD,49782.2,Million TND,2023,2,Tunisie
+87,INS Tunisie,2023-10-12,Exports,NE.EXP.GNFS.CD,52093.1,Million TND,2023,3,Tunisie
+88,INS Tunisie,2024-01-08,Exports,NE.EXP.GNFS.CD,49368.3,Million TND,2023,4,Tunisie
+89,FMI,2024-03-30,Exports,NE.EXP.GNFS.CD,52447.3,Million TND,2024,1,Tunisie
+90,Banque Centrale de Tunisie,2024-07-08,Exports,NE.EXP.GNFS.CD,53141.4,Million TND,2024,2,Tunisie
+91,INS Tunisie,2024-10-05,Exports,NE.EXP.GNFS.CD,52128.1,Million TND,2024,3,Tunisie
+92,Banque Mondiale,2025-01-12,Exports,NE.EXP.GNFS.CD,52754.5,Million TND,2024,4,Tunisie
+93,Banque Mondiale,2025-04-01,Exports,NE.EXP.GNFS.CD,51543.1,Million TND,2025,1,Tunisie
+94,Banque Centrale de Tunisie,2025-07-09,Exports,NE.EXP.GNFS.CD,51937.5,Million TND,2025,2,Tunisie
+95,FMI,2025-10-04,Exports,NE.EXP.GNFS.CD,53832.0,Million TND,2025,3,Tunisie
+96,INS Tunisie,2025-12-29,Exports,NE.EXP.GNFS.CD,55341.1,Million TND,2025,4,Tunisie
+97,INS Tunisie,2020-03-30,Imports,NE.IMP.GNFS.CD,57816.5,Million TND,2020,1,Tunisie
+98,Banque Mondiale,2020-07-01,Imports,NE.IMP.GNFS.CD,58465.6,Million TND,2020,2,Tunisie
+99,INS Tunisie,2020-10-13,Imports,NE.IMP.GNFS.CD,60506.3,Million TND,2020,3,Tunisie
+100,Banque Mondiale,2020-12-31,Imports,NE.IMP.GNFS.CD,57774.9,Million TND,2020,4,Tunisie
+101,Banque Mondiale,2021-04-07,Imports,NE.IMP.GNFS.CD,58928.0,Million TND,2021,1,Tunisie
+102,INS Tunisie,2021-07-09,Imports,NE.IMP.GNFS.CD,61629.0,Million TND,2021,2,Tunisie
+103,Banque Mondiale,2021-10-13,Imports,NE.IMP.GNFS.CD,61195.3,Million TND,2021,3,Tunisie
+104,Banque Centrale de Tunisie,2022-01-02,Imports,NE.IMP.GNFS.CD,60818.9,Million TND,2021,4,Tunisie
+105,INS Tunisie,2022-04-09,Imports,NE.IMP.GNFS.CD,58707.9,Million TND,2022,1,Tunisie
+106,Banque Mondiale,2022-07-03,Imports,NE.IMP.GNFS.CD,60934.2,Million TND,2022,2,Tunisie
+107,Banque Mondiale,2022-10-02,Imports,NE.IMP.GNFS.CD,61461.3,Million TND,2022,3,Tunisie
+108,Banque Mondiale,2023-01-06,Imports,NE.IMP.GNFS.CD,62125.0,Million TND,2022,4,Tunisie
+109,INS Tunisie,2023-03-30,Imports,NE.IMP.GNFS.CD,61549.5,Million TND,2023,1,Tunisie
+110,Banque Mondiale,2023-06-29,Imports,NE.IMP.GNFS.CD,62490.9,Million TND,2023,2,Tunisie
+111,Banque Centrale de Tunisie,2023-10-09,Imports,NE.IMP.GNFS.CD,60015.6,Million TND,2023,3,Tunisie
+112,Banque Centrale de Tunisie,2024-01-09,Imports,NE.IMP.GNFS.CD,64611.1,Million TND,2023,4,Tunisie
+113,FMI,2024-04-06,Imports,NE.IMP.GNFS.CD,62544.1,Million TND,2024,1,Tunisie
+114,INS Tunisie,2024-07-13,Imports,NE.IMP.GNFS.CD,60942.5,Million TND,2024,2,Tunisie
+115,Banque Centrale de Tunisie,2024-10-07,Imports,NE.IMP.GNFS.CD,64240.5,Million TND,2024,3,Tunisie
+116,Banque Mondiale,2025-01-07,Imports,NE.IMP.GNFS.CD,61658.5,Million TND,2024,4,Tunisie
+117,FMI,2025-03-31,Imports,NE.IMP.GNFS.CD,64231.1,Million TND,2025,1,Tunisie
+118,Banque Mondiale,2025-07-13,Imports,NE.IMP.GNFS.CD,62284.0,Million TND,2025,2,Tunisie
+119,INS Tunisie,2025-10-13,Imports,NE.IMP.GNFS.CD,66505.6,Million TND,2025,3,Tunisie
+120,Banque Centrale de Tunisie,2026-01-08,Imports,NE.IMP.GNFS.CD,64274.4,Million TND,2025,4,Tunisie
+121,FMI,2020-04-07,Public Debt,GC.DOD.TOTL.GD.ZS,78.2,% of GDP,2020,1,Tunisie
+122,Banque Centrale de Tunisie,2020-07-12,Public Debt,GC.DOD.TOTL.GD.ZS,79.8,% of GDP,2020,2,Tunisie
+123,Banque Centrale de Tunisie,2020-10-13,Public Debt,GC.DOD.TOTL.GD.ZS,78.9,% of GDP,2020,3,Tunisie
+124,Banque Centrale de Tunisie,2021-01-09,Public Debt,GC.DOD.TOTL.GD.ZS,79.7,% of GDP,2020,4,Tunisie
+125,FMI,2021-04-10,Public Debt,GC.DOD.TOTL.GD.ZS,81.0,% of GDP,2021,1,Tunisie
+126,Banque Centrale de Tunisie,2021-07-03,Public Debt,GC.DOD.TOTL.GD.ZS,80.8,% of GDP,2021,2,Tunisie
+127,INS Tunisie,2021-10-05,Public Debt,GC.DOD.TOTL.GD.ZS,80.1,% of GDP,2021,3,Tunisie
+128,FMI,2022-01-01,Public Debt,GC.DOD.TOTL.GD.ZS,81.8,% of GDP,2021,4,Tunisie
+129,FMI,2022-04-03,Public Debt,GC.DOD.TOTL.GD.ZS,80.8,% of GDP,2022,1,Tunisie
+130,Banque Centrale de Tunisie,2022-07-02,Public Debt,GC.DOD.TOTL.GD.ZS,81.3,% of GDP,2022,2,Tunisie
+131,Banque Centrale de Tunisie,2022-10-05,Public Debt,GC.DOD.TOTL.GD.ZS,81.0,% of GDP,2022,3,Tunisie
+132,INS Tunisie,2023-01-10,Public Debt,GC.DOD.TOTL.GD.ZS,82.0,% of GDP,2022,4,Tunisie
+133,FMI,2023-04-08,Public Debt,GC.DOD.TOTL.GD.ZS,82.2,% of GDP,2023,1,Tunisie
+134,Banque Mondiale,2023-06-29,Public Debt,GC.DOD.TOTL.GD.ZS,83.9,% of GDP,2023,2,Tunisie
+135,Banque Mondiale,2023-10-01,Public Debt,GC.DOD.TOTL.GD.ZS,82.4,% of GDP,2023,3,Tunisie
+136,Banque Mondiale,2023-12-29,Public Debt,GC.DOD.TOTL.GD.ZS,83.7,% of GDP,2023,4,Tunisie
+137,FMI,2024-04-03,Public Debt,GC.DOD.TOTL.GD.ZS,83.0,% of GDP,2024,1,Tunisie
+138,Banque Mondiale,2024-07-05,Public Debt,GC.DOD.TOTL.GD.ZS,84.6,% of GDP,2024,2,Tunisie
+139,INS Tunisie,2024-10-05,Public Debt,GC.DOD.TOTL.GD.ZS,84.6,% of GDP,2024,3,Tunisie
+140,Banque Centrale de Tunisie,2025-01-02,Public Debt,GC.DOD.TOTL.GD.ZS,85.5,% of GDP,2024,4,Tunisie
+141,FMI,2025-03-29,Public Debt,GC.DOD.TOTL.GD.ZS,84.1,% of GDP,2025,1,Tunisie
+142,Banque Centrale de Tunisie,2025-07-04,Public Debt,GC.DOD.TOTL.GD.ZS,85.3,% of GDP,2025,2,Tunisie
+143,Banque Mondiale,2025-10-08,Public Debt,GC.DOD.TOTL.GD.ZS,85.5,% of GDP,2025,3,Tunisie
+144,INS Tunisie,2026-01-09,Public Debt,GC.DOD.TOTL.GD.ZS,85.5,% of GDP,2025,4,Tunisie
+145,Banque Mondiale,2020-04-08,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3120.0,Million TND,2020,1,Tunisie
+146,FMI,2020-07-10,Foreign Direct Investment,BX.KLT.DINV.CD.WD,2764.2,Million TND,2020,2,Tunisie
+147,Banque Centrale de Tunisie,2020-10-02,Foreign Direct Investment,BX.KLT.DINV.CD.WD,2711.5,Million TND,2020,3,Tunisie
+148,FMI,2021-01-08,Foreign Direct Investment,BX.KLT.DINV.CD.WD,2848.9,Million TND,2020,4,Tunisie
+149,Banque Centrale de Tunisie,2021-04-07,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3148.5,Million TND,2021,1,Tunisie
+150,FMI,2021-07-07,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3042.8,Million TND,2021,2,Tunisie
+151,Banque Mondiale,2021-10-03,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3292.0,Million TND,2021,3,Tunisie
+152,Banque Mondiale,2022-01-05,Foreign Direct Investment,BX.KLT.DINV.CD.WD,2830.6,Million TND,2021,4,Tunisie
+153,Banque Centrale de Tunisie,2022-04-06,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3053.4,Million TND,2022,1,Tunisie
+154,Banque Centrale de Tunisie,2022-07-09,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3116.0,Million TND,2022,2,Tunisie
+155,Banque Mondiale,2022-09-30,Foreign Direct Investment,BX.KLT.DINV.CD.WD,2842.8,Million TND,2022,3,Tunisie
+156,Banque Centrale de Tunisie,2023-01-08,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3467.2,Million TND,2022,4,Tunisie
+157,Banque Centrale de Tunisie,2023-03-31,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3098.3,Million TND,2023,1,Tunisie
+158,Banque Centrale de Tunisie,2023-07-06,Foreign Direct Investment,BX.KLT.DINV.CD.WD,2907.0,Million TND,2023,2,Tunisie
+159,INS Tunisie,2023-10-06,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3414.0,Million TND,2023,3,Tunisie
+160,Banque Centrale de Tunisie,2024-01-09,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3294.1,Million TND,2023,4,Tunisie
+161,FMI,2024-04-04,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3557.1,Million TND,2024,1,Tunisie
+162,INS Tunisie,2024-07-13,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3232.7,Million TND,2024,2,Tunisie
+163,INS Tunisie,2024-10-11,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3675.8,Million TND,2024,3,Tunisie
+164,Banque Centrale de Tunisie,2025-01-10,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3452.6,Million TND,2024,4,Tunisie
+165,FMI,2025-03-29,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3916.4,Million TND,2025,1,Tunisie
+166,INS Tunisie,2025-07-06,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3633.4,Million TND,2025,2,Tunisie
+167,FMI,2025-10-09,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3331.7,Million TND,2025,3,Tunisie
+168,Banque Mondiale,2026-01-10,Foreign Direct Investment,BX.KLT.DINV.CD.WD,3687.4,Million TND,2025,4,Tunisie

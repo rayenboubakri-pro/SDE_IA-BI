@@ -1,0 +1,301 @@
+﻿id,company_name,product_name,category,launch_date
+1,Topnet,Plateforme SaaS v1,Télécoms,2018-06-05
+2,SIAME,Carte prépayée v1,Finance,2020-09-17
+3,GAT Assurances,Assurance auto digitale v3,Énergie,2019-08-08
+4,Carte,Assurance auto digitale v1,Télécoms,2020-05-11
+5,UIB,Application mobile v5,Technologie,2019-09-18
+6,BT,Pack data v3,Assurance,2021-12-05
+7,Hexabyte,Offre broadband v1,Santé,2022-04-06
+8,One Tech Group,Solution cloud v5,Finance,2020-07-11
+9,Ooredoo Tunisie,Solution paiement v2,Transport,2022-12-03
+10,BIAT,Pack data v4,Finance,2020-10-03
+11,Fiat Tunisie,Véhicule électrique v3,Assurance,2019-08-11
+12,Electrostar,Pack PME v1,Finance,2018-09-24
+13,STAR Assurances,Véhicule électrique v5,Technologie,2024-12-08
+14,Tunisie Telecom,Crédit rapide v3,Transport,2018-06-07
+15,One Tech Group,Solution RH v1,Télécoms,2018-01-25
+16,SIAME,Application mobile v5,Technologie,2022-05-07
+17,Noor Scooters,Plateforme SaaS v2,Technologie,2024-04-27
+18,Batam,Plateforme SaaS v1,Énergie,2024-05-29
+19,SIAME,Solution cloud v5,Santé,2023-01-16
+20,Géant Tunisie,Solution paiement v4,Agroalimentaire,2021-11-14
+21,Hexabyte,Produit bio v2,Énergie,2024-01-07
+22,El Fouladh,Offre broadband v2,Agroalimentaire,2019-12-16
+23,SIAME,Solution cloud v2,Transport,2018-03-27
+24,GAT Assurances,E-wallet v3,Assurance,2018-06-24
+25,Hexabyte,Service livraison v5,Télécoms,2022-07-06
+26,Somocer,Pack data v3,Télécoms,2022-07-21
+27,STAR Assurances,Solution RH v4,Énergie,2023-01-27
+28,Carte,Service livraison v4,Transport,2021-10-15
+29,UIB,Solution paiement v4,Assurance,2023-12-11
+30,Monoprix Tunisie,Offre broadband v2,Télécoms,2024-05-17
+31,Orange Tunisie,Pack data v5,Transport,2023-03-13
+32,Electrostar,Pack data v4,Transport,2021-06-11
+33,Monoprix Tunisie,Service livraison v2,Énergie,2019-03-22
+34,Batam,Solution paiement v4,Agroalimentaire,2024-12-29
+35,STAR Assurances,Application mobile v2,Télécoms,2021-10-15
+36,Electrostar,Solution RH v2,Santé,2023-10-21
+37,GAT Assurances,Carte prépayée v4,Technologie,2020-04-25
+38,SIAME,Assurance auto digitale v2,Agroalimentaire,2024-04-26
+39,One Tech Group,Solution paiement v4,Télécoms,2019-09-10
+40,STAR Assurances,Pack PME v4,Télécoms,2019-06-19
+41,Planet,Pack PME v5,Technologie,2019-02-02
+42,BNA,Plateforme SaaS v1,Technologie,2018-08-05
+43,BT,Pack data v1,Transport,2022-01-01
+44,Orange Tunisie,Crédit rapide v2,Télécoms,2021-06-13
+45,BNA,Pack PME v5,Transport,2024-07-17
+46,Carte,Produit bio v3,Assurance,2021-04-01
+47,Amen Bank,Plateforme SaaS v5,Assurance,2019-09-15
+48,Tunisie Telecom,Service livraison v1,Santé,2019-10-11
+49,Electrostar,Véhicule électrique v4,Agroalimentaire,2020-10-18
+50,Sotumag,Solution paiement v2,Énergie,2019-02-02
+51,STB,Carte prépayée v4,Énergie,2022-04-03
+52,Topnet,Carte prépayée v1,Transport,2022-12-12
+53,Kia Tunisie,Assurance auto digitale v2,Énergie,2018-03-23
+54,Planet,Solution paiement v5,Transport,2021-10-23
+55,Tunisair,Solution RH v3,Finance,2019-12-27
+56,Somocer,Assurance auto digitale v3,Santé,2019-09-05
+57,Sotumag,Solution RH v2,Transport,2021-04-12
+58,Tunisair,Pack PME v5,Énergie,2018-03-07
+59,Toyota Tunisie,Solution RH v5,Santé,2019-11-24
+60,El Fouladh,Pack data v3,Télécoms,2023-10-04
+61,SONEDE,Véhicule électrique v1,Énergie,2021-07-28
+62,Tunisie Telecom,Application mobile v2,Agroalimentaire,2020-12-13
+63,Carte,Service livraison v3,Technologie,2021-01-22
+64,Hexabyte,Solution paiement v1,Transport,2024-03-08
+65,STB,Carte prépayée v5,Technologie,2024-06-07
+66,BIAT,Solution cloud v4,Télécoms,2023-04-10
+67,SIAME,Service livraison v1,Agroalimentaire,2022-03-17
+68,BT,Pack PME v5,Santé,2022-07-26
+69,BT,Carte prépayée v3,Agroalimentaire,2024-03-12
+70,Orange Tunisie,Produit bio v3,Agroalimentaire,2018-12-08
+71,Carte,Solution RH v1,Transport,2023-09-16
+72,Sotumag,Application mobile v2,Finance,2020-09-22
+73,BNA,Carte prépayée v3,Finance,2019-09-23
+74,Noor Scooters,E-wallet v2,Finance,2018-11-05
+75,Poulina Group,Crédit rapide v1,Transport,2024-12-04
+76,BNA,Carte prépayée v5,Énergie,2021-09-17
+77,Délice Holding,Assurance auto digitale v1,Technologie,2019-07-23
+78,Orange Tunisie,Solution RH v1,Assurance,2019-01-11
+79,Tunisair,Application mobile v4,Télécoms,2020-05-11
+80,Attijari Bank,Crédit rapide v1,Santé,2021-08-05
+81,Icone,Offre broadband v4,Télécoms,2023-07-22
+82,Fiat Tunisie,Crédit rapide v2,Énergie,2021-03-25
+83,Kia Tunisie,Pack data v1,Énergie,2020-01-28
+84,GlobalNet,Application mobile v1,Assurance,2020-03-20
+85,STEG,Carte prépayée v5,Télécoms,2019-05-23
+86,BNA,Offre broadband v2,Transport,2020-07-21
+87,Tunisie Telecom,Service livraison v5,Agroalimentaire,2024-09-29
+88,STAR Assurances,Véhicule électrique v3,Télécoms,2022-10-14
+89,STEG,Pack data v3,Télécoms,2023-12-14
+90,Poulina Group,Solution paiement v3,Agroalimentaire,2019-10-23
+91,BNA,Application mobile v1,Énergie,2021-11-10
+92,Attijari Bank,Assurance auto digitale v4,Finance,2023-01-01
+93,Poulina Group,Crédit rapide v1,Transport,2024-08-06
+94,El Fouladh,Crédit rapide v5,Finance,2024-05-20
+95,STEG,Crédit rapide v3,Énergie,2022-01-06
+96,Topnet,Pack PME v4,Agroalimentaire,2023-06-27
+97,UIB,Véhicule électrique v2,Télécoms,2024-08-02
+98,Tunisie Telecom,Application mobile v3,Santé,2023-03-20
+99,Hexabyte,Pack PME v4,Énergie,2023-03-18
+100,Carte,Carte prépayée v2,Santé,2022-09-15
+101,BIAT,Pack data v2,Transport,2022-04-12
+102,One Tech Group,Service livraison v3,Technologie,2022-11-15
+103,Ooredoo Tunisie,Carte prépayée v5,Assurance,2020-06-07
+104,Délice Holding,Application mobile v4,Énergie,2019-09-06
+105,SONEDE,Pack PME v2,Technologie,2023-07-31
+106,Sotuver,Carte prépayée v3,Agroalimentaire,2020-07-21
+107,Orange Tunisie,Produit bio v5,Énergie,2022-11-08
+108,GAT Assurances,Pack data v2,Énergie,2018-09-02
+109,Ciments de Bizerte,Plateforme SaaS v1,Transport,2023-05-07
+110,Fiat Tunisie,Solution cloud v2,Télécoms,2023-10-26
+111,Planet,E-wallet v2,Santé,2023-07-03
+112,Poulina Group,Solution cloud v2,Transport,2021-06-26
+113,Toyota Tunisie,Service livraison v5,Finance,2024-09-19
+114,Somocer,Véhicule électrique v3,Transport,2022-03-10
+115,Somocer,Pack PME v5,Énergie,2018-09-16
+116,BIAT,Produit bio v3,Santé,2020-10-05
+117,Monoprix Tunisie,Pack PME v2,Transport,2023-05-05
+118,SONEDE,Véhicule électrique v3,Transport,2020-03-07
+119,Somocer,Pack PME v5,Télécoms,2024-08-25
+120,Toyota Tunisie,Offre broadband v2,Énergie,2024-04-26
+121,Topnet,Solution RH v1,Transport,2023-09-24
+122,Délice Holding,Service livraison v2,Transport,2018-11-30
+123,Icone,Produit bio v4,Agroalimentaire,2018-10-02
+124,Carte,Service livraison v2,Agroalimentaire,2019-08-10
+125,El Fouladh,Pack data v1,Énergie,2020-10-07
+126,Carrefour Tunisie,Solution paiement v1,Transport,2021-12-29
+127,Toyota Tunisie,Produit bio v5,Assurance,2021-01-22
+128,UIB,Produit bio v3,Télécoms,2020-02-10
+129,Fiat Tunisie,Assurance auto digitale v1,Agroalimentaire,2018-09-06
+130,Orange Tunisie,Véhicule électrique v5,Agroalimentaire,2020-10-13
+131,SIAME,Service livraison v1,Agroalimentaire,2020-12-05
+132,Monoprix Tunisie,Carte prépayée v3,Technologie,2018-04-29
+133,STAR Assurances,Plateforme SaaS v3,Énergie,2019-08-28
+134,Carte,Solution paiement v4,Assurance,2024-08-29
+135,Carte,E-wallet v3,Finance,2021-01-25
+136,Hexabyte,Solution cloud v2,Énergie,2021-03-12
+137,Tunisie Telecom,Assurance auto digitale v2,Transport,2018-03-11
+138,Sotumag,Application mobile v3,Énergie,2022-02-19
+139,One Tech Group,Pack PME v4,Technologie,2022-11-14
+140,UIB,Service livraison v2,Transport,2024-11-16
+141,STB,Solution paiement v3,Transport,2024-05-05
+142,Noor Scooters,Application mobile v5,Technologie,2019-06-25
+143,Planet,Plateforme SaaS v1,Assurance,2019-09-13
+144,Délice Holding,Véhicule électrique v2,Télécoms,2019-01-12
+145,El Fouladh,Pack PME v3,Finance,2022-08-18
+146,BT,E-wallet v1,Énergie,2022-06-29
+147,Batam,Application mobile v5,Santé,2022-06-10
+148,One Tech Group,Véhicule électrique v1,Télécoms,2023-01-12
+149,Tunisie Telecom,Plateforme SaaS v3,Télécoms,2020-09-07
+150,Attijari Bank,Solution paiement v5,Technologie,2018-08-03
+151,Carrefour Tunisie,Produit bio v1,Technologie,2020-06-16
+152,Carrefour Tunisie,Carte prépayée v2,Transport,2021-08-15
+153,SIAME,E-wallet v4,Technologie,2023-09-21
+154,Carthage Cement,Produit bio v1,Santé,2024-03-02
+155,BNA,Application mobile v2,Technologie,2020-05-05
+156,Carrefour Tunisie,Assurance auto digitale v4,Technologie,2021-12-02
+157,Tunisair,Assurance auto digitale v3,Assurance,2022-06-15
+158,Monoprix Tunisie,Carte prépayée v5,Technologie,2024-12-25
+159,Carthage Cement,Solution cloud v5,Transport,2023-09-24
+160,SIAME,Carte prépayée v2,Agroalimentaire,2021-10-02
+161,Orange Tunisie,Pack PME v3,Santé,2019-05-04
+162,Carthage Cement,Produit bio v1,Énergie,2024-10-07
+163,GlobalNet,E-wallet v4,Télécoms,2020-01-28
+164,Sotumag,Application mobile v4,Finance,2020-04-22
+165,Orange Tunisie,E-wallet v5,Agroalimentaire,2020-05-27
+166,Kia Tunisie,Pack data v3,Transport,2023-03-15
+167,Attijari Bank,Solution paiement v2,Agroalimentaire,2020-06-07
+168,GlobalNet,Application mobile v3,Technologie,2020-06-05
+169,Ooredoo Tunisie,Pack data v3,Télécoms,2023-08-09
+170,SIAME,Crédit rapide v3,Énergie,2022-05-20
+171,Fiat Tunisie,E-wallet v2,Énergie,2023-05-21
+172,Electrostar,Assurance auto digitale v3,Télécoms,2018-11-15
+173,Toyota Tunisie,Plateforme SaaS v1,Technologie,2024-12-11
+174,Attijari Bank,Pack data v1,Agroalimentaire,2018-01-01
+175,Amen Bank,Produit bio v4,Assurance,2019-02-03
+176,Attijari Bank,Pack PME v2,Télécoms,2022-09-30
+177,El Fouladh,Plateforme SaaS v3,Santé,2018-04-02
+178,Amen Bank,E-wallet v1,Finance,2021-05-22
+179,One Tech Group,Solution cloud v4,Télécoms,2019-05-08
+180,BIAT,Solution RH v4,Assurance,2018-02-28
+181,Sotumag,Plateforme SaaS v2,Énergie,2024-07-02
+182,Electrostar,Solution cloud v3,Technologie,2024-04-25
+183,Topnet,Plateforme SaaS v2,Télécoms,2018-09-24
+184,Sotuver,Solution paiement v4,Technologie,2018-06-02
+185,Planet,Service livraison v4,Santé,2019-12-18
+186,Poulina Group,Assurance auto digitale v1,Finance,2021-02-24
+187,Carthage Cement,Crédit rapide v4,Télécoms,2020-12-30
+188,BIAT,Solution paiement v3,Télécoms,2020-08-19
+189,Carte,E-wallet v1,Technologie,2024-04-25
+190,GAT Assurances,Véhicule électrique v4,Télécoms,2018-07-13
+191,Carthage Cement,Pack PME v1,Transport,2023-02-12
+192,Topnet,Véhicule électrique v2,Transport,2022-03-01
+193,Electrostar,Véhicule électrique v2,Transport,2021-11-21
+194,STAR Assurances,Carte prépayée v5,Santé,2022-03-05
+195,Hexabyte,Pack PME v3,Assurance,2023-07-19
+196,Batam,Service livraison v3,Santé,2018-12-21
+197,Fiat Tunisie,Solution cloud v2,Transport,2022-01-09
+198,Hexabyte,Produit bio v5,Assurance,2018-06-25
+199,BT,Véhicule électrique v2,Transport,2024-01-22
+200,Tunisie Telecom,Pack data v5,Assurance,2020-04-23
+201,Sotuver,Plateforme SaaS v4,Finance,2023-08-16
+202,Batam,Application mobile v5,Finance,2024-06-15
+203,Poulina Group,Solution cloud v5,Assurance,2020-07-17
+204,BT,Produit bio v1,Transport,2022-03-10
+205,Electrostar,Solution RH v4,Santé,2020-06-16
+206,Noor Scooters,Pack PME v4,Finance,2020-07-13
+207,Hexabyte,Carte prépayée v2,Technologie,2023-08-29
+208,Délice Holding,Produit bio v2,Finance,2021-06-09
+209,Géant Tunisie,E-wallet v4,Agroalimentaire,2020-05-07
+210,Batam,Solution paiement v1,Télécoms,2018-04-07
+211,BIAT,Application mobile v3,Finance,2020-04-28
+212,Ooredoo Tunisie,Pack data v1,Finance,2020-11-04
+213,Carte,Plateforme SaaS v4,Transport,2022-07-09
+214,Poulina Group,Crédit rapide v5,Agroalimentaire,2021-11-06
+215,SIAME,Pack PME v2,Agroalimentaire,2022-10-22
+216,Toyota Tunisie,Assurance auto digitale v4,Technologie,2023-07-06
+217,STB,Produit bio v3,Transport,2018-05-08
+218,STEG,Crédit rapide v4,Santé,2024-01-17
+219,Délice Holding,Service livraison v5,Transport,2023-07-02
+220,BIAT,Service livraison v1,Énergie,2018-12-22
+221,Topnet,Solution cloud v5,Finance,2018-12-06
+222,Géant Tunisie,Crédit rapide v1,Énergie,2022-04-05
+223,BT,Offre broadband v5,Énergie,2018-05-21
+224,UIB,Solution cloud v5,Énergie,2020-06-06
+225,Toyota Tunisie,Service livraison v1,Technologie,2019-06-10
+226,Kia Tunisie,Pack data v1,Énergie,2018-10-11
+227,GlobalNet,Carte prépayée v4,Agroalimentaire,2024-05-03
+228,SIAME,E-wallet v5,Technologie,2020-11-03
+229,Kia Tunisie,Plateforme SaaS v5,Énergie,2019-12-14
+230,Carte,Solution cloud v2,Technologie,2021-04-04
+231,Fiat Tunisie,Pack PME v4,Finance,2019-09-27
+232,BNA,Offre broadband v4,Énergie,2020-10-17
+233,Poulina Group,Service livraison v2,Santé,2018-06-29
+234,Amen Bank,Carte prépayée v2,Transport,2024-07-18
+235,Planet,Offre broadband v4,Finance,2019-02-20
+236,Tunisie Telecom,Carte prépayée v2,Technologie,2022-11-30
+237,Planet,Pack PME v4,Technologie,2023-11-22
+238,El Fouladh,Solution paiement v5,Finance,2022-09-11
+239,Topnet,Application mobile v3,Santé,2024-04-01
+240,GAT Assurances,Plateforme SaaS v1,Finance,2020-12-12
+241,Ciments de Bizerte,Produit bio v4,Télécoms,2019-07-18
+242,Sotumag,Application mobile v2,Finance,2024-05-25
+243,Ooredoo Tunisie,Solution paiement v2,Énergie,2024-02-15
+244,El Fouladh,Véhicule électrique v3,Énergie,2018-10-01
+245,Ooredoo Tunisie,Assurance auto digitale v4,Finance,2024-04-11
+246,STB,Offre broadband v2,Assurance,2021-05-15
+247,Somocer,Crédit rapide v4,Technologie,2022-03-04
+248,Attijari Bank,Véhicule électrique v1,Finance,2023-11-19
+249,SONEDE,Assurance auto digitale v5,Technologie,2021-05-27
+250,Somocer,Pack PME v2,Énergie,2020-05-24
+251,Orange Tunisie,Solution paiement v4,Énergie,2023-05-15
+252,Monoprix Tunisie,Plateforme SaaS v2,Santé,2024-03-15
+253,Batam,Pack data v1,Assurance,2019-06-05
+254,GlobalNet,Carte prépayée v1,Énergie,2023-10-04
+255,BNA,Assurance auto digitale v2,Télécoms,2022-08-21
+256,El Fouladh,Offre broadband v3,Santé,2018-09-02
+257,GAT Assurances,Application mobile v3,Santé,2018-04-24
+258,Orange Tunisie,Solution paiement v3,Santé,2023-01-17
+259,Fiat Tunisie,Pack data v2,Assurance,2023-05-18
+260,Toyota Tunisie,E-wallet v5,Santé,2019-10-07
+261,Géant Tunisie,Assurance auto digitale v5,Agroalimentaire,2023-07-30
+262,BNA,Service livraison v5,Technologie,2022-09-06
+263,BNA,Véhicule électrique v1,Assurance,2018-06-13
+264,El Fouladh,Solution cloud v4,Agroalimentaire,2023-03-18
+265,BT,Solution cloud v5,Transport,2021-06-16
+266,Topnet,Véhicule électrique v4,Santé,2024-08-11
+267,Electrostar,Solution RH v5,Assurance,2023-04-07
+268,BT,Plateforme SaaS v4,Transport,2023-12-23
+269,Icone,Assurance auto digitale v1,Agroalimentaire,2021-01-03
+270,SONEDE,Pack data v3,Télécoms,2021-07-06
+271,UIB,Solution RH v2,Télécoms,2021-11-28
+272,Amen Bank,Offre broadband v3,Santé,2021-02-14
+273,STEG,Assurance auto digitale v4,Télécoms,2024-11-16
+274,Somocer,E-wallet v3,Télécoms,2022-01-20
+275,Batam,Véhicule électrique v3,Télécoms,2023-03-11
+276,Kia Tunisie,Véhicule électrique v2,Finance,2021-04-08
+277,Géant Tunisie,Offre broadband v5,Transport,2020-01-20
+278,Planet,Pack PME v2,Santé,2023-06-07
+279,SONEDE,Solution RH v5,Énergie,2024-01-11
+280,BT,Carte prépayée v3,Finance,2020-10-31
+281,Sotumag,Service livraison v5,Santé,2018-01-14
+282,BNA,Offre broadband v3,Énergie,2023-02-06
+283,Electrostar,Assurance auto digitale v3,Santé,2020-03-26
+284,SONEDE,Application mobile v4,Énergie,2024-09-04
+285,Délice Holding,Produit bio v4,Santé,2021-07-06
+286,Sotumag,Carte prépayée v2,Finance,2022-01-20
+287,Attijari Bank,Application mobile v1,Agroalimentaire,2019-03-17
+288,Electrostar,Véhicule électrique v3,Assurance,2019-01-28
+289,GAT Assurances,Offre broadband v1,Technologie,2018-02-10
+290,Sotumag,Pack PME v5,Agroalimentaire,2021-03-10
+291,GAT Assurances,Offre broadband v2,Télécoms,2024-12-07
+292,Fiat Tunisie,Assurance auto digitale v3,Transport,2020-08-26
+293,One Tech Group,Application mobile v5,Transport,2020-06-19
+294,Tunisie Telecom,E-wallet v4,Télécoms,2024-01-28
+295,Toyota Tunisie,Application mobile v2,Finance,2024-05-28
+296,Toyota Tunisie,Solution cloud v4,Finance,2019-01-27
+297,Géant Tunisie,Pack data v4,Télécoms,2020-09-18
+298,Hexabyte,Assurance auto digitale v2,Assurance,2020-06-21
+299,SONEDE,Plateforme SaaS v1,Télécoms,2021-06-17
+300,GAT Assurances,Assurance auto digitale v5,Santé,2023-01-02

@@ -1,0 +1,411 @@
+/* app/src/App.css */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Layout principal */
+#root {
+  min-height: 100vh;
+  background: #0a0a0f;
+  color: #ffffff;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Header SDE */
+.sde-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 2rem;
+  background: rgba(10, 10, 15, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(42, 42, 53, 0.5);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.sde-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sde-logo-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6A1B9A, #F6C100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.sde-logo-text {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.sde-logo-text span:first-child {
+  color: #9C27B0;
+}
+
+.sde-logo-text span:last-child {
+  color: #F6C100;
+  font-weight: 300;
+  font-size: 11px;
+  margin-left: 4px;
+}
+
+/* Hero section */
+.sde-hero {
+  padding: 4rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.sde-hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(106, 27, 154, 0.1), transparent 70%);
+  pointer-events: none;
+}
+
+.sde-hero::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(246, 193, 0, 0.08), transparent 70%);
+  pointer-events: none;
+}
+
+.sde-hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.sde-hero .highlight {
+  background: linear-gradient(135deg, #6A1B9A, #F6C100);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sde-hero p {
+  color: #8a8a99;
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Cards de choix */
+.sde-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.sde-choice-card {
+  background: rgba(20, 20, 28, 0.8);
+  border: 1px solid rgba(42, 42, 53, 0.5);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+}
+
+.sde-choice-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, transparent 50%, rgba(106, 27, 154, 0.05));
+  pointer-events: none;
+}
+
+.sde-choice-card:hover {
+  transform: translateY(-8px);
+  border-color: #6A1B9A;
+  box-shadow: 0 20px 60px rgba(106, 27, 154, 0.2);
+}
+
+.sde-choice-card .icon-wrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.sde-choice-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+}
+
+.sde-choice-card p {
+  color: #8a8a99;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.sde-choice-card .cta-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sde-choice-card:hover .cta-link {
+  gap: 12px;
+}
+
+/* Badge nouveau */
+.sde-badge-new {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(135deg, #F6C100, #FFD54F);
+  color: #0a0a0f;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 12px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Footer */
+.sde-footer {
+  padding: 2rem;
+  border-top: 1px solid rgba(42, 42, 53, 0.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 12px;
+  color: #8a8a99;
+}
+
+.sde-footer .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sde-footer .brand span {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+
+.sde-footer .brand span:first-child {
+  color: #9C27B0;
+}
+
+.sde-footer .brand span:last-child {
+  color: #F6C100;
+}
+
+/* ✅ NOUVEAU: Styles pour InvestorDashboard */
+.investor-sidebar {
+  background: #12121a;
+  border-right: 1px solid #2a2a3a;
+}
+
+.investor-sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  border: none;
+  background: transparent;
+}
+
+.investor-sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.investor-sidebar-item.active {
+  background: rgba(45, 212, 191, 0.1);
+  color: #2dd4bf;
+}
+
+.investor-sidebar-item .icon-wrapper {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.investor-sidebar-item.active .icon-wrapper {
+  background: rgba(45, 212, 191, 0.15);
+}
+
+/* Animations pour InvestorDashboard */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.95); }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.slide-in {
+  animation: slideIn 0.3s ease forwards;
+}
+
+/* Scrollbar personnalisée pour le dashboard */
+.investor-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.investor-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 4px;
+}
+
+.investor-scroll::-webkit-scrollbar-thumb {
+  background: rgba(45, 212, 191, 0.3);
+  border-radius: 4px;
+}
+
+.investor-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(45, 212, 191, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sde-hero h1 {
+    font-size: 32px;
+  }
+  
+  .sde-hero p {
+    font-size: 16px;
+  }
+  
+  .sde-choice-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  
+  .sde-header {
+    padding: 0.5rem 1rem;
+  }
+  
+  .sde-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .investor-sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+  
+  .investor-sidebar.open {
+    transform: translateX(0);
+  }
+}
+
+/* Animations */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Effet de glow pour l'IA */
+.ai-glow {
+  box-shadow: 0 0 30px rgba(106, 27, 154, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.ai-glow:hover {
+  box-shadow: 0 0 50px rgba(106, 27, 154, 0.2);
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(18, 18, 26, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(42, 42, 53, 0.5);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #6A1B9A, #F6C100);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
