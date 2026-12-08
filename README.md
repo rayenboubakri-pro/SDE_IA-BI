@@ -231,11 +231,6 @@ VITE_GROQ_API_KEY=<cle_groq>
 ## 👥 Équipe
 
 - **Rayen Boubakri** — BI (domaine Investissement), section Investisseur, services IA
-- **Aycem Bougattaya**
-- **Noursine Troudi**
 
-Encadrement : **Mohamed Amine Abdellaoui**, Co-fondateur & CEO de VC LOW.
-
----
 
 <p align="center">Projet réalisé chez <b>VC LOW</b> · Tunis · 2026</p>
